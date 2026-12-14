@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curses — LAWS</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="/"><span class="brand-mark">LAWS</span><span class="brand-sub">Live Action World System</span></a>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="search">
+      <label class="visually-hidden" for="q">Search the rules</label>
+      <input id="q" type="search" placeholder="Search the rules" autocomplete="off">
+      <ol class="search-results" hidden></ol>
+    </div>
+    <nav class="toc" aria-label="Rules">
+<ul class="toc-top">
+<li><a href="/">Home</a></li>
+</ul>
+<details class="toc-section"><summary><a href="/playing-the-game/">Playing the Game</a></summary><ul>
+<li><a href="/playing-the-game/your-phone/">Your Phone</a></li>
+<li><a href="/playing-the-game/player-safety/">Player Safety</a></li>
+<li><a href="/playing-the-game/tags/">Tags</a></li>
+<li><a href="/playing-the-game/playing-without-vocations/">Playing without Vocations</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/the-basics/">The Basics</a></summary><ul>
+<li><a href="/the-basics/basic-concepts/">Basic Concepts</a></li>
+<li><a href="/the-basics/calls/">Calls</a></li>
+<li><a href="/the-basics/sources/">Sources</a></li>
+<li><a href="/the-basics/delivery/">Delivery</a></li>
+<li><a href="/the-basics/effects/">Effects</a></li>
+<li><a href="/the-basics/durations/">Durations</a></li>
+<li><a href="/the-basics/grit-and-protection/">Grit and Protection</a></li>
+<li><a href="/the-basics/fights-and-breathers/">Fights and Breathers</a></li>
+<li><a href="/the-basics/weapons-and-shields/">Weapons and Shields</a></li>
+</ul></details>
+<details class="toc-section" open><summary><a href="/characters/">Characters</a></summary><ul>
+<li><a href="/characters/character-creation/">Character Creation</a></li>
+<li><a href="/characters/birthright/">Birthright</a></li>
+<li><a href="/characters/destiny/">Destiny</a></li>
+<li><a href="/characters/marks/">Marks</a></li>
+<li><a href="/characters/curses/" class="current" aria-current="page">Curses</a></li>
+<li><a href="/characters/levels-and-lots/">Levels and Lots</a></li>
+<li><a href="/characters/check-in-and-checkout/">Check-in and Checkout</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/talents/">Talents</a></summary><ul>
+<li><a href="/talents/combat/">Combat</a></li>
+<li><a href="/talents/guile/">Guile</a></li>
+<li><a href="/talents/sorcery/">Sorcery</a></li>
+<li><a href="/talents/faith/">Faith</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/magic/">Magic</a></summary><ul>
+<li><a href="/magic/spellcasting/">Spellcasting</a></li>
+<li><a href="/magic/spells/">Spells</a></li>
+<li><a href="/magic/scrolls/">Scrolls</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/fate/">Fate</a></summary><ul>
+<li><a href="/fate/favor/">Favor</a></li>
+<li><a href="/fate/the-wheel/">The Wheel</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/vocations/">Vocations</a></summary><ul>
+<li><a href="/vocations/sessions-and-actions/">Sessions and Actions</a></li>
+<li><a href="/vocations/mules/">Mules</a></li>
+<li><a href="/vocations/professions/">Professions</a></li>
+<li><a href="/vocations/smith/">Smith</a></li>
+<li><a href="/vocations/tailor/">Tailor</a></li>
+<li><a href="/vocations/cook/">Cook</a></li>
+<li><a href="/vocations/doctor/">Doctor</a></li>
+<li><a href="/vocations/alchemist/">Alchemist</a></li>
+<li><a href="/vocations/scholar/">Scholar</a></li>
+<li><a href="/vocations/artist/">Artist</a></li>
+<li><a href="/vocations/entertainer/">Entertainer</a></li>
+<li><a href="/vocations/gathering/">Farmer, Hunter and Miner</a></li>
+<li><a href="/vocations/merchant/">Merchant</a></li>
+<li><a href="/vocations/spy/">Spy</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/economy/">Economy</a></summary><ul>
+<li><a href="/economy/coin-and-the-bank/">Coin and the Bank</a></li>
+<li><a href="/economy/storefronts/">Storefronts</a></li>
+<li><a href="/economy/merchants-and-trade/">Merchants and Trade</a></li>
+<li><a href="/economy/the-treasury/">The Treasury</a></li>
+<li><a href="/economy/prices/">Prices</a></li>
+<li><a href="/economy/black-market/">The Black Market</a></li>
+<li><a href="/economy/wages-and-patrons/">Tips and Patrons</a></li>
+<li><a href="/economy/theft/">Theft</a></li>
+<li><a href="/economy/commodities/">Commodities</a></li>
+<li><a href="/economy/raw-materials/">Raw Materials</a></li>
+<li><a href="/economy/goods/">Goods</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/running-a-game/">Running a Game</a></summary><ul>
+<li><a href="/running-a-game/setting-up-a-game/">Setting Up a Game</a></li>
+<li><a href="/running-a-game/monster-creation/">Monster Creation</a></li>
+<li><a href="/running-a-game/destinies/">Destinies</a></li>
+<li><a href="/running-a-game/monsters/">Monsters</a></li>
+<li><a href="/running-a-game/the-kobold-test/">The Kobold Test</a></li>
+<li><a href="/running-a-game/the-gm-screen/">The GM Screen</a></li>
+<li><a href="/running-a-game/scripting/">Scripting</a></li>
+<li><a href="/running-a-game/item-ideas/">Item Ideas</a></li>
+<li><a href="/running-a-game/curse-ideas/">Curse Ideas</a></li>
+</ul></details>
+<ul class="toc-top toc-bottom">
+<li><a href="/glossary/">Glossary</a></li>
+</ul>
+</nav>
+  </aside>
+  <main id="main" class="content">
+    <p class="crumb"><a href="/characters/">Characters</a></p>
+    <p class="draft-banner">Draft rules — subject to change.</p>
+    <article>
+<h1 id="curses">Curses</h1>
+<p>A Curse is similar to a  <a href="/characters/marks/">Mark</a> or Trait, and can do one of three things:</p>
+<ul><li><strong>Suppress a Mark.</strong> If you're Strong and gain the Curse of Weakness, you're no longer Strong. The Mark isn't gone — it comes back when the Curse is lifted.</li><li><strong>Bestow a Trait</strong>, which stays on you until the Curse is lifted.</li><li><strong>Get Weird:</strong> tilt the <a href="/fate/the-wheel/">Wheel of Fate</a> against you, bind a cursed item to you, or force you to wear a squeaky nose.</li></ul>
+<p>While you're under a Curse you have the <strong>Trait: Cursed</strong>, and so does a cursed item; <strong>Sense: Cursed</strong> finds it. A Curse on an item affects <strong>whoever carries or uses it</strong> — see <a href="/characters/marks/#marked-items">Marked Items</a>.</p>
+<h2 id="lifting-a-curse">Lifting a Curse<a class="anchor" href="#lifting-a-curse" aria-label="Link to this section">#</a></h2>
+<p><strong>Curses don't wear off.</strong> Each comes in one of three strengths, and each strength is lifted <strong>only by its own Remedy</strong>:</p>
+<div class="table-wrap"><table><thead><tr><th>Curse</th><th>Lifted only by</th></tr></thead><tbody><tr><td><strong>Curse</strong></td><td>Remedy Curse</td></tr><tr><td><strong>Greater Curse</strong></td><td>Remedy Greater Curse</td></tr><tr><td><strong>True Curse</strong></td><td>Remedy True Curse</td></tr></tbody></table></div>
+<p>A Remedy lifts only its own kind: Remedy Curse won't touch a Greater Curse, and Remedy Greater Curse won't touch a plain Curse.</p>
+<h2 id="common-curses">Common Curses<a class="anchor" href="#common-curses" aria-label="Link to this section">#</a></h2>
+<p><strong>Here are some common Curses.</strong> GMs are encouraged to create their own — see <a href="/running-a-game/curse-ideas/">Curse Ideas</a>.</p>
+<div class="table-wrap"><table><thead><tr><th>Curse of…</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Anathema</strong></td><td>Purity no longer heals you — only a <strong>Vocation Heal</strong> from a potion, a salve or a Doctor can. On a monster: it can't regenerate</td></tr><tr><td><strong>Brittle</strong></td><td>A Breather doesn't repair your Armor; only an Armor Kit can</td></tr><tr><td><strong>Brittlebones</strong></td><td>Suppresses Mark: Stonebones</td></tr><tr><td><strong>Death's Door</strong></td><td>Your Bleed Count is reduced to a count of 50 before you die</td></tr><tr><td><strong>Doomed</strong></td><td>If you spin the <a href="/fate/the-wheel/#doomed">Wheel</a>, Comatose and Reincarnated count as Dead: a one-in-four chance of death</td></tr><tr><td><strong>Faithless</strong></td><td>Suppresses Mark: Initiate. Your god turns away</td></tr><tr><td><strong>Feeblemind</strong></td><td>Suppresses Mark: Literate</td></tr><tr><td><strong>Kittens</strong></td><td>Suppresses Mark: Soldier: no Combat Talents</td></tr><tr><td><strong>Ploughshares</strong></td><td>Suppresses Mark: Martial: you can use only clubs, knives and staves</td></tr><tr><td><strong>Stickiness</strong></td><td>You can't put down, drop, give away or sell the cursed item. It can still be stolen</td></tr><tr><td><strong>Unhallowed</strong></td><td>Suppresses Mark: Hallowed. Corruption no longer harms you — but Purity no longer heals you either</td></tr><tr><td><strong>Unlucky</strong></td><td>Suppresses Mark: Fortunate</td></tr><tr><td><strong>Weakness</strong></td><td>Suppresses Mark: Strong</td></tr></tbody></table></div>
+    </article>
+    <nav class="prevnext" aria-label="Previous and next page"><a class="prev" href="/characters/marks/"><span>Previous</span>Marks</a><a class="next" href="/characters/levels-and-lots/"><span>Next</span>Levels and Lots</a></nav>
+    <footer class="footer">LAWS — Live Action World System · <a href="/">larplaws.com</a></footer>
+  </main>
+</div>
+<div class="scrim" hidden></div>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

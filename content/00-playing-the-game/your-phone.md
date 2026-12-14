@@ -1,0 +1,57 @@
+---
+title: Your Phone
+section: Playing the Game
+order: 1
+status: draft
+---
+
+# Your Phone
+
+**LAWS is played partly on your phone.** The **LAWS Companion** app holds your character, your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger) and the people you've met, and it's how you pick locks, read tags and identify strange items. It works offline, so no signal is needed once you've checked in.
+
+No phone, or a dead one? A marshal can do anything the app does, with a printed card.
+
+> [!note] Without Vocations
+> The app only exists in games that use Vocations. Without them, everything here is done on paper. See [Playing without Vocations](playing-without-vocations.md#without-the-app).
+
+## The app
+
+| Where | What you see |
+|---|---|
+| **Home** | Your character's name, picture and **QR code** — and one button, to **scan** |
+| **Swipe left** | Your **address book** (below) |
+| **Swipe down** | Your **character sheet** |
+| **Swipe right** on your picture | What you can *do*: **Scan a tag** (everyone), **Pick a lock** (if you have [Locks](../03-talents/guile.md#locks)), **Identify** (if you're a [Scholar](../06-vocations/scholar.md#identify)) |
+
+## Your address book
+
+**Scan someone's code, and they're in your address book.** It's one-way: scanning them doesn't put you in theirs.
+
+- Each entry shows their **name and picture**, with space underneath for your **notes**. You can add notes in the app, or on the website between games.
+- **Players' characters** go in it when you scan them. Some **NPCs** are already there: the GMs can make an NPC known to everyone. **Mules** (if your game allows them) never appear in anyone's.
+- **A GM who scans you** sees your character sheet instead.
+
+Your address book decides who you can deal with in the app:
+
+- Buy an [Exchange](../07-economy/merchants-and-trade.md#exchange) — you need both the Merchant and the other trader in yours.
+- Send a [Care Package](../07-economy/coin-and-the-bank.md#care-packages) of coin.
+- Name someone in a [Will](../06-vocations/scholar.md#create-will).
+- Watch someone, as a [Spy](../06-vocations/spy.md#what-spies-see).
+- Win Patrons, as an [Entertainer](../06-vocations/entertainer.md#find-patron): every real player in your book helps.
+
+Anyone can buy from a [Storefront](../07-economy/storefronts.md) or trade on the [Black Market](../07-economy/black-market.md) — those don't need an address book at all.
+
+## Tags
+
+**Tags carry nothing but a QR code.** To find out what you're holding, scan it: anyone can, and the app tells you what it is — *Healing Potion[4]*, *Scarce Reagent (Plant)*.
+
+Some finds are **real items** with a QR code — a necklace, a dagger, an idol. Those are a mystery until a Scholar [identifies](../06-vocations/scholar.md#identify) them.
+
+## Phones in a fight
+
+You can use your phone in a fight — to pick a lock while the battle rages, say — but it's risky:
+
+- **Phone in hand means nothing else in your hands.** Drop your weapon, your shield, everything.
+- **If a weapon or packet hits you while your phone is in your hand, you drop to 0 Grit** at once (see [Going down](../01-the-basics/grit-and-protection.md#going-down)).
+
+So keep it for the quiet moments.

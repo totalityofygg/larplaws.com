@@ -1,0 +1,102 @@
+---
+title: Tags
+section: Playing the Game
+order: 3
+status: draft
+---
+
+# Tags
+
+A **tag** is a small printed card with a QR code. It's how the game knows what you're carrying: scan it and the app tells you what it is (see [Your Phone](your-phone.md#tags)). A prop without a tag is just a prop; a tag without a prop, for gear, is no item at all (see [Physical items](../07-economy/goods.md#physical-items)).
+
+These are the tags a game needs, **with or without [Vocations](../06-vocations/index.md)**. With Vocations, crafters make them and sell them; without, the GMs print them and hand them out — see [Playing without Vocations](playing-without-vocations.md).
+
+> [!note] Proposed
+> A first list, pulled from every tag the rules mention. Raw materials and crafting goods (Ore, Lumber, Ink, Cloth and so on) are left out: they only matter with Vocations.
+
+## Gear
+
+Gear lasts until it's lost, stolen or broken. Each needs a **prop** with the tag attached.
+
+| Tag | What it's for | Made by |
+|---|---|---|
+| **Arms** | Any weapon that isn't a club, knife or staff — swords, axes, bows. Combat Talents need it | Smith |
+| **Silver Weapon** | Arms with Mark: Silver (blue tape) | Smith |
+| **Magic Weapon** | Arms with Mark: Enchanted, hitting by Magic (white tape) | Smith |
+| **Light Armor[1-3]** | Hides, Leather, Hardened Leather. Needs an Armor Talent | Tailor |
+| **Heavy Armor[4-6]** | Chain, Half Plate, Full Plate. Needs Combat's Armor Talents | Smith |
+| **Shield** | Blocks Melee and Bolts. Needs the Shield Talent | Smith |
+| **Steel Shield** | A Shield, plus Resist Magic once per Breather | Smith |
+| **Magic Shield** | A Shield, plus Resist Magic once per Breather. Can't be Shattered | Smith |
+| **Spellbook** (Novice, Adept, Expert) | A mage's book. Holds spells of its tier and below | Scholar |
+| **Holy Symbol** | Needed to use your Small God's gifts | Artist |
+| **Fetish** | Worn: Magic Bolt without a spellbook in hand | Artist |
+| **Tools** | Needed to pick locks | Artist |
+| **Key** | Opens one lock, forever | Smith |
+| **Arcane Lock** and **Arcane Key** | A container that only its Key opens, in the Ledger | Scholar |
+
+## Consumables
+
+Used up once used: crush the vial or tear the tag, then throw it away.
+
+### Healing and remedies
+
+| Tag | What it does | Made by |
+|---|---|---|
+| **Healing Potion[1-9]** | Drink it: Vocation Heal 1–9. Not on someone Incapacitated | Alchemist |
+| **Healing Salve[1-9]** | Applied by someone else: Vocation Heal 1–9. Works on the Incapacitated | Doctor |
+| **Bandage** | Remedy Bleeding: back up to 1 Grit | Doctor |
+| **Splint** | Remedy Maim | Doctor |
+| **Smelling Salts** | Remedy Stun | Doctor |
+| **Antitoxin** | Remedy Blight | Doctor |
+
+### Protection and resists
+
+| Tag | What it does | Made by |
+|---|---|---|
+| **Potion of Fortitude[1-7]** | Drink it: +1–7 Grit until a Breather. The only legal potion that adds Grit | Alchemist |
+| **Potion of Resist…** | Drink it: one Resist (the effect is on the tag), until used or a Breather | Alchemist |
+| **Armor Kit[1-3]** and **Armor Kit[4-6]** | Anyone: a Short Count repairs 1 Protection on armor of that type or lower. One use | Tailor, Smith |
+
+### On your weapon
+
+One coating per weapon at a time.
+
+| Tag | What it does | Made by |
+|---|---|---|
+| **Oil of Sharpness** | Your next hit calls Might 2 / 3 / 5 / 10 | Alchemist |
+| **Oil of Strength** | Resist Shatter until a Breather | Alchemist |
+| **Oil of Stickiness** | Resist Disarm and Shock until a Breather | Alchemist |
+| **Silverwash** | Your weapon is Silver until a Breather (blue tape) | Alchemist |
+| **Magicwash** | Your weapon is Magic until a Breather (white tape) | Alchemist |
+
+### Magic
+
+| Tag | What it does | Made by |
+|---|---|---|
+| **Scroll** (Novice, Adept, Expert) | Tear it to cast its spell once — anyone Literate can. A mage can bind a whole one into their spellbook between games | Scholar |
+
+## ILLEGAL
+
+Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
+
+| Tag | What it does | Made by |
+|---|---|---|
+| **Poison[2/3/5]** | Coat your Arms: every hit calls Blight 2 / 3 / 5 until a Breather | Spy |
+| **Assassin's Poison** | Skip the Death Blow count once: "Blight Death" on someone Incapacitated | Spy |
+| **Poppy Tincture** | Given by someone else: Grit 2 / 3 / 5 until a Breather | Doctor |
+| **Potion of Resist Death** | Death doesn't kill you until a Breather | Alchemist |
+| **Oil of Maiming** | Your next hit calls Maim | Alchemist |
+| **Oil of Death** | Your next hit calls Death | Alchemist |
+| **Skeleton Key** | Shows part or all of one lock's combination | Smith |
+| **Smuggler's Coat** | Keep 3 ILLEGAL tags when looted | Tailor |
+| **Forbidden Scroll** | A banned spell | Scholar |
+
+## With Vocations only
+
+These only do anything inside the Vocation system, so a game without it doesn't need them:
+
+- **Meals** and **Tainted Meals** (Cook)
+- **Jewelry**, **Regalia**, **Costumes** and **Instruments** (Artist, for Spies and Entertainers)
+- Every **raw material** and **crafting good** — Ore, Lumber, Gems, Reagents, Ink, Vellum, Cloth, Leather, Steel and the rest
+

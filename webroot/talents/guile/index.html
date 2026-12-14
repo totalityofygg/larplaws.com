@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guile — LAWS</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="/"><span class="brand-mark">LAWS</span><span class="brand-sub">Live Action World System</span></a>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="search">
+      <label class="visually-hidden" for="q">Search the rules</label>
+      <input id="q" type="search" placeholder="Search the rules" autocomplete="off">
+      <ol class="search-results" hidden></ol>
+    </div>
+    <nav class="toc" aria-label="Rules">
+<ul class="toc-top">
+<li><a href="/">Home</a></li>
+</ul>
+<details class="toc-section"><summary><a href="/playing-the-game/">Playing the Game</a></summary><ul>
+<li><a href="/playing-the-game/your-phone/">Your Phone</a></li>
+<li><a href="/playing-the-game/player-safety/">Player Safety</a></li>
+<li><a href="/playing-the-game/tags/">Tags</a></li>
+<li><a href="/playing-the-game/playing-without-vocations/">Playing without Vocations</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/the-basics/">The Basics</a></summary><ul>
+<li><a href="/the-basics/basic-concepts/">Basic Concepts</a></li>
+<li><a href="/the-basics/calls/">Calls</a></li>
+<li><a href="/the-basics/sources/">Sources</a></li>
+<li><a href="/the-basics/delivery/">Delivery</a></li>
+<li><a href="/the-basics/effects/">Effects</a></li>
+<li><a href="/the-basics/durations/">Durations</a></li>
+<li><a href="/the-basics/grit-and-protection/">Grit and Protection</a></li>
+<li><a href="/the-basics/fights-and-breathers/">Fights and Breathers</a></li>
+<li><a href="/the-basics/weapons-and-shields/">Weapons and Shields</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/characters/">Characters</a></summary><ul>
+<li><a href="/characters/character-creation/">Character Creation</a></li>
+<li><a href="/characters/birthright/">Birthright</a></li>
+<li><a href="/characters/destiny/">Destiny</a></li>
+<li><a href="/characters/marks/">Marks</a></li>
+<li><a href="/characters/curses/">Curses</a></li>
+<li><a href="/characters/levels-and-lots/">Levels and Lots</a></li>
+<li><a href="/characters/check-in-and-checkout/">Check-in and Checkout</a></li>
+</ul></details>
+<details class="toc-section" open><summary><a href="/talents/">Talents</a></summary><ul>
+<li><a href="/talents/combat/">Combat</a></li>
+<li><a href="/talents/guile/" class="current" aria-current="page">Guile</a></li>
+<li><a href="/talents/sorcery/">Sorcery</a></li>
+<li><a href="/talents/faith/">Faith</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/magic/">Magic</a></summary><ul>
+<li><a href="/magic/spellcasting/">Spellcasting</a></li>
+<li><a href="/magic/spells/">Spells</a></li>
+<li><a href="/magic/scrolls/">Scrolls</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/fate/">Fate</a></summary><ul>
+<li><a href="/fate/favor/">Favor</a></li>
+<li><a href="/fate/the-wheel/">The Wheel</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/vocations/">Vocations</a></summary><ul>
+<li><a href="/vocations/sessions-and-actions/">Sessions and Actions</a></li>
+<li><a href="/vocations/mules/">Mules</a></li>
+<li><a href="/vocations/professions/">Professions</a></li>
+<li><a href="/vocations/smith/">Smith</a></li>
+<li><a href="/vocations/tailor/">Tailor</a></li>
+<li><a href="/vocations/cook/">Cook</a></li>
+<li><a href="/vocations/doctor/">Doctor</a></li>
+<li><a href="/vocations/alchemist/">Alchemist</a></li>
+<li><a href="/vocations/scholar/">Scholar</a></li>
+<li><a href="/vocations/artist/">Artist</a></li>
+<li><a href="/vocations/entertainer/">Entertainer</a></li>
+<li><a href="/vocations/gathering/">Farmer, Hunter and Miner</a></li>
+<li><a href="/vocations/merchant/">Merchant</a></li>
+<li><a href="/vocations/spy/">Spy</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/economy/">Economy</a></summary><ul>
+<li><a href="/economy/coin-and-the-bank/">Coin and the Bank</a></li>
+<li><a href="/economy/storefronts/">Storefronts</a></li>
+<li><a href="/economy/merchants-and-trade/">Merchants and Trade</a></li>
+<li><a href="/economy/the-treasury/">The Treasury</a></li>
+<li><a href="/economy/prices/">Prices</a></li>
+<li><a href="/economy/black-market/">The Black Market</a></li>
+<li><a href="/economy/wages-and-patrons/">Tips and Patrons</a></li>
+<li><a href="/economy/theft/">Theft</a></li>
+<li><a href="/economy/commodities/">Commodities</a></li>
+<li><a href="/economy/raw-materials/">Raw Materials</a></li>
+<li><a href="/economy/goods/">Goods</a></li>
+</ul></details>
+<details class="toc-section"><summary><a href="/running-a-game/">Running a Game</a></summary><ul>
+<li><a href="/running-a-game/setting-up-a-game/">Setting Up a Game</a></li>
+<li><a href="/running-a-game/monster-creation/">Monster Creation</a></li>
+<li><a href="/running-a-game/destinies/">Destinies</a></li>
+<li><a href="/running-a-game/monsters/">Monsters</a></li>
+<li><a href="/running-a-game/the-kobold-test/">The Kobold Test</a></li>
+<li><a href="/running-a-game/the-gm-screen/">The GM Screen</a></li>
+<li><a href="/running-a-game/scripting/">Scripting</a></li>
+<li><a href="/running-a-game/item-ideas/">Item Ideas</a></li>
+<li><a href="/running-a-game/curse-ideas/">Curse Ideas</a></li>
+</ul></details>
+<ul class="toc-top toc-bottom">
+<li><a href="/glossary/">Glossary</a></li>
+</ul>
+</nav>
+  </aside>
+  <main id="main" class="content">
+    <p class="crumb"><a href="/talents/">Talents</a></p>
+    <p class="draft-banner">Draft rules — subject to change.</p>
+    <article>
+<h1 id="guile">Guile</h1>
+<blockquote><p>The Talents of thieves, assassins, monks, and loners. Every Talent on this page requires  <a href="/characters/marks/">Mark: Trickster</a>, plus the tier Mark of its list: Novice, Adept or Expert. Talents cost <strong>1 Lot</strong> each.</p></blockquote>
+<p>Talents that grant Strikes or Resists can be used once per Breather for every time you've purchased the Talent (up to 3 times).  Guile Resists and Remedies can't be given to others. A <strong>Stackable</strong> Talent can be bought up to 3 times; each purchase is another set of uses. The <strong>Requires</strong> column lists anything else a Talent needs.</p>
+<h2 id="novice">Novice<a class="anchor" href="#novice" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Talent</th><th>Requires</th><th>Stackable</th><th>What it does</th></tr></thead><tbody><tr><td>Armor[1]</td><td>—</td><td>—</td><td>Wear 1 point of Armor. Armor requires a tag.</td></tr><tr><td>Catching Hand</td><td>—</td><td>Yes</td><td>Resist Might, against one Missile attack</td></tr><tr><td>Disarm</td><td>—</td><td>Yes</td><td>Strike: Might Disarm</td></tr><tr><td>Fleet of Foot</td><td>—</td><td>Yes</td><td>Resist Slow</td></tr><tr><td>Hardy</td><td>—</td><td>—</td><td>+2 Grit</td></tr><tr><td>Locks[2]</td><td>Mark: Mechanical</td><td>—</td><td>Scanning a lock shows you the first 2 numbers of its combination</td></tr><tr><td>Archer</td><td>—</td><td>—</td><td>Use a bow: hold it in one hand and throw Might Bolts (silent Might 1) at will</td></tr><tr><td>Marksman[2]</td><td>Archer</td><td>Yes</td><td>Missile strike: Might 2</td></tr><tr><td>Parry</td><td>—</td><td>Yes</td><td>Resist Might, against one Melee attack</td></tr><tr><td>Resist Artifice</td><td>—</td><td>Yes</td><td>Resist one Artifice attack: a trap, or the Small God of Artifice's lightning</td></tr><tr><td>Sense Cursed</td><td>—</td><td>—</td><td>Touch: learn whether a person or item has the Trait Cursed</td></tr><tr><td>Unarmed[1]</td><td>—</td><td>—</td><td>Fight unarmed with very short boffers; can't be Disarmed</td></tr></tbody></table></div>
+<h2 id="adept">Adept<a class="anchor" href="#adept" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Talent</th><th>Requires</th><th>Stackable</th><th>What it does</th></tr></thead><tbody><tr><td>Armor[2]</td><td>Armor[1]</td><td>—</td><td>Wear  up to 2 points of Armor. Armor requires a tag.</td></tr><tr><td>Locks[3]</td><td>Locks[2]</td><td>—</td><td>Scanning a lock shows you the first 3 numbers</td></tr><tr><td>Marksman[3]</td><td>Marksman[2]</td><td>Yes</td><td>Missile strike: Might 3</td></tr><tr><td>Mighty</td><td>Hardy</td><td>—</td><td>+2 Grit</td></tr><tr><td>Pressure Point</td><td>Unarmed[1]</td><td>Yes</td><td>Strike (unarmed): "Might Paralyze" (Paralyzed lasts only a Short Count)</td></tr><tr><td>Second Wind</td><td>—</td><td>—</td><td>Remedy Stun</td></tr><tr><td>Stun</td><td>—</td><td>Yes</td><td>Strike: Might Stun</td></tr><tr><td>Turning Palm</td><td>—</td><td>—</td><td>When a missile Might hit lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather</td></tr><tr><td>Unarmed[2]</td><td>Unarmed[1]</td><td>—</td><td>Longer unarmed weapons</td></tr></tbody></table></div>
+<h2 id="expert">Expert<a class="anchor" href="#expert" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Talent</th><th>Requires</th><th>Stackable</th><th>What it does</th></tr></thead><tbody><tr><td>Armor[3]</td><td>Armor[2]</td><td>—</td><td>Wear  up to 3 points of Armor. Armor requires a tag.</td></tr><tr><td>Locks[4]</td><td>Locks[3]</td><td>—</td><td>Scanning a lock shows you the whole combination: open any lock in the game</td></tr><tr><td>Marksman[5]</td><td>Marksman[3]</td><td>Yes</td><td>Strike (missile): Might 5</td></tr><tr><td>Riposte</td><td>—</td><td>—</td><td>When a melee Might hit lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather</td></tr><tr><td>Unarmed[3]</td><td>Unarmed[2]</td><td>—</td><td>Longest unarmed weapons</td></tr><tr><td>Waylay</td><td>—</td><td>Yes</td><td>Strike from behind: "Might Knockout"</td></tr></tbody></table></div>
+<h2 id="legend">Legend<a class="anchor" href="#legend" aria-label="Link to this section">#</a></h2>
+<aside class="callout callout-question"><div class="callout-title">Open</div><p>Guile's Legend trait. It deserves something that fits self-reliance, not just a bigger number.</p></aside>
+<h2 id="locks">Locks<a class="anchor" href="#locks" aria-label="Link to this section">#</a></h2>
+<p>Locks in LAWS are real <strong>4-number combination locks</strong> with a QR code on the back. To pick one you need <strong>Tools</strong> — a real set of picks with the tag attached. Scan the lock in the app, and your <strong>Locks</strong> Talent decides how many numbers you're shown, from the left:</p>
+<div class="table-wrap"><table><thead><tr><th>Talent</th><th>You're shown</th><th>Left to try</th></tr></thead><tbody><tr><td>Locks[1] (from <a href="/characters/marks/">Mark: Mechanical</a>)</td><td>the 1st number</td><td>1,000 combinations — very tough</td></tr><tr><td>Locks[2]</td><td>the first 2</td><td>100 — it takes a while</td></tr><tr><td>Locks[3]</td><td>the first 3</td><td>10</td></tr><tr><td>Locks[4]</td><td>all 4</td><td>none — any lock in the game opens</td></tr></tbody></table></div>
+<p><em>Example:</em> the combination is 7-2-3-6. With Locks[1] you see <strong>7</strong>, and still have to work through the other three dials.</p>
+<aside class="callout callout-note"><div class="callout-title">Without Vocations</div><p>No app, so no scanning. Each lock comes with sealed cards marked "first 1", "first 2" and "first 3"; open the cards up to your Locks level. Keys simply come with the combination written on them. See <a href="/playing-the-game/playing-without-vocations/#without-the-app">Playing without Vocations</a>.</p></aside>
+<h3 id="keys">Keys<a class="anchor" href="#keys" aria-label="Link to this section">#</a></h3>
+<p>A <strong>key</strong> is a physical key with a QR code on a string. Anyone can use one: scan the lock, then scan the key. The app gives you the combination — and <strong>ties that key to that lock forever</strong>. It will never open anything else. Keys are made by Smiths.</p>
+<h2 id="poison">Poison<a class="anchor" href="#poison" aria-label="Link to this section">#</a></h2>
+<p>Poison is generic: Spies make <strong>Poison[2/3/5]</strong> tags, and <strong>anyone</strong> can coat their Arms with one — no Talent needed. <strong>Every hit that lands</strong> then calls "Blight 2", "Blight 3" or "Blight 5" until they take a Breather. Poison is highly illegal — see <a href="/economy/black-market/#illegal-goods">Spies</a>.</p>
+    </article>
+    <nav class="prevnext" aria-label="Previous and next page"><a class="prev" href="/talents/combat/"><span>Previous</span>Combat</a><a class="next" href="/talents/sorcery/"><span>Next</span>Sorcery</a></nav>
+    <footer class="footer">LAWS — Live Action World System · <a href="/">larplaws.com</a></footer>
+  </main>
+</div>
+<div class="scrim" hidden></div>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

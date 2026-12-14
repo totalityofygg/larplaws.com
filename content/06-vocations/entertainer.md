@@ -1,0 +1,119 @@
+---
+title: Entertainer
+section: Vocations
+order: 10
+status: draft
+---
+
+# Entertainer
+
+Entertainers **perform**. They make nothing that lasts — that's the Artist — but every Entertainer who plays an event raises the game's [Culture](artist.md#culture), and the higher the Culture, the better they're paid.
+
+Entertainers have two things they can do.
+
+## At a glance
+
+| Action | Action Cost |
+|---|---|
+| Collect Tip | 1 or more: 2 coins each, plus the Culture tier |
+| Find Patron (once per Session) | The Patron's cost, at least 1 |
+| Poisoned Chalice (ILLEGAL) | The Patron's cost, plus an ILLEGAL material |
+| Care Package (send coin) | 1 |
+
+## Performing with
+
+Each Session, an Entertainer **performs with one luxury good** from their Ledger, made by an [Artist](artist.md#fine-goods). Choose before you spend your Actions:
+
+| Good | What it does |
+|---|---|
+| **Regalia** | Raises your chance of finding a Patron (see below). Wears out after 8 events: the patrons grow bored of it |
+| **Instrument** | **+1 coin per Action** on Collect Tip. Wears out after 8 events: bows break, strings snap, and drum heads puncture |
+| **Costume** | A Patron you win gives **25% more**. Wears out after 8 events |
+
+Only one counts at a time. Without any, you have the base tips and a 15% Patron chance.
+
+## Collect Tip
+
+Spend Actions on tips: **each Action earns 2 coins, plus the game's [Culture tier](artist.md#culture)**, from the Treasury. Two coins is what an Action is worth anywhere else, so an Entertainer starts level with everyone, and pulls ahead as Culture grows:
+
+| Culture | Tier | Coins per Action |
+|---|---|---|
+| 0–9 | 0 | 2 |
+| 10–29 | 1 | 3 |
+| 30–59 | 2 | 4 |
+| 60–99 | 3 | 5 |
+| 100+ | 4 | 6 |
+
+*Example:* Culture is 34, which is tier 2. A level 5 Entertainer spends 4 Actions on tips: 4 coins each, 16 coins. Performing with an Instrument, it's 20.
+
+## Find Patron
+
+Each Session, the Treasury posts a **Patron board**, like the Commission board. Patrons are wealthy NPCs, chosen at random; the higher the Culture, the more of them there are, and GMs can add more at any time.
+
+**Each Patron has a cost in Actions** — at least 1 — and **a gift**: goods (never coin) for the Entertainer who wins them over. The bigger the Patron, the more Actions it takes and the better the gift. You can only try for a Patron whose cost you can pay.
+
+**Once per Session**, pick a Patron from the board — first come, first served — spend its Actions, and roll. Your chance depends on the **Regalia** you're performing with:
+
+| Regalia | Chance |
+|---|---|
+| None | 15% |
+| Mundane | 25% |
+| Uncommon | 50% |
+| Scarce | 75% |
+| Fabled | 100% |
+
+**Who you know helps.** Add **+1% for every real player** in your [address book](../00-playing-the-game/your-phone.md#your-address-book), **up to +25%** — players' characters, not Mules or NPCs. An Entertainer who's met everyone is welcome everywhere.
+
+*Example:* performing with Uncommon Regalia, with 18 players in my address book, my chance is 50% + 18% = **68%**.
+
+Win, and the gift is yours — **25% more** if you're performing with a Costume (the GM adds the extra goods). Lose, and the Actions are spent anyway.
+
+**Patrons come back.** They cycle through the game and may show up on the board again. If you've won a particular Patron before, you get **+10%** on your chance with them, each time you've had them.
+
+### Sizing a gift
+
+A Patron's gift should be worth about **8 coins for every Action** it costs:
+
+| Patron's cost | Gift worth about | For example |
+|---|---|---|
+| 1 Action | 8 | 3 Meals and a Hide |
+| 4 Actions | 32 | A Steel Shield and some Vellum |
+| 10 Actions | 80 | A Magic Weapon and a suit of Heavy Armor |
+
+That makes a Patron a good bet with decent Regalia — at 50%, each Action is worth about 4 coins, twice what an Action makes elsewhere — and a poor one without it. The gifts are goods the GM adds to the game, so they cost the Treasury no coin.
+
+## In game
+
+Once per Session each, depending on your tier:
+
+| Tier | Call | What it does |
+|---|---|---|
+| Novice | "Voice Vocation Remedy Sleep" | Wakes everyone who hears you |
+| Adept | "Voice Vocation Remedy Silence" | Everyone who hears you can speak and cast again |
+| Expert | "Voice Vocation Remedy Slow" | Everyone who hears you can move freely again |
+
+Like any Voice call, it doesn't affect you. It's a **Vocation** call, so it can't be Resisted.
+
+## ILLEGAL
+
+### Poisoned Chalice
+
+Why charm a Patron when you can inherit from them? Instead of rolling to win a Patron, poison them: spend **the Patron's cost in Actions and an ILLEGAL material**. It counts as your one Patron attempt for the Session.
+
+- **Only Novice and Adept Patrons** (a cost of 6 or less). Expert Patrons have food tasters.
+- **A dead Patron is gone from the game for good.** They never come back to the board, and anyone who'd won them before loses their repeat bonus with them.
+- The GMs are always told.
+
+Then roll:
+
+| Chance | What happens |
+|---|---|
+| 50% | **The Patron dies, and you get away with it.** You receive their whole gift |
+| 20% | **The Patron dies, and you get away with some of it.** You receive their gift, less 25% |
+| 15% | **The Patron lives.** Nothing happens; the Actions and the material are spent |
+| 10% | **The Patron lives, and denounces you.** You're [fined](../07-economy/coin-and-the-bank.md#fines) the worth of their gift |
+| 5% | **The Patron dies, and you're discovered.** The State seizes the gift, fines you **twice** its worth, and until the fine is paid, anyone who scans your card sees **WANTED: Poisoner** |
+
+A [Poisoner's Ring](artist.md#poisoners-ring) shifts the odds in your favor.
+
+You can target a Patron you know a rival Entertainer depends on — but you'd need to have learned that in game.

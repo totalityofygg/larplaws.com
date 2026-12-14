@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="/"><span class="brand-mark">LAWS</span><span class="brand-sub">Live Action World System</span></a>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="search">
+      <label class="visually-hidden" for="q">Search the rules</label>
+      <input id="q" type="search" placeholder="Search the rules" autocomplete="off">
+      <ol class="search-results" hidden></ol>
+    </div>
+    {{nav}}
+  </aside>
+  <main id="main" class="content">
+    {{crumb}}
+    {{draft}}
+    <article>
+{{content}}
+    </article>
+    <nav class="prevnext" aria-label="Previous and next page">{{prevnext}}</nav>
+    <footer class="footer">LAWS — Live Action World System · <a href="/">larplaws.com</a></footer>
+  </main>
+</div>
+<div class="scrim" hidden></div>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
