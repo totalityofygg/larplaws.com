@@ -9,10 +9,13 @@ status: draft
 
 The L.A.W.S. rules have eight basic concepts.
 
-* Your L.A.W.S. character has **Marks** (permanent parts of your character), and **Talents** (the things your character can do)
-* **Effects** apply **Traits** to your character during the course of the game. These Traits can be good or bad -- but temporary.
-* **Remedies** remove **Traits** from your character, while **Resists** prevent an **Effect** from applying a Trait in the first place.
-* Finally, **Senses** allow another character to know if  you have a particular **Trait** or **Mark**; and **Curses** can suppress Marks, give you Traits, or do something even stranger.
+> Your L.A.W.S. character has **Marks** (permanent parts of your character), and **Talents** (the things your character can do)
+> 
+>**Effects** apply **Traits** to your character during the course of the game. These Traits can be good or bad -- but temporary.
+>
+>**Remedies** remove **Traits** from your character, while **Resists** prevent an **Effect** from applying a Trait in the first place.
+>
+> Finally, **Senses** allow another character to know if  you have a particular **Trait** or **Mark**; and **Curses** can suppress Marks, give you Traits, or do something even stranger.
 
 | Concept                                  | What it is                                                                                                                                    |
 | ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
