@@ -6,19 +6,11 @@ status: draft
 ---
 # The Basics
 
-The L.A.W.S. rules are a simple system to get your LARP off the ground, with an associated app to help you manage your character both during the game as well as during the "game between the games".  The rules are completely free, but if TK TK TK the management screen and app for $10/month (or $100/year).  You can check it out for a month for free!
+The L.A.W.S. rules are a simple system to get your LARP off the ground, with an optional associated app.
 
-A note on AI.  I used Claude to help me make the website and the app, but the rules themselves are from notes I've had over the past 20 years.  
+I used Claude to help me make the website and the app, but the rules themselves are from notes I've accumulated over the past 25 years of both running and playing LARPs in the northeastern U.S.
 
-I ran 2 LARPs and participated in many more.  Put my bona fides in there.
-
-
-
-
-
-
-Everything that happens in a LAWS fight is spoken out loud as a **call**. When someone hits you — with a sword, an arrow or a thrown spell packet — they say what the hit does, and you act it out.
-
+---
 
 - **[Basic Concepts](basic-concepts.md)** — the eight ideas everything else is built on: Marks, Talents, Effects, Traits, Remedies, Resists, Senses and Curses.
 - **[Calls](calls.md)** — how to say what your hit does.

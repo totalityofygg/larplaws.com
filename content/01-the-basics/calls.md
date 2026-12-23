@@ -9,7 +9,9 @@ status: draft
 
 **Calls** are the verbalization of how you interact with the environment.  When an attack lands or a spell finds its mark, you say what it does.
 
-The goal in LAWS is to say as little as possible during combat in order to make it easy to hear spells, effects, and resistances in the heat of melee.
+Everything that happens in a LAWS fight is spoken out loud as a **call**. When someone hits you — with a sword, an arrow or a thrown spell packet — they say what the hit does, and you act it out.
+
+That said, the goal in LAWS is to say as little as possible during combat in order to make it easy to hear spells, effects, and resistances in the heat of melee.
 
 ## The basic call
 
