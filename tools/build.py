@@ -11,6 +11,7 @@ webroot/. Python 3 standard library only — nothing to install.
 Folders whose names start with "_" (e.g. _design-notes) are never published.
 """
 import argparse, html, json, os, re, shutil, sys
+from urllib.parse import quote, unquote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,6 +19,7 @@ CONTENT = ROOT / "content"
 WEBROOT = ROOT / "webroot"
 TOOLS = ROOT / "tools"
 SITE_NAME = "LAWS"
+IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif")
 HERO = ('<div class="hero"><img src="/assets/logo.png" width="720" height="1005" '
         'alt="LAWS: a deer skull with antlers, a sword running down through it, and the letters L, A, W and S around it"></div>')
 
@@ -51,8 +53,20 @@ def read_page(path):
 ALLOWED_TAGS = re.compile(r"</?(em|strong|b|i|u|br|center|sup|sub|small|span|kbd)(\s[^<>]*)?/?>", re.I)
 
 class Inline:
-    def __init__(self, link_resolver):
+    def __init__(self, link_resolver, image_resolver=None):
         self.resolve = link_resolver
+        self.resolve_image = image_resolver or (lambda u: (u, True))
+
+    def image(self, target, alt, size):
+        src, ok = self.resolve_image(target)
+        if not ok:
+            return f'<span class="deadlink" title="Image not found">[image: {html.escape(target)}]</span>'
+        attrs = ""
+        m = re.match(r"^(\d+)(?:x(\d+))?$", (size or "").strip())
+        if m:
+            attrs += f' width="{m.group(1)}"' + (f' height="{m.group(2)}"' if m.group(2) else "")
+        return (f'<img src="{html.escape(src, quote=True)}" alt="{html.escape(alt, quote=True)}"'
+                f'{attrs} loading="lazy">')
 
     def __call__(self, text):
         stash = []
@@ -61,6 +75,20 @@ class Inline:
             return f"\x00{len(stash)-1}\x00"
         # code spans
         text = re.sub(r"`([^`]+)`", lambda m: keep(f"<code>{html.escape(m.group(1))}</code>"), text)
+        # images: Obsidian ![[file.png|300]] and Markdown ![alt|300](file.png)
+        def obs_img(m):
+            name, opt = m.group(1).strip(), (m.group(2) or "").strip()
+            size = opt if re.match(r"^\d+(x\d+)?$", opt) else ""
+            alt = "" if size else opt
+            return keep(self.image(name, alt or Path(name).stem.replace("-", " ").replace("_", " "), size))
+        text = re.sub(r"!\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]", obs_img, text)
+        def md_img(m):
+            alt, url = m.group(1), m.group(2).strip("<>")
+            size = ""
+            if "|" in alt:
+                alt, _, size = alt.rpartition("|")
+            return keep(self.image(url, alt.strip(), size))
+        text = re.sub(r"!\[([^\]]*)\]\((<[^>]+>|[^)\s]+)(?:\s+\"[^\"]*\")?\)", md_img, text)
         # allowed raw html tags
         text = ALLOWED_TAGS.sub(lambda m: keep(m.group(0)), text)
         # links [text](url)
@@ -362,8 +390,39 @@ def make_resolver(page, pages, src_root):
     return resolve
 
 
+def make_image_resolver(page, images):
+    by_rel, by_name = images
+    def resolve(url):
+        if re.match(r"^(https?:|data:|/)", url):
+            return url, True
+        u = unquote(url)
+        here = os.path.normpath(os.path.join(os.path.dirname(page.rel.as_posix()), u)).replace("\\", "/")
+        for cand in (here, os.path.normpath(u).replace("\\", "/")):
+            if cand in by_rel:
+                return by_rel[cand], True
+        hit = by_name.get(Path(u).name.lower())
+        return (hit, True) if hit else (url, False)
+    return resolve
+
+
+def collect_images(src):
+    by_rel, by_name = {}, {}
+    for p in sorted(src.rglob("*")):
+        rel = p.relative_to(src)
+        if not p.is_file() or p.suffix.lower() not in IMAGE_EXTS:
+            continue
+        if any(part.startswith(("_", ".")) for part in rel.parts):
+            continue
+        r = rel.as_posix()
+        url = "/images/" + quote(r[len("images/"):] if r.startswith("images/") else r)
+        by_rel[r] = url
+        by_name.setdefault(p.name.lower(), url)
+    return by_rel, by_name
+
+
 def plain_text(body):
     t = re.sub(r"```.*?```", " ", body, flags=re.S)
+    t = re.sub(r"!\[\[[^\]]*\]\]|!\[[^\]]*\]\([^)]*\)", " ", t)
     t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
     t = re.sub(r"[#>*_`|\-]+", " ", t)
     t = re.sub(r"\[!\w+\]", " ", t)
@@ -384,6 +443,11 @@ def build(src):
                 shutil.rmtree(child) if child.is_dir() else child.unlink()
     WEBROOT.mkdir(exist_ok=True)
     shutil.copytree(TOOLS / "static", WEBROOT / "assets", dirs_exist_ok=True)
+    images = collect_images(src)
+    for r in images[0]:
+        dest = WEBROOT / "images" / (r[len("images/"):] if r.startswith("images/") else r)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src / r, dest)
 
     search = []
     dead = []
@@ -393,7 +457,12 @@ def build(src):
             href, ok = _r(url)
             if not ok: dead.append((_pg.rel.as_posix(), url))
             return href, ok
-        md = Markdown(Inline(tracking))
+        img_resolver = make_image_resolver(pg, images)
+        def img_tracking(url, _r=img_resolver, _pg=pg):
+            src_url, ok = _r(url)
+            if not ok: dead.append((_pg.rel.as_posix(), url))
+            return src_url, ok
+        md = Markdown(Inline(tracking, img_tracking))
         body_html = md.convert(pg.body)
         if not re.search(r"^#\s", pg.body, re.M):
             body_html = f"<h1>{html.escape(pg.title)}</h1>\n" + body_html
@@ -427,9 +496,9 @@ def build(src):
                        "x": plain_text(pg.body)[:6000]})
 
     (WEBROOT / "assets" / "search.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
-    print(f"Built {len(pages)} pages into {WEBROOT}")
+    print(f"Built {len(pages)} pages and {len(images[0])} images into {WEBROOT}")
     if dead:
-        print(f"{len(dead)} links point at unpublished pages (shown as plain text):")
+        print(f"{len(dead)} links point at unpublished pages or missing images (shown as plain text):")
         for f, u in dead:
             print(f"  {f}: {u}")
 
@@ -441,7 +510,8 @@ def sync_from(vault):
     if CONTENT.exists():
         shutil.rmtree(CONTENT)
     def ignore(d, names):
-        return [n for n in names if n.startswith(("_", ".")) or (not n.endswith(".md") and not (Path(d) / n).is_dir())]
+        return [n for n in names if n.startswith(("_", ".")) or
+                (not n.lower().endswith((".md",) + IMAGE_EXTS) and not (Path(d) / n).is_dir())]
     shutil.copytree(vault, CONTENT, ignore=ignore)
     print(f"Copied rules from {vault} into {CONTENT}")
 

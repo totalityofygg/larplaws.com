@@ -115,6 +115,8 @@ article li > ul, article li > ol { margin: .25em 0 0; }
 article code { font: .88em var(--mono); background: var(--paper-2); padding: .1em .35em; border-radius: 3px; }
 article pre { background: #1f1d1a; color: #ece6da; padding: 16px 18px; border-radius: 6px; overflow-x: auto; line-height: 1.45; }
 article pre code { background: none; padding: 0; color: inherit; font-size: 14px; }
+article img { max-width: 100%; height: auto; }
+article p > img:only-child { display: block; margin: 1.2em auto; }
 article hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
 article blockquote { margin: 1em 0; padding: .2em 1.1em; border-left: 3px solid var(--rule); color: var(--ink-soft); }
 .deadlink { border-bottom: 1px dotted var(--ink-soft); }

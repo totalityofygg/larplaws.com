@@ -47,6 +47,15 @@ Anything outside `webroot/` is never served.
 
 To rebuild from `content/` without re-copying the vault, run `python3 tools/build.py` with no arguments.
 
+## Images
+
+Put images anywhere in the vault except folders starting with `_` (a top-level `images` folder is tidiest). Both kinds of image link work:
+
+- Obsidian's own: `![[skull.png]]`, or `![[skull.png|300]]` for 300 pixels wide.
+- Standard Markdown: `![A deer skull](images/skull.png)`, or `![A deer skull|300](images/skull.png)`.
+
+The build copies them into `webroot/images/` and reports any image it can't find. Write a short description where you can (the second form, or `![[skull.png|A deer skull]]`): screen readers read it aloud.
+
 ## How pages become URLs
 
 - Folder number prefixes are dropped: `01-the-basics/effects.md` → `/the-basics/effects/`.
