@@ -9,9 +9,9 @@ status: draft
 
 A starter list. Each game can add its own.
 
-- Spells are called by **Magic**. With Elemental Bolt or Poison Bolt, a mage can cast any of them by Nature or Blight instead — see [Other Sources](#other-sources).
+- Spells are called by **Magic**. With Elemental Bolt or Poison Bolt, a mage can cast any of them by Nature or Blight instead -- see [Other Sources](#other-sources).
 - **Voice** spells reach everyone who hears them and meets the Qualifier, and never include the caster.
-- **Aura** spells go on yourself only, and fire on anyone who hits you with a melee weapon. They aren't one and done: they **fire on every melee hit until your next Breather**, which makes a mage with an Aura a poison pill. See [Aura](../01-the-basics/delivery.md#aura).
+- **Aura** spells go on yourself only, and fire on anyone who hits you with a Melee attack. They aren't one and done: they **fire on every melee hit until your next Breather**, which makes a mage with an Aura a poison pill. See [Aura](../01-the-basics/delivery.md#aura).
 - **Touch** spells can't be used in combat, and only work on someone who lets the packet touch them. See [Using Touch abilities](../00-playing-the-game/player-safety.md#using-touch-abilities).
 - **Remedy** spells are thrown (or **Voice**), so you can free a friend in the middle of a fight.
 - See [Spellcasting](spellcasting.md) for how casting works.
@@ -102,8 +102,8 @@ A starter list. Each game can add its own.
 
 ## Other Sources
 
-Mages cast by **Magic** by default, and can learn **Nature** and **Blight** — nothing else. To cast by one of those, buy its Talent from [Sorcery](../03-talents/sorcery.md): **Elemental Bolt** (Nature) or **Poison Bolt** (Blight). Elemental Bolt, for example, lets you cast any of your spells by Magic *or* Nature — "Nature 3" instead of "Magic 3".
+Mages cast by **Magic** by default, and can learn **Nature** and **Blight** -- nothing else. To cast by one of those, buy its Talent from [Sorcery](../03-talents/sorcery.md): **Elemental Bolt** (Nature) or **Poison Bolt** (Blight). Elemental Bolt, for example, lets you cast any of your spells by Magic *or* Nature -- "Nature 3" instead of "Magic 3".
 
-That's useful against creatures that Resist Magic, or that are weak to Nature.
+This can be useful against creatures that Resist Magic, or that are weak to Nature.
 
 **Purity, Corruption, Law, Chaos and Artifice belong to the Small Gods.** Mages can't learn to cast by them; only [Initiates](../03-talents/faith.md) can.
