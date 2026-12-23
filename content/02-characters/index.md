@@ -7,7 +7,7 @@ status: draft
 
 # Characters
 
-A LAWS character is built from **Marks** — permanent parts of who you are — and **Talents**, the things you can do. Your Birthright and Destiny give you your first Marks; everything else you buy with Lots.
+A LAWS character is built from **Marks** -- permanent parts of who you are -- and **Talents**, the things you can do. Your Birthright and Destiny give you your first Marks; everything else you buy with Lots.
 
 - **[Character Creation](character-creation.md)** — making a character, step by step.
 - **[Birthright](birthright.md)** — what you are, and the Marks it grants.
