@@ -17,6 +17,10 @@ Calls follow this basic formula:
 
 > **[Source] [Effect or number]**
 
+* A **[Source](sources.md)** is where an Effect draws its power from
+* An **[Effect](effects.md)** applies a Trait to your character
+* A **number** subtracts (damages) or adds (heals) that number of points to your **[Grit](grit-and-protection.md)**
+  
 For example, if you were to say:
 - "**Might 2**",  you would deal 2 points of Might damage with your weapon strike
 - "**Magic**", you would deal 1 point of Magic damage (the 1 is implied, never spoken).
@@ -34,21 +38,14 @@ If you hear a number, that's the number of **points of that Source**. Whether po
 A full call adds a little extra information:
 > [Delivery and Qualifier]  **[Source] [Duration] [Effect or number]**
 
-**Delivery** is one of three types:  Weapon (getting hit on the body with a boffer weapon); Packet (an arrow or spell that hits you or your shield); or Voice (speaking aloud).
+A **[Delivery](delivery.md)** is how an effect reaches you (a weapon, a packet, someone's voice, etc.).  Sometimes a Delivery needs to be narrowed down with a **Qualifier** ("Voice to all", for example). 
 
-**Weapon** and **Packet** calls never need to specify a Delivery or Qualifier.  What they legally hit implies how it was delivered ("it was with a sword") and the Qualifier ("and it hit *me*")
+A **[Duration](durations.md)** is the amount of time a Trait is applied to your character until it "wears off"
 
-**Voice**, on the other hand, requires a **Qualifier**:
-- **to allies** -- your side only.
-- **to all** -- everyone who hears it.
-- **to [Mark or Trait]** -- only those who have it: "to Hallowed", "to Profane", "to Bleeding".
-- **including Self** -- added to any of these when the caller is affected too. Otherwise a Voice call never affects the caller.
-
-The only Delivery you ever really need to worry about is **Voice**. Packet and weapon calls don't need one, because the hit picks the target.
-
-- "**Voice, to Hallowed: Purity 2**" - everyone who hears this and has Mark: Hallowed is healed 2.
-- "**Magic Root**" -  You can't move from where you're standing until you take a [Breather](fights-and-breathers.md).
-- "**Chaos Fear**" -  You must flee until whatever created the fear is no longer in sight.  The effect ends when you take a [Breather](fights-and-breathers.md).
+For example, if you were to say:
+- "**Voice, to Hallowed: Purity 2**" -- everyone who hears this and has Mark: Hallowed is healed 2.
+- "**Magic Root**" --  You can't move from where you're standing until you take a [Breather](fights-and-breathers.md).
+- "**Chaos Fear**" --  You must flee until whatever created the fear is no longer in sight.  The effect ends when you take a [Breather](fights-and-breathers.md).
 
 Most calls stay two words. The extra parts only appear when they're needed.
 
@@ -63,4 +60,4 @@ Most calls stay two words. The extra parts only appear when they're needed.
 
 ## Protected words
 
-No word is ever used for two different things. A Source is never also an Effect, a Delivery, a Mark or a Trait. That's why the Source is called **Corruption** (Death is an Effect), and why **Packet** is a Delivery, not a Source -- an ordinary arrow is silent, like any other Might 1 hit.
+No word is ever used for two different things. A Source is never also an Effect, a Delivery, a Mark or a Trait. That's why the Source is called **Corruption** (Death is an Effect), and why **Missile** is a Delivery, not a Source -- an ordinary arrow is silent, like any other Might 1 hit.
