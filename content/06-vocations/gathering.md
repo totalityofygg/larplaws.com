@@ -1,7 +1,7 @@
 ---
 title: Farmer, Hunter and Miner
 section: Vocations
-order: 11
+order: 8
 status: draft
 ---
 

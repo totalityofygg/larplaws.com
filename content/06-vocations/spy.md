@@ -1,7 +1,7 @@
 ---
 title: Spy
 section: Vocations
-order: 16
+order: 12
 status: draft
 ---
 

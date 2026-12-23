@@ -1,7 +1,7 @@
 ---
 title: Entertainer
 section: Vocations
-order: 10
+order: 7
 status: draft
 ---
 

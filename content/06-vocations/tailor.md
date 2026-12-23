@@ -1,7 +1,7 @@
 ---
 title: Tailor
 section: Vocations
-order: 4
+order: 13
 status: draft
 ---
 

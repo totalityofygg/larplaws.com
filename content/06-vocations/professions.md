@@ -42,7 +42,7 @@ Put goods to use. Consumers aren't very profitable -- but they, and only they, c
 | **[Doctor](doctor.md)**           | Cloth, Lumber, Reagents        | Makes Bandages, Splints, Antitoxin, Smelling Salts and Healing Salves. **In game:** Diagnose, Stabilize                                                                                                                                                            |
 | **[Entertainer](entertainer.md)** | Regalia, Instruments, Costumes | **Collect Tip** and **Find Patron**; raises Culture just by playing. **In game:** Voice Remedy Sleep, Silence, Slow                                                                                                                                                |
 | **[Scholar](scholar.md)**         | Hide, Reagents                 | Makes Ink, Vellum, Scrolls and Spellbooks; **Create Will**. **In game:** Identify, Research                                                                                                                                                                        |
-| ** [Spy](spy.md)**                | Reagents, Jewelry              | Intrigue and influence; Jewelry pays for Bribes, bought through a Fence so nobody knows. **Makes Poison** -- it's illegal, so no Alchemist will touch it. Works under a **cover profession**. Fences, Bribes and Gambits on the Black Market; Inspect; Assess Bank |
+| **[Spy](spy.md)**                 | Reagents, Jewelry              | Intrigue and influence; Jewelry pays for Bribes, bought through a Fence so nobody knows. **Makes Poison** -- it's illegal, so no Alchemist will touch it. Works under a **cover profession**. Fences, Bribes and Gambits on the Black Market; Inspect; Assess Bank |
 
 ## Distribution
 

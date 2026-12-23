@@ -1,7 +1,7 @@
 ---
 title: Alchemist
 section: Vocations
-order: 7
+order: 3
 status: draft
 ---
 # Alchemist

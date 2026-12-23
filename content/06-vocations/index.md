@@ -7,7 +7,8 @@ status: draft
 
 # Vocations
 
-!note  Vocations are optional, though several Talents and make use of them. Tracking Vocations can be done with the [L.A.W.S. Companion](../00-playing-the-game/your-phone.md).
+> [!note]
+> Vocations are optional, though several Talents make use of them. Tracking Vocations can be done with the [L.A.W.S. Companion](../00-playing-the-game/your-phone.md).
 
 >**Vocations are your character's other pursuits:**  gathering raw materials, turning them into goods, or putting goods to use. 
 

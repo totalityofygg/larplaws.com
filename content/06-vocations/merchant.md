@@ -1,7 +1,7 @@
 ---
 title: Merchant
 section: Vocations
-order: 15
+order: 9
 status: draft
 ---
 

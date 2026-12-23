@@ -1,7 +1,7 @@
 ---
 title: Artist
 section: Vocations
-order: 9
+order: 4
 status: draft
 ---
 
