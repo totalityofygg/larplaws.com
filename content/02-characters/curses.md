@@ -34,7 +34,7 @@ A Remedy lifts only its own kind: Remedy Curse won't touch a Greater Curse, and 
 | Curse of…        | What it does                                                                                                                     |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | **Anathema**     | Purity no longer heals you -- only a **Vocation Heal** from a potion, a salve or a Doctor can. On a monster: it can't regenerate |
-| **Brittle**      | A Breather doesn't repair your Armor; only an Armor Kit can                                                                      |
+| **Brittle**      | A Breather doesn't repair your Armor unless you use an Armor Kit, even if it's Light Armor                                        |
 | **Brittlebones** | Suppresses Mark: Stonebones                                                                                                      |
 | **Death's Door** | Your Bleed Count is reduced to a count of 50 before you die                                                                      |
 | **Doomed**       | If you spin the [Wheel](../05-fate/the-wheel.md#doomed), Comatose and Reincarnated count as Dead: a one-in-four chance of death  |

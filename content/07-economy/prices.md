@@ -65,12 +65,9 @@ Inputs are Mundane unless the table says otherwise.
 | Heavy Armor[4] | Smith | Reinforced Leather, Reinforced Cloth, Steel | 4 | 32 | 32 | 19 |
 | Heavy Armor[5] | Smith | Reinforced Leather, Reinforced Cloth, 2 Steel | 5 | 38 | 38 | 23 |
 | Heavy Armor[6] | Smith | Reinforced Leather, Reinforced Cloth, 3 Steel | 6 | 44 | 44 | 26 |
-| Armor Kit[1] | Tailor | Hide, Fiber | 1 | 6 | 6 | 4 |
-| Armor Kit[2] | Tailor | Hide, Fiber | 2 | 8 | 8 | 5 |
-| Armor Kit[3] | Tailor | Hide, Fiber | 3 | 10 | 10 | 6 |
-| Armor Kit[4] | Smith | Ore, Hide | 4 | 12 | 12 | 7 |
-| Armor Kit[5] | Smith | Ore, Hide | 5 | 14 | 14 | 8 |
-| Armor Kit[6] | Smith | Ore, Hide | 6 | 16 | 16 | 10 |
+| Armor Kit[1] | Smith | Ore, Hide | 4 | 12 | 12 | 7 |
+| Armor Kit[2] | Smith | Ore, Hide | 5 | 14 | 14 | 8 |
+| Armor Kit[3] | Smith | Ore, Hide | 6 | 16 | 16 | 10 |
 | Shield | Smith | Lumber, Reinforced Leather | 1 | 14 | 14 | 8 |
 | Steel Shield | Smith | Steel, Lumber, Reinforced Leather | 3 | 22 | 22 | 13 |
 | Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | 4 | 55 | — | 33 |
@@ -84,32 +81,20 @@ Inputs are Mundane unless the table says otherwise.
 | Potion of Fortitude[1-3] | Alchemist | Mundane Reagent (Animal) + Mundane Reagent (Plant) | 1–3 | 6–10 | 6–10 | 4–6 |
 | Potion of Fortitude[4-6] | Alchemist | Uncommon Reagent (Animal) + Mundane Reagent (Plant) | 4–6 | 15–19 | 15–19 | 9–11 |
 | Potion of Fortitude[7] | Alchemist | Scarce Reagent (Animal) + Mundane Reagent (Plant) | 7 | 26 | 26 | 16 |
-| Potion of Resist… (Lesser) | Alchemist | Mundane key + Mundane base | 1 | 6 | 6 | 4 |
-| Potion of Resist… (Standard) | Alchemist | Uncommon key + Mundane base | 2 | 11 | 11 | 7 |
-| Potion of Resist… (Greater) | Alchemist | Scarce key + Mundane base | 4 | 20 | 20 | 12 |
-| Potion of Resist… (True) | Alchemist | Scarce key + Uncommon base | 7 | 29 | 29 | 17 |
-| Oil of Sharpness (Lesser: Might 2) | Alchemist | Reagent (Mineral), Reagent (Animal) | 1 | 6 | 6 | 4 |
-| Oil of Sharpness (Standard: Might 3) | Alchemist | Reagent (Mineral), Reagent (Animal) | 2 | 8 | 8 | 5 |
-| Oil of Sharpness (Greater: Might 5) | Alchemist | Reagent (Mineral), Reagent (Animal) | 4 | 12 | 12 | 7 |
-| Oil of Sharpness (True: Might 10) | Alchemist | Reagent (Mineral), Reagent (Animal) | 7 | 18 | 18 | 11 |
-| Oil of Strength or Stickiness (Lesser) | Alchemist | Reagent (Mineral), Reagent (Animal) | 1 | 6 | 6 | 4 |
-| Oil of Strength or Stickiness (Standard) | Alchemist | Reagent (Mineral), Reagent (Animal) | 2 | 8 | 8 | 5 |
-| Oil of Strength or Stickiness (Greater) | Alchemist | Reagent (Mineral), Reagent (Animal) | 4 | 12 | 12 | 7 |
-| Oil of Strength or Stickiness (True) | Alchemist | Reagent (Mineral), Reagent (Animal) | 7 | 18 | 18 | 11 |
+| Potion of Resist…[1] | Alchemist | Mundane key + Mundane base | 1 | 6 | 6 | 4 |
+| Potion of Resist…[2] | Alchemist | Uncommon key + Mundane base | 4 | 15 | 15 | 9 |
+| Potion of Resist…[3] | Alchemist | Scarce key + Mundane base | 7 | 26 | 26 | 16 |
+| Oil of Sharpness[2] | Alchemist | Reagent (Mineral), Reagent (Animal) | 1 | 6 | 6 | 4 |
+| Oil of Sharpness[3] | Alchemist | Reagent (Mineral), Reagent (Animal) | 2 | 8 | 8 | 5 |
+| Oil of Sharpness[5] | Alchemist | Reagent (Mineral), Reagent (Animal) | 4 | 12 | 12 | 7 |
+| Oil of Strength or Stickiness[1] | Alchemist | Reagent (Mineral), Reagent (Animal) | 1 | 6 | 6 | 4 |
+| Oil of Strength or Stickiness[2] | Alchemist | Reagent (Mineral), Reagent (Animal) | 4 | 12 | 12 | 7 |
+| Oil of Strength or Stickiness[3] | Alchemist | Reagent (Mineral), Reagent (Animal) | 7 | 18 | 18 | 11 |
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | 2 | 8 | 8 | 5 |
 | Magicwash | Alchemist | Gem, Reagent (Mineral) | 2 | 8 | 8 | 5 |
-| Splint (Lesser) | Doctor | Lumber, Cloth | 1 | 8 | 8 | 5 |
-| Splint (Standard) | Doctor | Lumber, Cloth | 2 | 10 | 10 | 6 |
-| Splint (Greater) | Doctor | Lumber, Cloth | 4 | 14 | 14 | 8 |
-| Splint (True) | Doctor | Lumber, Cloth | 7 | 20 | 20 | 12 |
-| Antitoxin (Lesser) | Doctor | Mundane Reagent (Plant) | 1 | 4 | 4 | 2 |
-| Antitoxin (Standard) | Doctor | Uncommon Reagent (Plant) | 2 | 9 | 9 | 5 |
-| Antitoxin (Greater) | Doctor | Scarce Reagent (Plant) | 4 | 18 | 18 | 11 |
-| Antitoxin (True) | Doctor | Scarce + Uncommon Reagent (Plant) | 7 | 29 | 29 | 17 |
-| Smelling Salts (Lesser) | Doctor | Mundane Reagent (Mineral) | 1 | 4 | 4 | 2 |
-| Smelling Salts (Standard) | Doctor | Uncommon Reagent (Mineral) | 2 | 9 | 9 | 5 |
-| Smelling Salts (Greater) | Doctor | Scarce Reagent (Mineral) | 4 | 18 | 18 | 11 |
-| Smelling Salts (True) | Doctor | Scarce + Uncommon Reagent (Mineral) | 7 | 29 | 29 | 17 |
+| Splint | Doctor | Lumber, Cloth | 1 | 8 | 8 | 5 |
+| Antitoxin | Doctor | Uncommon Reagent (Plant) | 2 | 9 | 9 | 5 |
+| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | 2 | 9 | 9 | 5 |
 | Healing Salve[1-3] | Doctor | Mundane Reagent (Plant), Cloth | 1–3 | 8–12 | 8–12 | 5–7 |
 | Healing Salve[4-6] | Doctor | Uncommon Reagent (Plant), Cloth | 4–6 | 17–21 | 17–21 | 10–13 |
 | Healing Salve[7-9] | Doctor | Scarce Reagent (Plant), Cloth | 7–9 | 28–32 | 28–32 | 17–19 |
@@ -140,8 +125,8 @@ The Treasury never buys or sells these (though a Tainted Meal can slip through, 
 
 | Good | Made by | From | Actions | Value |
 |---|---|---|---|---|
-| Poppy Tincture (Lesser / Standard / Greater: Grit 2 / 3 / 5) | Doctor | ILLEGAL Reagent (Plant): Mundane / Mundane / Uncommon | 1 / 2 / 4 | 6 / 8 / 15 |
-| Oil of Maiming (Lesser–True) | Alchemist | Reagent (Mineral) by strength, ILLEGAL material | 1 / 2 / 4 / 7 | 8 / 13 / 22 / 31 |
+| Poppy Tincture[2/3/5] | Doctor | ILLEGAL Reagent (Plant): Mundane / Mundane / Uncommon | 1 / 2 / 4 | 6 / 8 / 15 |
+| Oil of Maiming | Alchemist | Uncommon Reagent (Mineral), ILLEGAL material | 4 | 17 |
 | Oil of Death | Alchemist | Fabled Reagent (Mineral), Fabled Gem, Scarce ILLEGAL material | 7 | 76 |
 | Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | 7 | 43 |
 | Poisoned Chalice | Entertainer | ILLEGAL material (a Station action, not a good) | The Patron's cost | — |
@@ -159,4 +144,4 @@ Any recipe can use a higher grade of precious material — Uncommon Bullion inst
 > [!note] Proposed
 > - **Quantities** are placeholders: every recipe uses 1 of each input (plate armor more Steel). Playtest will show where to add more.
 > - **Action costs** are first guesses, chosen so the Action cost is also the level gate: Heavy Armor[6] needs level 6, an Expert scroll level 7, Runesteel plus a Magic Weapon 7 Actions in all.
-> - **Better materials** could also make a better good — a Scarce Gem in an Armor Kit that repairs more, say.
+> - **Better materials** could also make a better good — a Scarce Gem in an Armor Kit that lasts longer, say.

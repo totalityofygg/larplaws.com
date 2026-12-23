@@ -67,6 +67,8 @@ Picture yourself at the center of a set of circles. **Each circle holds one thin
 
 **Get a second thing for a full circle and you choose which to keep**; the other is lost. A given boost, Resist or Protection lasts **until it's used, or until your next Breather**; an Aura lasts until your next Breather.
 
+**A Resist with a number still fills one circle.** The number is how many times it works before it's gone: a Potion of Resist Maim[3] lets you call "Resist Maim" three times, and nothing else fits in your Resist circle until it's used up or you take a Breather.
+
 **Your own Talents are part of you**, not things given to you: the Resists you've bought, and Hardy, Mighty and Indefatigable, work as their Talents say. Armor and Ward are the exception -- they sit in the Protection circle, so a granted Protection boost replaces them, not adds to them. See [Grit and Protection](grit-and-protection.md#protection).
 
 ## Senses

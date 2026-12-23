@@ -21,7 +21,7 @@ Smiths make the things people fight with and in — weapons, shields and Heavy A
 | Silver Weapon | 4 |
 | Magic Weapon | 4 |
 | Heavy Armor[4-6] | 4 / 5 / 6 |
-| Armor Kit[4-6] | 4 / 5 / 6 |
+| Armor Kit[1/2/3] | 4 / 5 / 6 |
 | Shield | 1 |
 | Steel Shield | 3 |
 | Magic Shield | 4 |
@@ -44,7 +44,7 @@ Smiths make the things people fight with and in — weapons, shields and Heavy A
 | **Arms** | Steel, Lumber | Any weapon that needs Mark: Martial |
 | **Silver Weapon** | Steel, Scarce Bullion | Permanently Silver |
 | **Magic Weapon** | Runesteel, Lumber | Permanently Magic: a magic sword |
-| **Armor Kit[4-6]** | Ore, Hide | Anyone: a Short Count repairs 1 Protection on armor of that type or lower. One use. Kits 1–3 come from the Tailor |
+| **Armor Kit[1-3]** | Ore, Hide | Anyone, during a Breather: repairs Heavy Armor up to 4 / 5 / 6 Protection. Lasts 4 events. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) |
 | **Shield** | Lumber, Reinforced Leather | Block Melee (Combat only) |
 | **Steel Shield** | Steel, Lumber, Reinforced Leather | As a Shield, plus **Resist Magic** once per Breather |
 | **Magic Shield** | Runesteel, Lumber, Reinforced Leather | As a Shield, plus **Resist Magic** once per Breather. Magic, so it **can't be Shattered** |

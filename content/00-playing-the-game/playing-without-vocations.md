@@ -47,7 +47,7 @@ A starting point **per 10 players, per event**. Watch how fast it gets used, an
 | Potions of Resist…                  | 2–3               | Mixed effects                                                                                                         |
 | Potions of Fortitude | 1–2 | Mostly [2] to [4] |
 | Oils and washes                     | 2–3               | Include a Silverwash if a werewolf is coming                                                                          |
-| Armor Kits                          | 2–3               | Mostly Armor[1-3]                                                                                                     |
+| Armor Kits                          | 1–2               | Only Heavy Armor needs them. Each lasts 4 events                                                                      |
 | **Scrolls**                         | 3 Novice, 1 Adept | An **Expert** scroll about one event in three. Every scroll is a spell a mage might bind forever, so they're precious |
 
 ### Gear

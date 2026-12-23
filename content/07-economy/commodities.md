@@ -13,7 +13,7 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 |---|---|
 | **Raw Material — Staple** | Gathered. No grades: Ore is Ore |
 | **Raw Material — Precious** | Gathered. Comes in four grades; Fabled is only ever found |
-| **Product** | Made by a profession. **No shelf life**, except Regalia, Costumes and Instruments |
+| **Product** | Made by a profession. **No shelf life**, except Armor Kits, Regalia, Costumes and Instruments |
 | **Consumable** | Made by a profession, and used up when used. Only Meals expire |
 
 **Value** is in coins: what the Treasury charges (Treasury Buy), before Treasury prices shift. Ranges run from the weakest version to the strongest. Full prices and recipes are on [Prices](prices.md); what each good does is on [Goods](goods.md).
@@ -24,8 +24,8 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 
 | Commodity | Type | Grades or strengths | Gathered or made by | Shelf life (events) | Value | Notes |
 |---|---|---|---|---|---|---|
-| **Antitoxin** | Consumable | Lesser · Standard · Greater · True | [Doctor](../06-vocations/doctor.md) | — | 4–29 |  |
-| **Armor Kit** | Consumable | 1–3 · 4–6 | [Tailor](../06-vocations/tailor.md) (1–3), [Smith](../06-vocations/smith.md) (4–6) | — | 6–16 | One use |
+| **Antitoxin** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 9 | Remedy Blight |
+| **Armor Kit** | Product — to keep | 1 · 2 · 3 | [Smith](../06-vocations/smith.md) | 4 | 12–16 | Repairs Heavy Armor up to 4 / 5 / 6 Protection in a Breather |
 | **Arms** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 10 | Must be a real prop. Swords, axes, spears — and bows |
 | **Assassin's Poison** | Consumable | — | [Spy](../06-vocations/spy.md) | — | 40 *(proposed)* | **ILLEGAL**. One Death Blow with no count: "Blight Death" |
 | **Bandage** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 6 |  |
@@ -41,7 +41,7 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Forbidden Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 16–28 | **ILLEGAL**. A Referee-banned spell |
 | **Gem** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Healing Potion** | Consumable | 1–9 | [Alchemist](../06-vocations/alchemist.md) | — | 6–30 | Drink it yourself |
-| **Poppy Tincture** | Consumable | Lesser · Standard · Greater | [Doctor](../06-vocations/doctor.md#poppy-tincture) | — | 6–15 | **ILLEGAL**. Grit 2 / 3 / 5, given by someone else |
+| **Poppy Tincture** | Consumable | 2 · 3 · 5 | [Doctor](../06-vocations/doctor.md#poppy-tincture) | — | 6–15 | **ILLEGAL**. Grit 2 / 3 / 5, given by someone else |
 | **Potion of Fortitude** | Consumable | 1–7 | [Alchemist](../06-vocations/alchemist.md#fortitude) | — | 6–26 | Drink it yourself. +1–7 Grit until a Breather |
 | **Healing Salve** | Consumable | 1–9 | [Doctor](../06-vocations/doctor.md) | — | 8–32 | Applied by someone else |
 | **Heavy Armor** | Product — to keep | 4 · 5 · 6 | [Smith](../06-vocations/smith.md) | — | 32–44 | Must be a real prop |
@@ -60,14 +60,14 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Magicwash** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 8 |  |
 | **Meal** | Consumable | — | [Cook](../06-vocations/cook.md) | 4 | 2 | Everyone eats one between games |
 | **Oil of Death** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 76 | **ILLEGAL**. One hit calls Death |
-| **Oil of Maiming** | Consumable | Lesser · Standard · Greater · True | [Alchemist](../06-vocations/alchemist.md) | — | 8–31 | **ILLEGAL**. One hit calls Maim |
-| **Oil of Sharpness** | Consumable | Lesser · Standard · Greater · True | [Alchemist](../06-vocations/alchemist.md) | — | 6–18 |  |
-| **Oil of Strength / Stickiness** | Consumable | Lesser · Standard · Greater · True | [Alchemist](../06-vocations/alchemist.md) | — | 6–18 |  |
+| **Oil of Maiming** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 17 | **ILLEGAL**. One hit calls Maim |
+| **Oil of Sharpness** | Consumable | 2 · 3 · 5 | [Alchemist](../06-vocations/alchemist.md) | — | 6–12 | One hit calls Might 2 / 3 / 5 |
+| **Oil of Strength / Stickiness** | Consumable | 1 · 2 · 3 | [Alchemist](../06-vocations/alchemist.md) | — | 6–18 | The number is how many times it Resists |
 | **Ore** | Raw Material — Staple | — | [Miner](../06-vocations/gathering.md) | — | 2 |  |
 | **Poison** | Consumable | 2 · 3 · 5 | [Spy](../06-vocations/spy.md) | — | 10–16 | **ILLEGAL** |
 | **Poisoner's Ring** | Product — to keep | — | [Artist](../06-vocations/artist.md) | — | 24 | **ILLEGAL**. Better odds on a Poisoned Chalice; a real prop |
-| **Potion of Resist Death** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 43 | **ILLEGAL** |
-| **Potion of Resist…** | Consumable | Lesser · Standard · Greater · True | [Alchemist](../06-vocations/alchemist.md) | — | 6–29 | Ten effects |
+| **Potion of Resist Death** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 43 | **ILLEGAL**. Works once |
+| **Potion of Resist…** | Consumable | 1 · 2 · 3 | [Alchemist](../06-vocations/alchemist.md) | — | 6–26 | Nine effects. The number is how many times it Resists |
 | **Reagent (Animal)** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Hunter](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Reagent (Mineral)** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Reagent (Plant)** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Farmer](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
@@ -80,10 +80,10 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Silver Weapon** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 22 | Must be a real prop |
 | **Silverwash** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 8 |  |
 | **Skeleton Key** | Product — to keep | Novice · Adept · Expert | [Smith](../06-vocations/smith.md) | — | 10–22 | **ILLEGAL**. One lock, no Tools needed |
-| **Smelling Salts** | Consumable | Lesser · Standard · Greater · True | [Doctor](../06-vocations/doctor.md) | — | 4–29 |  |
+| **Smelling Salts** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 9 | Remedy Stun |
 | **Smuggler's Coat** | Product — to keep | — | [Tailor](../06-vocations/tailor.md) | — | 30 | **ILLEGAL**. Must be a real prop; keep 3 ILLEGAL tags when looted |
 | **Spellbook** | Product — to keep | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 14–24 | Must be a real prop |
-| **Splint** | Consumable | Lesser · Standard · Greater · True | [Doctor](../06-vocations/doctor.md) | — | 8–20 |  |
+| **Splint** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 8 | Remedy Maim |
 | **Steel** | Product — for crafting | — | [Smith](../06-vocations/smith.md) | — | 4 |  |
 | **Steel Shield** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 22 | Must be a real prop |
 | **Tainted Meal** | Consumable | — | [Cook](../06-vocations/cook.md) | 4 | 2 | **ILLEGAL**, but nobody can tell. Eaten first; 25% chance of 2 fewer Actions |

@@ -29,7 +29,7 @@ Protection is a **separate pool** of points, lost **before** Grit. It comes from
 ### Armor
 
 - An armor tag's number is both its **type** and the **Protection** it gives: Armor[4] (Chain) gives +4 Protection. Types 1–3 are **Light Armor**, made by Tailors; 4–6 are **Heavy Armor**, made by Smiths.
-- Protection **can't be healed -- only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md). Mid-fight, **anyone** with an **Armor Kit** can repair **1 Protection** with a **Short Count**.
+- Protection **can't be healed -- only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md), up to 3 Protection. Going higher takes an [Armor Kit](#armor-kits).
 - To wear armor you need the appropriate Talent - **Armor[2/4/6]** under [Combat](../03-talents/combat.md), or **Armor[1-3]** under [Guile](../03-talents/guile.md), which covers light Armor only. Armor[2] lets you wear Hides or Leather; Armor[4] adds Hardened Leather and Chain.  You also need the appropriate **tag** to indicate you own the appropriate Armor.  Finally, the costume you wear in game must reflect the kind of Armor you're wearing -- identifiable at a glance from other players.
 
 | Type | Armor            |
@@ -42,6 +42,23 @@ Protection is a **separate pool** of points, lost **before** Grit. It comes from
 | 6    | Full Plate       |
 
 Types 1-3 are light, non-metal armor. Metal starts at 4.
+
+### Armor Kits
+
+On your own, a Breather repairs your armor only up to **3 Protection**. That's all of it if you wear Light Armor. **Heavy Armor needs an Armor Kit** to get back to full:
+
+| During a Breather, with... | Repairs your armor up to |
+| --- | --- |
+| No kit | 3 Protection |
+| **Armor Kit[1]** | 4 Protection |
+| **Armor Kit[2]** | 5 Protection |
+| **Armor Kit[3]** | 6 Protection |
+
+- **You can only use a kit during a Breather**, and it never takes your armor above its own number.
+- **A kit doesn't run out.** Use it every Breather, for as long as it lasts. It wears out after **4 events** (see [Shelf life](../07-economy/goods.md#shelf-life)).
+- **One kit works on one person at a time**, for the whole Breather.
+
+> **Example:** You're wearing Armor[6], and a fight leaves you with 1 Protection. Take a Breather and you're back to 3. Take it with an Armor Kit[3] and you're back to 6.
 
 ### Ward
 

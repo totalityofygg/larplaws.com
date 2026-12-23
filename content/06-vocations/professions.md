@@ -31,7 +31,7 @@ Turn raw materials into goods -- and supply each other.
 | **[Artist](artist.md)**       | Bullion, Gem, Fine Cloth, Fine Leather, Lumber, Ore                   | Jewelry, Regalia, Instruments, Costumes, **Tools**; **Commissions**                                     |
 | **[Cook](cook.md)**           | Staples: Foodstuff, or at a pinch Ore, Fiber, Hide or Lumber          | Meals                                                                                                   |
 | **[Smith](smith.md)**         | Ore, Lumber, Hide, Bullion, Gem, Reinforced Leather, Reinforced Cloth | Heavy Armor, Arms, Shields, Armor Kits, Keys, Steel, Runesteel                                          |
-| **[Tailor](tailor.md)**       | Fiber, Hide, Reagent (Plant)                                          | Leather, Cloth, Reinforced Leather and Cloth, Fine Leather and Cloth, Dye, Light Armor, Armor Kits[1-3] |
+| **[Tailor](tailor.md)**       | Fiber, Hide, Reagent (Plant)                                          | Leather, Cloth, Reinforced Leather and Cloth, Fine Leather and Cloth, Dye, Light Armor                  |
 
 ## Consumers
 

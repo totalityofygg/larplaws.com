@@ -18,7 +18,6 @@ Tailors are a **gateway** for other professions. They make little they'd use the
 | Fine Leather, Fine Cloth | 1 |
 | Dye | 1 |
 | Light Armor[1-3] | 1 / 2 / 3 |
-| Armor Kit[1-3] | 1 / 2 / 3 |
 | Smuggler's Coat (ILLEGAL) | 3 |
 | Care Package (send coin) | 1 |
 
@@ -34,14 +33,13 @@ Tailors are a **gateway** for other professions. They make little they'd use the
 | **Fine Leather** | Leather, Dye | Artist |
 | **Fine Cloth** | Cloth, Dye | Artist |
 
-## Products and Consumables
+## Products, to keep
 
 | Good | From | What it does |
 |---|---|---|
 | **Light Armor[1]** (Hides) | Leather, Cloth | Protection 1 |
 | **Light Armor[2]** (Leather) | Reinforced Leather, Cloth | Protection 2 |
 | **Light Armor[3]** (Hardened Leather) | Reinforced Leather, Reinforced Cloth | Protection 3 |
-| **Armor Kit[1-3]** | Hide, Fiber | Anyone: a Short Count repairs 1 Protection on Light Armor of that type or lower. One use |
 
 ## ILLEGAL
 

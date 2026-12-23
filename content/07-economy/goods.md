@@ -12,8 +12,8 @@ Everything in the economy is one of three types:
 | Type | What it is | Examples |
 |---|---|---|
 | **Raw Materials** | Gathered by Miners, Farmers and Hunters | Ore, Lumber, Gems — see [Raw Materials](raw-materials.md) |
-| **Products** | Made by a profession, to keep or to craft with. They last until lost — except Regalia, Costumes and Instruments, which [wear out](#shelf-life) | Arms, Armor, Steel |
-| **Consumables** | Made by a profession, and **used up** when used. Only Meals [expire](#shelf-life) | Meals, Armor Kits, Potions, Bandages |
+| **Products** | Made by a profession, to keep or to craft with. They last until lost — except Armor Kits, Regalia, Costumes and Instruments, which [wear out](#shelf-life) | Arms, Armor, Steel |
+| **Consumables** | Made by a profession, and **used up** when used. Only Meals [expire](#shelf-life) | Meals, Potions, Bandages |
 
 ## Products
 
@@ -44,6 +44,7 @@ Products other professions need to make things.
 | Magic Weapon | Smith | Runesteel, Lumber | Anyone who can use it — permanently Magic |
 | Light Armor[1-3] | Tailor | Leather or Reinforced Leather, Cloth or Reinforced Cloth | Anyone who can wear it |
 | Heavy Armor[4-6] | Smith | Reinforced Leather, Reinforced Cloth, Steel | Anyone who can wear it |
+| Armor Kit[1-3] | Smith | Ore, Hide | Anyone, during a Breather — repairs Heavy Armor up to 4 / 5 / 6 Protection. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) |
 | Shield | Smith | Lumber, Reinforced Leather | Combat |
 | Steel Shield | Smith | Steel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather |
 | Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather; can't be Shattered |
@@ -62,9 +63,7 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 
 | Good | Made by | From | Used by |
 |---|---|---|---|
-| Antitoxin (Lesser–True) | Doctor | Reagent (Plant) | Anyone — Remedy Blight |
-| Armor Kit[1-3] | Tailor | Hide, Fiber | Anyone — a Short Count repairs 1 Protection on Light Armor of that type or lower; one use |
-| Armor Kit[4-6] | Smith | Ore, Hide | Anyone — a Short Count repairs 1 Protection on armor of that type or lower; one use |
+| Antitoxin | Doctor | Uncommon Reagent (Plant) | Anyone — Remedy Blight |
 | Bandage | Doctor | Cloth | Anyone — Remedy Bleeding: back up to 1 Grit, only on someone who is Bleeding |
 | Healing Potion[1-9] | Alchemist | 2 Reagent (Plant), graded by strength — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Vocation Heal 1–9 |
 | Potion of Fortitude[1-7] | Alchemist | Reagent (Animal), Reagent (Plant), graded by strength | Anyone, on themselves — +1–7 Grit until a Breather |
@@ -72,15 +71,15 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Instrument | Artist | Lumber, Bullion | Entertainer — +1 coin per Action on tips |
 | Magicwash | Alchemist | Gem, Reagent (Mineral) | On Arms — until a Breather |
 | Meals | Cook | 1 Foodstuff → 2, 3 or 4 Meals (1, 2 or 3 Actions); or 1 Meal from 2 Ore, 2 Fiber, 2 Hide or 2 Lumber — see [Cook](../06-vocations/cook.md) | Everyone — one between every game |
-| Oil of Sharpness (Lesser–True) | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — one hit |
-| Oil of Strength / Stickiness (Lesser–True) | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — until a Breather |
+| Oil of Sharpness[2/3/5] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — one hit |
+| Oil of Strength / Stickiness[1-3] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — Resists that many times, or until a Breather |
 | Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | Anyone, on their Arms — highly illegal |
-| Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | Anyone, on themselves — until a Breather. ILLEGAL |
-| Potion of Resist… (Lesser–True) | Alchemist | A key and a base, by effect — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — until a Breather |
+| Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | Anyone, on themselves — Resists Death once, or until a Breather. ILLEGAL |
+| Potion of Resist…[1-3] | Alchemist | A key and a base, by effect — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Resists that many times, or until a Breather |
 | Scroll (Novice, Adept, Expert) | Scholar | Vellum, Ink — plus a scroll of that spell to copy from | Anyone Literate |
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | On Arms — until a Breather |
-| Smelling Salts (Lesser–True) | Doctor | Reagent (Mineral) | Anyone — Remedy Stun |
-| Splint (Lesser–True) | Doctor | Lumber, Cloth | Anyone, on someone else — Remedy Maim |
+| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone — Remedy Stun |
+| Splint | Doctor | Lumber, Cloth | Anyone, on someone else — Remedy Maim |
 
 
 **Smiths make permanent items.** Lasting Marks on gear, like Silver or Magic weapons, come from Smiths. Alchemist washes last until your next Breather.
@@ -140,11 +139,12 @@ Every profession but the Merchant has one thing it can make that the State won't
 
 ## Shelf life
 
-**Almost nothing expires.** Goods last until they're used, lost or crafted into something else. Only four things wear out:
+**Almost nothing expires.** Goods last until they're used, lost or crafted into something else. Only five things wear out:
 
 | Good | Lasts | Why |
 |---|---|---|
 | **Meals** | 4 events | They rot — so nobody banks more than 4 |
+| **Armor Kits** | 4 events | The rivets, straps and polish run out |
 | **Regalia** | 8 events | The patrons grow bored of it |
 | **Costumes** | 8 events | The patrons grow bored of them too |
 | **Instruments** | 8 events | Bows break, strings snap, and drum heads puncture |

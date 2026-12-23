@@ -23,6 +23,8 @@ status: draft
 
 **Armor** — worn armor; gives Protection equal to its type. Also the Quality that lets you wear armor of a given type.
 
+**Armor Kit** — made by a Smith: used during a Breather, repairs Heavy Armor up to 4, 5 or 6 Protection (Armor Kit[1], [2] or [3]). Without one, a Breather only repairs up to 3. Lasts 4 events.
+
 **Arms** — a Smith's weapon: anything that needs Mark: Martial.
 
 **Assassin's Poison** — an ILLEGAL Spy poison: coat a weapon, touch an Incapacitated character, and say "Blight Death". A Death Blow with no count. One use.
@@ -71,7 +73,7 @@ status: draft
 
 **Commission** — an Artist's big work of art: many Actions and materials; the Treasury pays Value plus 25%.
 
-**Consumable** — a good made by a profession and used up when used: Meals, Armor Kits, Potions, Bandages. Only Meals expire. You can withdraw up to 5 for a game, not counting Meals.
+**Consumable** — a good made by a profession and used up when used: Meals, Potions, Bandages. Only Meals expire. You can withdraw up to 5 for a game, not counting Meals.
 
 **Contract** — a Merchant's posted request for goods, at a set price.
 
@@ -219,7 +221,7 @@ status: draft
 
 **Poker Face** — Novice Spy: lie about the answer to Sense Illegal.
 
-**Potion** — an Alchemist's preparation you drink yourself; resistance potions last until a Breather. Name it whatever you like.
+**Potion** — an Alchemist's preparation you drink yourself; a resistance potion's number is how many times it Resists, until it's used up or you take a Breather. Name it whatever you like.
 
 **Precious material** — a raw material with grades: Gems, Bullion, Reagents.
 
@@ -237,7 +239,7 @@ status: draft
 
 **Reinforced Leather / Cloth** — Tailor goods made from 2 Leather or 2 Cloth, needed for better armor and shields.
 
-**Remedy** — holds an effect off for the Remedy's duration, while the effect's count keeps running. If the Remedy lasts as long as the effect, the effect is gone. Bleeding counts as Standard, so a plain Remedy Bleeding ends it. Dead can't be Remedied.
+**Remedy** — ends an effect you're already under. (A Resist stops one before it lands.) Remedy Bleeding puts you on 1 Grit. Dead can't be Remedied.
 
 **Requires** — what a Quality needs before you can buy it: its Discipline, its tier, and anything in its Requires column.
 

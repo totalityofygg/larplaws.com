@@ -19,7 +19,7 @@ A Breather is **a count of 100 without moving or doing anything combat-related**
 After a Breather:
 
 - Your **strikes** and **spells** come back.
-- Your **Armor** is repaired (Protection back to full).
+- Your **Armor** is repaired, up to 3 Protection -- or higher with an [Armor Kit](grit-and-protection.md#armor-kits).
 - Your **Ward** is restored.
 - Your **Resists** are ready again.
 - You can **pick up your thrown packets** again -- not before.

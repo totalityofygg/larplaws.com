@@ -16,7 +16,7 @@ These are the tags a game needs, **with or without [Vocations](../06-vocations/i
 
 ## Gear
 
-Gear lasts until it's lost, stolen or broken. Each needs a **prop** with the tag attached.
+Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each needs a **prop** with the tag attached.
 
 | Tag | What it's for | Made by |
 |---|---|---|
@@ -25,6 +25,7 @@ Gear lasts until it's lost, stolen or broken. Each needs a **prop** with the tag
 | **Magic Weapon** | Arms with Mark: Enchanted, hitting by Magic (white tape) | Smith |
 | **Light Armor[1-3]** | Hides, Leather, Hardened Leather. Needs an Armor Talent | Tailor |
 | **Heavy Armor[4-6]** | Chain, Half Plate, Full Plate. Needs Combat's Armor Talents | Smith |
+| **Armor Kit[1-3]** | During a Breather, repairs Heavy Armor up to 4 / 5 / 6 Protection. Lasts 4 events. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) | Smith |
 | **Shield** | Blocks Melee and Bolts. Needs the Shield Talent | Smith |
 | **Steel Shield** | A Shield, plus Resist Magic once per Breather | Smith |
 | **Magic Shield** | A Shield, plus Resist Magic once per Breather. Can't be Shattered | Smith |
@@ -55,8 +56,7 @@ Used up once used: crush the vial or tear the tag, then throw it away.
 | Tag | What it does | Made by |
 |---|---|---|
 | **Potion of Fortitude[1-7]** | Drink it: +1–7 Grit until a Breather. The only legal potion that adds Grit | Alchemist |
-| **Potion of Resist…** | Drink it: one Resist (the effect is on the tag), until used or a Breather | Alchemist |
-| **Armor Kit[1-3]** and **Armor Kit[4-6]** | Anyone: a Short Count repairs 1 Protection on armor of that type or lower. One use | Tailor, Smith |
+| **Potion of Resist…[1-3]** | Drink it: Resist the effect on the tag, that many times, until used up or a Breather | Alchemist |
 
 ### On your weapon
 
@@ -64,9 +64,9 @@ One coating per weapon at a time.
 
 | Tag | What it does | Made by |
 |---|---|---|
-| **Oil of Sharpness** | Your next hit calls Might 2 / 3 / 5 / 10 | Alchemist |
-| **Oil of Strength** | Resist Shatter until a Breather | Alchemist |
-| **Oil of Stickiness** | Resist Disarm and Shock until a Breather | Alchemist |
+| **Oil of Sharpness[2/3/5]** | Your next hit calls Might 2 / 3 / 5 | Alchemist |
+| **Oil of Strength[1-3]** | Resist Shatter, that many times, until used up or a Breather | Alchemist |
+| **Oil of Stickiness[1-3]** | Resist Disarm or Shock, that many times in all, until used up or a Breather | Alchemist |
 | **Silverwash** | Your weapon is Silver until a Breather (blue tape) | Alchemist |
 | **Magicwash** | Your weapon is Magic until a Breather (white tape) | Alchemist |
 
@@ -84,8 +84,8 @@ Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
 |---|---|---|
 | **Poison[2/3/5]** | Coat your Arms: every hit calls Blight 2 / 3 / 5 until a Breather | Spy |
 | **Assassin's Poison** | Skip the Death Blow count once: "Blight Death" on someone Incapacitated | Spy |
-| **Poppy Tincture** | Given by someone else: Grit 2 / 3 / 5 until a Breather | Doctor |
-| **Potion of Resist Death** | Death doesn't kill you until a Breather | Alchemist |
+| **Poppy Tincture[2/3/5]** | Given by someone else: Grit 2 / 3 / 5 until a Breather | Doctor |
+| **Potion of Resist Death** | Drink it: Resist Death once, until used or a Breather | Alchemist |
 | **Oil of Maiming** | Your next hit calls Maim | Alchemist |
 | **Oil of Death** | Your next hit calls Death | Alchemist |
 | **Skeleton Key** | Shows part or all of one lock's combination | Smith |

@@ -39,7 +39,7 @@ The Bank moves things between your Ledger and the game itself.
 
 **At check-in**, the Bank hands you:
 
-- **The goods you asked for.** Request them in the app before the game, and their tags are waiting at check-in. You can take **up to 5 Consumables** — potions, salves, oils, kits and the like — if you have them in your Ledger. **Meals** don't count: they rot, so you can take as many as you like. Products (weapons, armor, crafting goods) aren't limited either. See [Check-in and Checkout](../02-characters/check-in-and-checkout.md).
+- **The goods you asked for.** Request them in the app before the game, and their tags are waiting at check-in. You can take **up to 5 Consumables** — potions, salves, oils and the like — if you have them in your Ledger. **Meals** don't count: they rot, so you can take as many as you like. Products (weapons, armor, crafting goods) aren't limited either. See [Check-in and Checkout](../02-characters/check-in-and-checkout.md).
 - **Up to 5 coins**, if you have them in your Ledger. No request needed — but only while the Bank's **vault** has coin, first come, first served. Bring them for bribes, gambling, or a deal in a dark corner.
 
 **At checkout**, the Bank takes **everything you turn in** — tags and coin — and puts it into your Ledger, where it's safe again. Whatever you keep in your pockets stays at risk. Coin deposited at the Bank is credited to whoever turns it in, however they came by it.

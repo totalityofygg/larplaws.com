@@ -78,8 +78,8 @@ Its stock, **per 10 players**:
 |---|---|
 | Healing Potion[2] | 5 |
 | Healing Potion[4] | 3 |
-| A few Lesser Potions of Resist… | 2 each |
-| Oil of Sharpness (Lesser) | 3 |
+| A few Potions of Resist…[1] | 2 each |
+| Oil of Sharpness[2] | 3 |
 | Silverwash | 2 |
 | Magicwash | 2 |
 
