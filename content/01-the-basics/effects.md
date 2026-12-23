@@ -7,9 +7,11 @@ status: draft
 
 # Effects
 
-An **Effect** is what happens when a call lands. A call names a Source and then an Effect or a number: "Magic Root", "Might Maim", "Purity 2".
+An **Effect** applies a **Trait** to your character: "Magic Root" gives you the Trait: Rooted, while "Might Maim" gives you the Trait: Maimed.
 
-Most effects apply a **[Trait](basic-concepts.md)** — Root makes you **Rooted**, Stun makes you **Stunned** — and the Trait lasts **until a [Breather](fights-and-breathers.md)** unless it says otherwise. Some [Marks](../02-characters/marks.md) cut a Trait to a **Short Count** (a count of 10). **When the Short Count ends, call the Mark's name out loud** — "Strong!" — so everyone can see why you're moving again. A [Resist](#resists-and-remedies) stops a Trait before it lands; a Remedy ends it.
+ If the Effect is a number, that number is added or subtracted from your [Grit](grit-and-protection.md).  For example, "Purity 2" heals you for 2 points of Grit if you have the [Mark: Hallowed](../character/marks.md).
+
+The Traits from Effects last **until a [Breather](fights-and-breathers.md)** unless it says otherwise. Some [Marks](../02-characters/marks.md) cut a Trait to a **Short Count** (a count of 10). **When the Short Count ends, call the Mark's name out loud** — "Strong!" — so everyone can see why you're moving again. A [Resist](#resists-and-remedies) stops a Trait before it lands; a Remedy ends it.
 
 ## All effects
 
