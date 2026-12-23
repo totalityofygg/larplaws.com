@@ -55,7 +55,7 @@ The Traits from Effects last **until a [Breather](fights-and-breathers.md)** unl
 
 Picture yourself at the center of a set of circles. **Each circle holds one thing**:
 
-![[Protections.png]]
+![[Protections 1.png]]
 
 - **Grit** -- you. Your own Grit, plus **one** boost: a Potion of Fortitude, a Nature gift or a Poppy Tincture (+7 at most).
 - **Protection** -- around you. **One source only**: your Armor, your Ward, *or* a boost someone gives you ("Boon Protection 1", Arcane Shield, Stone Hide). Never two at once.
