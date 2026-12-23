@@ -11,9 +11,9 @@ status: draft
 
 A **Session** runs from the start of one game to the start of the next. It has three parts:
 
-1. **Check-in** — the game starts; anything you asked to withdraw from your Ledger is handed out. The game ends at **checkout**, where you turn in a Meal. See [Check-in and Checkout](../02-characters/check-in-and-checkout.md).
-2. **In game** — live play.
-3. **Between games** — online play at the LAWS Companion.
+1. **Check-in** -- the game starts; anything you asked to withdraw from your Ledger is handed out. The game ends at **checkout**, where you turn in a Meal. See [Check-in and Checkout](../02-characters/check-in-and-checkout.md).
+2. **In game** -- live play.
+3. **Between games** -- online play at the L.A.W.S. Companion.
 
 ## Actions
 
@@ -27,7 +27,7 @@ Each Session you can take **Actions equal to your level**, up to **9**. Your Voc
 
 At the end of a Session, the app works through everyone's Actions in order, so that what's gathered is there to be used:
 
-1. **Producers** — Miners, Farmers, Hunters — gather first.
+1. **Producers** -- Miners, Farmers, Hunters -- gather first.
 2. **Everyone else** makes things, using what's now in their Ledger.
 
 So a Farmer Mule's Foodstuff is ready in time for a Cook Mule to turn into Meals in the same Session.
