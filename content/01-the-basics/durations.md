@@ -6,7 +6,9 @@ status: draft
 ---
 # Durations
 
-**Most effects last until a [Breather](fights-and-breathers.md)**, though occasionally they last for a different duration.  If so, use a **duration word** right after the Source, e.g. "Magic Short Count Root".  **Until Breather** is the most common case, and therefore goes unsaid.
+**Most effects last until a [Breather](fights-and-breathers.md)**, though occasionally they last for a different duration.  If so, use a **duration word** right after the Source, e.g. "Magic Short Count Root".  
+
+**Until Breather** is the most common case, and therefore goes unsaid.
 
 | Duration word               | Lasts                                            | Example                                 |
 | --------------------------- | ------------------------------------------------ | --------------------------------------- |

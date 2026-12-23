@@ -9,16 +9,18 @@ status: draft
 
 How much punishment you can take comes in two pools:
 
-- **Protection** — from Armor or Ward. Lost **first**.
-- **Grit** — your own toughness. Lost once Protection is gone.
+- **Protection**:  from Armor or Ward. Lost **first**.
+- **Grit**: your own toughness. Lost once Protection is gone.
 
 ## Grit
 
 Every character starts with **2 Grit** and gains **+1 per level**, reaching 11 at level 10. The Talents **Hardy**, **Mighty** and **Indefatigable** add +2 each: Combat has all three, Guile has Hardy and Mighty, and Sorcery has Hardy.
 
-When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit — and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
+When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit - and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
 
-**Only three things add to your Grit:** the Alchemist's **[Potion of Fortitude](../06-vocations/alchemist.md#fortitude)[1-7]**; the Small God of Nature's *Barkskin*, *Oakskin* and *Heartwood*, given by Touch; and the Doctor's ILLEGAL **[Poppy Tincture](../06-vocations/doctor.md#poppy-tincture)** (Grit 2 / 3 / 5). Everything else that toughens you adds to Protection. You can carry only **one** Grit boost at a time, it gives **+7 at most**, and it lasts until your next Breather. Your own Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
+Various potions and spells can boost your Grit. You can only have one effect that boosts your Grit active at a time (see [Effects]((effects.md#one-at-a-time)).  Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
+
+The amount of extra Grit you can have is never greater than +7.
 
 ## Protection
 
@@ -27,8 +29,8 @@ Protection is a **separate pool** of points, lost **before** Grit. It comes from
 ### Armor
 
 - An armor tag's number is both its **type** and the **Protection** it gives: Armor[4] (Chain) gives +4 Protection. Types 1–3 are **Light Armor**, made by Tailors; 4–6 are **Heavy Armor**, made by Smiths.
-- Protection **can't be healed — only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md). Mid-fight, **anyone** with an **Armor Kit** can repair **1 Protection** with a **Short Count**.
-- To wear armor you need the appropriate Talent — **Armor[2/4/6]** in [Combat](../03-talents/combat.md), or **Armor[1-3]** in [Guile](../03-talents/guile.md), which covers light Armor only. Armor[2] lets you wear Hides or Leather; Armor[4] adds Hardened Leather and Chain.  You also need the appropriate **tag** to indicate you own the appropriate Armor.  Finally, the costume you wear in game must reflect the kind of Armor you're wearing - identifiable at a glance from other players.
+- Protection **can't be healed -- only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md). Mid-fight, **anyone** with an **Armor Kit** can repair **1 Protection** with a **Short Count**.
+- To wear armor you need the appropriate Talent - **Armor[2/4/6]** under [Combat](../03-talents/combat.md), or **Armor[1-3]** under [Guile](../03-talents/guile.md), which covers light Armor only. Armor[2] lets you wear Hides or Leather; Armor[4] adds Hardened Leather and Chain.  You also need the appropriate **tag** to indicate you own the appropriate Armor.  Finally, the costume you wear in game must reflect the kind of Armor you're wearing -- identifiable at a glance from other players.
 
 | Type | Armor            |
 | ---- | ---------------- |
@@ -39,7 +41,7 @@ Protection is a **separate pool** of points, lost **before** Grit. It comes from
 | 5    | Half Plate       |
 | 6    | Full Plate       |
 
-Types 1–3 are light, non-metal armor. Metal starts at 4.
+Types 1-3 are light, non-metal armor. Metal starts at 4.
 
 ### Ward
 
@@ -51,8 +53,8 @@ Spells and gifts that put something *between you and the blow* add to **Protecti
 
 Extra Protection like this:
 
-- **doesn't stack with Armor or Ward.** Your Protection comes from one place. If you're wearing Armor and someone casts Stone Hide on you, **choose which counts** until your next Breather: your Armor, or the boost. Only one boost at a time, too — see [One at a time](effects.md#one-at-a-time);
-- is **gone once it's used** — a Breather doesn't repair it;
+- **doesn't stack with Armor or Ward.** Your Protection comes from one place. If you're wearing Armor and someone casts Stone Hide on you, **choose which counts** until your next Breather: your Armor, or the boost. Only one boost at a time, too -- see [Effects](effects.md#one-at-a-time);
+- is **gone once it's used** -- a Breather doesn't repair it;
 - **ends when you take a Breather**, if you haven't used it up already.
 
 ## How tough can you get?
@@ -65,27 +67,29 @@ At level 10:
 | Rogue | 15 (11 + Hardy, Mighty) | Armor[3] | 18 |
 | Fighter | 17 (11 + Hardy, Mighty, Indefatigable) | Armor[6] | 23 |
 
-**The ceiling.** No Hero has more than **17 Grit** and **6 Protection** of their own. A Potion of Fortitude[7] can add **+7 Grit** on top, so **30 is the most any Hero can have**. A Superhero's **Mark: Indomitable** adds +20 more: **50**, which is where a Legend should be.
+**The ceiling.** No Hero has more than **17 Grit** and **6 Protection** of their own. A Potion of Fortitude[7] (for example) could add **+7 Grit** on top, so **30 is the most any Hero can have**. A Superhero's **Mark: Indomitable** adds +20 more: **50**, which is where a Legend should be.
 
 ## Damage scale
 
-| Hit | What it means |
-|---|---|
-| 1 | Every ordinary weapon hit |
-| 2 | A skilled strike |
-| 3 | A strong strike |
-| 5 | A mighty blow or a fireball |
-| 10 | A colossal, once-only blow — legendary, not generally available |
+| Hit | What it means                                                    |
+| --- | ---------------------------------------------------------------- |
+| 1   | Every ordinary weapon hit                                        |
+| 2   | A skilled strike                                                 |
+| 3   | A strong strike                                                  |
+| 5   | A mighty blow or a fireball                                      |
+| 10  | A colossal, once-only blow -- legendary, not generally available |
 
 
 ## Going down
 
-| Trait           | Grit    | What it means                                                     |
-| --------------- | ------- | ----------------------------------------------------------------- |
-| **Alive**       | Above 0 | Conscious and acting normally                                     |
+When your Grit goes to 0, you are down and bleeding. Depending on your current Grit, your character will have a specific Trait:
+
+| Trait             | Grit    | What it means                                                     |
+| ----------------- | ------- | ----------------------------------------------------------------- |
+| **Alive**         | Above 0 | Conscious and acting normally                                     |
 | **Incapacitated** | Any     | You're out, and defenseless                                       |
-| **Bleeding**    | 0       | Down and dying. Count to 100: if nobody aids you by then, you die |
-| **Dead**        | —       | [Fate](../05-fate/index.md) takes over                            |
+| **Bleeding**      | 0       | Down and dying. Count to 100: if nobody aids you by then, you die |
+| **Dead**          | —       | [Fate](../05-fate/index.md) takes over                            |
 
 **You can't go below 0 Grit.** Extra damage past 0 is lost; it doesn't make you any more dead.
 
@@ -114,8 +118,8 @@ Incapacitated characters don't die from more hits. To finish one off, you need a
 2. Count slowly in a loud voice to **five**: "**One… two… three… four… five…**"
 3. Say "**Might Death**".
 
-- Only a **weapon** can deliver a Death Blow — not a packet or a spell.
+- Only a **weapon** can deliver a Death Blow -- not a packet or a spell.
 - Anyone nearby can hear the count, so allies have five seconds to stop you.
 - **It can be Resisted.** Resists work even while you're Incapacitated: "Resist Might" or "Resist Death" stops it.
 - **Sleep:** a Death Blow wakes a sleeping target the moment the attacker says "One".
-- **Skipping the count:** an [Assassin's Poison](../06-vocations/spy.md#making-poison) lets you skip it once — touch a coated weapon to them and say "Blight Death". A rare weapon may carry **Executioner**, which does the same every time; no character can learn it.
+- **Skipping the count:** an [Assassin's Poison](../06-vocations/spy.md#making-poison) lets you skip it once -- touch a coated weapon to them and say "Blight Death". A rare weapon may carry **Executioner**, which does the same every time; no character can learn it.
