@@ -16,7 +16,7 @@ How much punishment you can take comes in two pools:
 
 Every character starts with **2 Grit** and gains **+1 per level**, reaching 11 at level 10. The Talents **Hardy**, **Mighty** and **Indefatigable** add +2 each: Combat has all three, Guile has Hardy and Mighty, and Sorcery has Hardy.
 
-When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit - and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
+When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit -- and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
 
 Various potions and spells can boost your Grit. You can only have one effect that boosts your Grit active at a time (see [Effects]((effects.md#one-at-a-time)).  Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
 

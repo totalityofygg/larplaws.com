@@ -4,14 +4,13 @@ section: The Basics
 order: 8
 status: draft
 ---
-
 # Fights and Breathers
 
-Most abilities can only be used a few times, then come back when you take a **Breather**. Instead of counting fights, LAWS counts Breathers: an ability that works "once per Breather" works once, then not again until you've taken one.
+Most abilities can only be used a few times, then come back when you take a **Breather**. Instead of counting fights, L.A.W.S. counts Breathers: an ability that works "once per Breather" works once, then not again until you've taken one.
 
 ## A Breather
 
-A Breather is **a count of 100 without moving or doing anything combat-related** — counted in your head at a normal pace, about a minute (see [Counting](durations.md#counting-not-clocks)).
+A Breather is **a count of 100 without moving or doing anything combat-related** -- counted in your head at a normal pace, about a minute (see [Counting](durations.md#counting-not-clocks)).
 
 - **You can** sit, stand, kneel, talk, eat, drink, or roleplay.
 - **You can't** move from your spot, or do anything combat-related: attack, throw a packet, cast, heal, use an ability.
@@ -23,7 +22,7 @@ After a Breather:
 - Your **Armor** is repaired (Protection back to full).
 - Your **Ward** is restored.
 - Your **Resists** are ready again.
-- You can **pick up your thrown packets** again — not before.
+- You can **pick up your thrown packets** again -- not before.
 
 ## How often things work
 
@@ -36,8 +35,7 @@ After a Breather:
 
 ## Strikes
 
-Call a strike — "Might 5", "Might Stun" — **whenever you like, after it lands** (provided you have the appropriate Talent).
-
+Call a strike -- "Might 5", "Might Stun" -- **within a few seconds, after it lands** (provided you have the appropriate Talent).
 - It **goes off only if it hits the body.** Blocked by a shield or a weapon, or a miss, and it isn't spent: call it again.
 - **If it's Resisted, it's spent.**
 

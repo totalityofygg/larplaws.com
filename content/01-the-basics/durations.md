@@ -10,16 +10,16 @@ status: draft
 
 **Until Breather** is the most common case, and therefore goes unsaid.
 
-| Duration word               | Lasts                                            | Example                                 |
-| --------------------------- | ------------------------------------------------ | --------------------------------------- |
-| **Instant**                 | Resolved immediately                             | Disarm, points of healing or damage     |
-| **Short Count**             | A count of 10                                    | Paralyze                                |
-| **Long Count**              | A count of 100                                   | Knockout, Sleep                         |
-| **Bleed Count**             | A Long Count while you're Bleeding               | See below                               |
-| **Breather** *(never said)* | Until you take a Breather                        | "Magic Pacify"                          |
-| **Days**                    | Until the end of the event                       |                                         |
-| **Weeks**                   | Until the start of the next event                |                                         |
-| **Eternal**                 | Forever; survives death; only a GM can remove it | Every [Mark](../02-characters/marks.md) |
+| Duration word                   | Lasts                                            | Example                                 |
+| ------------------------------- | ------------------------------------------------ | --------------------------------------- |
+| **Instant**                     | Resolved immediately                             | Disarm, points of healing or damage     |
+| **Short Count**                 | A count of 10                                    | Paralyze                                |
+| **Long Count**                  | A count of 100                                   | Knockout, Sleep                         |
+| **Bleed Count**                 | A Long Count while you're Bleeding               | See below                               |
+| **Breather** <br>*(never said)* | Until you take a Breather                        | "Magic Pacify"                          |
+| **Days**                        | Until the end of the event                       |                                         |
+| **Weeks**                       | Until the start of the next event                |                                         |
+| **Eternal**                     | Forever; survives death; only a GM can remove it | Every [Mark](../02-characters/marks.md) |
 
 ## Counting, not clocks
 
