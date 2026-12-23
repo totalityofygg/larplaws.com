@@ -16,12 +16,13 @@ status: draft
 
 ## Superhero
 
-**When you buy Mark: Legend, your Destiny becomes Superhero.** Superhero grants new Marks:
+**When you buy Mark: Legend, your Destiny becomes Superhero.** 
 
+Superhero grants new Marks:
 * Mark: Indomitable - +20 Grit
-* Mark: Lucky - one free respin of [the Wheel](../05-fate/the-wheel.md) per event
+* Mark: Lucky -- one free respin of [the Wheel](../05-fate/the-wheel.md) per event
 * Mark: Glorybound - *to be decided*
 
 ## Other Destinies
 
-*Commoners* are reserved for the GMs. See [Destinies](../08-running-a-game/destinies.md).
+*Commoners* and other Destinies are reserved for the GMs. See [Destinies](../08-running-a-game/destinies.md).

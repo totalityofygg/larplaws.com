@@ -7,7 +7,7 @@ status: draft
 
 # Birthright
 
->**Your Birthright is what you are.**  A Birthright is chosen first during character creation, and once chosen, it's permanent - only a GM can change it. Birthrights are unique - each Birthright [Blocks](marks.md#the-marks) every other.  Depending on your Birthright, you will gain certain [Marks](marks.md) for free.
+>**Your Birthright is what you are.**  A Birthright is chosen first during character creation, and once chosen, it's permanent - only a GM can change it. Birthrights are unique -- each Birthright [Blocks](marks.md#the-marks) every other.  Depending on your Birthright, you will gain certain [Marks](marks.md) for free.
 
 ## Playable Birthrights
 
@@ -22,7 +22,7 @@ status: draft
 
 Humans of all shapes and sizes, prolific and industrious.  You don't need to wear any special makeup or costuming. 
 
-If your game doesn't use [Vocations](../06-vocations/index.md), a Mortal player may swap Mark: Industrious with any other Mark they choose, provided it doesn't open a Talent tree.
+>[!info] If your game doesn't use [Vocations](../06-vocations/index.md), a Mortal player may swap Mark: Industrious with any other Mark they choose, provided it doesn't open a Talent tree.
 
 ### Fae
 
@@ -46,11 +46,11 @@ Creatures born of the earth and dwellers of the underworld.  Includes dwarves, h
 | **Industrious** | Choose a Vocation                                                                                               |
 | **Eldritch**    | Magic Bolt: unlimited Magic 1, called "Magic", with a spellbook in hand or a Fetish worn                        |
 | **Strong**      | Root lasts only a Short Count. Move a Rooted character at a walk on your own, and an Incapacitated one at a run |
-| **Mechanical**  | Gain the Talent Locks[1]                                                                                        |
+| **Mechanical**  | Gain the **Talent: Locks[1]**                                                                                   |
 
 ## Starting Equipment
 
-Your Birthright also decides what equipment you'll start the game with.  These equipment tags are provided by the GMs — the physical props are up to you.
+Your Birthright also decides what equipment you'll start the game with.  These equipment tags are provided by the GMs -- the physical props (called "phys reps") are up to you.
 
 | Birthright | You start with                                                                              |
 | ---------- | ------------------------------------------------------------------------------------------- |

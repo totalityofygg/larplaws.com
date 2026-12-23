@@ -8,8 +8,8 @@ status: draft
 
 You have **one main character at a time** (retire them to start a new one), whom you play at events, and up to three **[Mules](../06-vocations/mules.md)**, who work a vocation off screen.  Mules only come into play if your game uses Vocations and the GMs allow them. This page is for characters; Mules are always Mortal Commoners.
 
-1. **Choose your Birthright** 
-   **[Birthright](birthright.md):** Mortal, Fae, Daemon or Murk. It grants you some [Marks](marks.md) for free.
+1. **Choose your [Birthright](birthright.md).**
+   Mortal, Fae, Daemon or Murk. It grants you some [Marks](marks.md) for free.
 2. **Your [Destiny](destiny.md) is Hero.** 
    Every player character is a Hero with the **Mark: Novice** (which grants 1 [Favor](../05-fate/favor.md)), **Mark: Fortunate** and **Mark: Martial.**
 3. **If you have Mark: Industrious, choose a vocation.** 
