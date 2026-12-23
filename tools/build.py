@@ -18,6 +18,8 @@ CONTENT = ROOT / "content"
 WEBROOT = ROOT / "webroot"
 TOOLS = ROOT / "tools"
 SITE_NAME = "LAWS"
+HERO = ('<div class="hero"><img src="/assets/logo.png" width="720" height="1005" '
+        'alt="LAWS: a deer skull with antlers, a sword running down through it, and the letters L, A, W and S around it"></div>')
 
 # ----------------------------------------------------------------- helpers
 
@@ -413,6 +415,7 @@ def build(src):
         out = (template
                .replace("{{title}}", html.escape(title))
                .replace("{{nav}}", render_nav(top, nav, pg))
+               .replace("{{hero}}", HERO if pg.url == "/" else "")
                .replace("{{crumb}}", section_title)
                .replace("{{draft}}", draft)
                .replace("{{content}}", body_html)

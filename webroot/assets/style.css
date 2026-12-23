@@ -90,6 +90,10 @@ a:hover { color: var(--accent); }
 .search-results mark { background: none; color: #f0b9a9; font-weight: 600; }
 .search-results .none { padding: 8px 12px; color: var(--side-dim); }
 
+/* Home page logo */
+.hero { max-width: 46rem; margin: 0 0 8px; text-align: center; }
+.hero img { width: min(300px, 70%); height: auto; }
+
 /* Content */
 .crumb { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
 .crumb a { color: var(--ink-soft); text-decoration: none; }
@@ -151,6 +155,7 @@ tbody tr:nth-child(even) { background: #faf7f1; }
   .scrim { position: fixed; inset: var(--top-h) 0 0 0; background: rgba(0,0,0,.45); z-index: 35; }
   .content { padding: 22px 18px 32px; }
   article h1 { font-size: 1.9rem; }
+  .hero img { width: min(220px, 60%); }
   body { font-size: 16px; }
 }
 @media print {
