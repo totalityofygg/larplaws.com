@@ -39,6 +39,10 @@ The Traits from Effects last **until a [Breather](fights-and-breathers.md)** unl
 | **Slow**     | Slowed                      | You can only walk                                                                                                                                                     | Breather                                               | —                 |
 | **Stun**     | Stunned                     | You can only defend; you can't attack                                                                                                                                 | Breather                                               | —                 |
 
+**Moving someone** who's Knocked Out or Rooted doesn't mean touching them: say "I'm dragging you", and they go with you. You can't fight while you do it, and enemies can drag you too. See [Moving someone](../00-playing-the-game/player-safety.md#moving-someone).
+
+**Shaking someone awake** works the same way: say "I'm shaking you awake". See [Waking someone](../00-playing-the-game/player-safety.md#waking-someone).
+
 **Pacify and Frenzy cancel out.** A Pacify on someone who's Frenzied is a **Remedy Frenzy**: the Frenzy ends and they're back to normal -- not Pacified. A Frenzy on someone who's Pacified works the same way in reverse. Only on someone with neither does Pacify or Frenzy apply its Trait.
 
 

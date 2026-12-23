@@ -60,14 +60,14 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 
 ## Locks
 
-Locks in LAWS are real **4-number combination locks** with a QR code on the back. To pick one you need **Tools** — a real set of picks with the tag attached. Scan the lock in the app, and your **Locks** Talent decides how many numbers you're shown, from the left:
+Locks in LAWS are real **4-number combination locks** with a QR code on the back. To pick one you need **Tools** -- a real set of picks with the tag attached. Scan the lock in the app, and your **Locks** Talent decides how many numbers you're shown, from the left:
 
-| Talent | You're shown | Left to try |
-|---|---|---|
-| Locks[1] (from [Mark: Mechanical](../02-characters/marks.md)) | the 1st number | 1,000 combinations — very tough |
-| Locks[2] | the first 2 | 100 — it takes a while |
-| Locks[3] | the first 3 | 10 |
-| Locks[4] | all 4 | none — any lock in the game opens |
+| Talent                                                        | You're shown   | Left to try                        |
+| ------------------------------------------------------------- | -------------- | ---------------------------------- |
+| Locks[1] (from [Mark: Mechanical](../02-characters/marks.md)) | the 1st number | 1,000 combinations -- very tough   |
+| Locks[2]                                                      | the first 2    | 100 -- it takes a while            |
+| Locks[3]                                                      | the first 3    | 10                                 |
+| Locks[4]                                                      | all 4          | none -- any lock in the game opens |
 
 *Example:* the combination is 7-2-3-6. With Locks[1] you see **7**, and still have to work through the other three dials.
 
@@ -81,4 +81,4 @@ A **key** is a physical key with a QR code on a string. Anyone can use one: scan
 
 ## Poison
 
-Poison is generic: Spies make **Poison[2/3/5]** tags, and **anyone** can coat their Arms with one — no Talent needed. **Every hit that lands** then calls "Blight 2", "Blight 3" or "Blight 5" until they take a Breather. Poison is highly illegal — see [Spies](../07-economy/black-market.md#illegal-goods).
+Poison is generic: Spies make **Poison[2/3/5]** tags, and **anyone** can coat their Arms with one -- no Talent needed. **Every hit that lands** then calls "Blight 2", "Blight 3" or "Blight 5" until they take a Breather. Poison is highly illegal -- see [Spies](../07-economy/black-market.md#illegal-goods).

@@ -36,6 +36,6 @@ Bring plenty: **no packets, no spells** — and no arrows either.
 ## Also in this section
 
 - **[Your Phone](your-phone.md)** — the app, your address book, tags, and phones in a fight.
-- **[Player Safety](player-safety.md)** — the no-touching rule, and what "touch" means in the rules.
+- **[Player Safety](player-safety.md)** — the no-touching rule, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.
 - **[Playing without Vocations](playing-without-vocations.md)** — running the game with no crafters and no market, and how much treasure to put out.

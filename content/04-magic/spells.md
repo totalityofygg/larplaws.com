@@ -12,7 +12,8 @@ A starter list. Each game can add its own.
 - Spells are called by **Magic**. With Elemental Bolt or Poison Bolt, a mage can cast any of them by Nature or Blight instead — see [Other Sources](#other-sources).
 - **Voice** spells reach everyone who hears them and meets the Qualifier, and never include the caster.
 - **Aura** spells go on yourself only, and fire on anyone who hits you with a melee weapon. They aren't one and done: they **fire on every melee hit until your next Breather**, which makes a mage with an Aura a poison pill. See [Aura](../01-the-basics/delivery.md#aura).
-- **Touch** spells are for allies, or anyone Incapacitated: never touch someone you're fighting with a packet.
+- **Touch** spells can't be used in combat, and only work on someone who lets the packet touch them. See [Using Touch abilities](../00-playing-the-game/player-safety.md#using-touch-abilities).
+- **Remedy** spells are thrown (or **Voice**), so you can free a friend in the middle of a fight.
 - See [Spellcasting](spellcasting.md) for how casting works.
 
 ## Novice
@@ -21,7 +22,7 @@ A starter list. Each game can add its own.
 | ----------------- | --------------------------- | --------------------------------------- |
 | Arcane Shield     | Self: Magic Protection 1    | On yourself, until a Breather           |
 | Befuddle          | Magic Daze                  | No strikes or Talents with their weapon |
-| Clarity           | Touch: Magic Remedy Daze    | On an ally                              |
+| Clarity           | Magic Remedy Daze           | On an ally                              |
 | Clear Mind        | Touch: Magic Resist Daze    | On an ally                              |
 | Courage           | Touch: Magic Resist Fear    | On an ally                              |
 | Deflect           | Touch: Magic Resist Missile | On an ally. One arrow or packet         |
@@ -29,11 +30,11 @@ A starter list. Each game can add its own.
 | Detect Magic      | Touch: Sense Enchanted      | Touch a person or item                  |
 | Detect Undead     | Touch: Sense Profane        | Touch a person or item                  |
 | Aura of Frost     | Aura: Magic Slow            |                                         |
-| Hasten            | Touch: Magic Remedy Slow    | On an ally                              |
+| Hasten            | Magic Remedy Slow           | On an ally                              |
 | Jolt              | Magic Shock                 | They drop what they're holding          |
 | Mire              | Magic Slow                  |                                         |
-| Release           | Touch: Magic Remedy Root    | On an ally                              |
-| Rouse             | Touch: Magic Remedy Sleep   | On an ally                              |
+| Release           | Magic Remedy Root           | On an ally                              |
+| Rouse             | Magic Remedy Sleep          | On an ally                              |
 | Scare             | Magic Fear                  |                                         |
 | Spark             | Magic 2                     |                                         |
 | Aura of Lightning | Aura: Magic Shock           |                                         |
@@ -53,15 +54,15 @@ A starter list. Each game can add its own.
 | Lightning         | Magic 3                      |                                             |
 | Mind Spike        | Magic Stun                   |                                             |
 | Aura of Confusion | Aura: Magic Daze             |                                             |
-| Revive            | Touch: Magic Remedy Knockout | On an ally                                  |
+| Revive            | Magic Remedy Knockout        | On an ally                                  |
 | Shrapnel Burst    | Voice, to all: Magic 1       | Hits friend and foe alike                   |
 | Slumber           | Magic Sleep                  |                                             |
-| Steady            | Touch: Magic Remedy Stun     | On an ally                                  |
+| Steady            | Magic Remedy Stun            | On an ally                                  |
 | Stone Hide        | Touch: Magic Protection 2    | On an ally                                  |
 | Sunder            | Magic Shatter Weapon         | Breaks a weapon for good                    |
 | Aura of Thorns    | Aura: Magic 2                |                                             |
-| Unbind            | Touch: Magic Remedy Paralyze | On an ally                                  |
-| Unspeak           | Touch: Magic Remedy Silence  | On an ally. Lets a Silenced mage cast again |
+| Unbind            | Magic Remedy Paralyze        | On an ally                                  |
+| Unspeak           | Magic Remedy Silence         | On an ally. Lets a Silenced mage cast again |
 | Aura of Repulsion | Aura: Magic Repel            |                                             |
 | Wither            | Magic Maim                   |                                             |
 

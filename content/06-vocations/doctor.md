@@ -23,6 +23,8 @@ Doctors patch people up. Like the other Consumers, they won't get rich — but t
 
 These are **Vocation** calls: abilities that come from your profession, not a Discipline. They can't be Resisted.
 
+Diagnose and Stabilize are both done by touch, with a packet, so **neither can be used in combat**: get your patient clear of the fight first. See [Using Touch abilities](../00-playing-the-game/player-safety.md#using-touch-abilities).
+
 ### Diagnose — "Vocation Sense Status"
 
 Touch a character and call it. They tell you what's afflicting them: **Alive**, **Stunned**, **Bleeding**, **Dead**, or **Other**.

@@ -11,6 +11,47 @@ status: draft
 
 **LAWS is a no-touching game.** You never put your hands on another player — not to search them, not to restrain them, not to deliver an effect. Weapons and packets do the touching; everything else is done with words.
 
+**The exception is people who know each other** and have already said it's OK. If you haven't asked, or you aren't sure, the answer is no.
+
 ## What "touch" means
 
 **Anywhere the rules say something is delivered by touch, they mean a packet.** Hold a spell packet in your hand and touch the packet to the target — never your bare hand.
+
+## Using Touch abilities
+
+**Never use a Touch ability in combat.** If you, your target, or anyone within 10 feet of either of you is fighting, it's too close. People in a fight will shove or swing at someone who reaches for them, without meaning to, and somebody gets hurt.
+
+Outside combat:
+
+1. **Approach where your target can see you.**
+2. **Gently place the packet** against their arm or shoulder.
+3. **Make your call.**
+
+**If they step back or pull away, stop.** The Touch fails, but it isn't spent. Never chase, grab or corner someone to Touch them.
+
+**Letting someone Touch you doesn't mean you know what they intend.** It might be a blessing. It might be "Law Knockout".
+
+If a friend goes down in a fight, throw a healing packet, [drag them clear](#moving-someone), or end the fight first. **If you aren't sure whether it's safe, it isn't.**
+
+## Moving someone
+
+Some rules let you move another character: someone Incapacitated, or someone Rooted. **You don't have to touch them to do it.**
+
+1. Stand next to them and say "**I'm dragging you.**"
+2. They get up and go with you, at the speed the rules allow (below).
+3. When you stop, they drop back down where they are, or stay put if they're Rooted.
+
+They're still Incapacitated or Rooted the whole way: they're only on their feet because it's safer than being dragged.
+
+- **You can't fight while you're dragging someone:** no attacking, blocking, casting or using abilities. To do any of those, stop and let them drop.
+- **Enemies can drag you too.** If you're Incapacitated or Rooted and someone says "I'm dragging you", you go with them, friend or foe.
+- **If you're Rooted, you can still struggle.** Act it out, call for help, and fight back if you have a weapon or a spell. But struggling alone won't stop them: if you can't fight them off, you're going with them.
+
+| They're... | You can move them |
+| --- | --- |
+| **Incapacitated** | At a slow walk, or at a run with [Mark: Strong](../02-characters/marks.md) |
+| **Rooted** | At a walk, with two people, or alone with Mark: Strong |
+
+## Waking someone
+
+**You don't have to touch someone to shake them awake.** Stand next to them and say "**I'm shaking you awake.**" If they're [Asleep](../01-the-basics/effects.md#all-effects), they wake up.

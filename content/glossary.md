@@ -303,6 +303,8 @@ status: draft
 
 **Torn scroll** — a scroll that's been cast: you tear it in half. Junk: throw it away. Can't be cast, bound or copied. Formerly *spent scroll*.
 
+**Touch** — a Delivery: a packet held against the target, never your hand. Can't be used in combat; if the target steps back or pulls away, it fails but isn't spent.
+
 **Treasury** — the economy outside the game: 100 coins × players. Merchants buy from and sell to it; how full it is sets every price.
 
 **Trickster** — a Mark: choose Guile Talents.

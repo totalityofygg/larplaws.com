@@ -110,6 +110,8 @@ Either of these stops the Bleeding count:
 
 Because it's a Trait, calls and items can target it: "only works on characters who are Incapacitated". For example, you can't give a potion to someone who is Incapacitated: only healing magic, a Bandage or a Salve can help them.
 
+Someone can also drag you out of a fight, without touching you: see [Moving someone](../00-playing-the-game/player-safety.md#moving-someone).
+
 ## The Death Blow
 
 Incapacitated characters don't die from more hits. To finish one off, you need a **Death Blow**:

@@ -34,7 +34,7 @@ Melee weapons encompass attacks from boffer weapons. A weapon swing must hit a l
 
 ## Touch
 
-A Touch is made with a spell packet (not with the hand), and can't deliver an attack depending on the rules of the game.  See the section on [Player Safety](../00-playing-the-game/player-safety.md#what-touch-means).
+A Touch is made with a packet held against the target, never with the hand. **You can't use a Touch in combat**, and it only works if the target lets the packet touch them: if they step back or pull away, it fails, but it isn't spent. See [Using Touch abilities](../00-playing-the-game/player-safety.md#using-touch-abilities).
 
 ## Voice
 

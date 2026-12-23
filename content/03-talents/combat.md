@@ -9,7 +9,7 @@ status: draft
 
 > The Talents of fighters, soldiers, warlords and barbarians. Every Talent on this page requires **[Mark: Soldier](../02-characters/marks.md)**, plus the tier Mark of its list: Novice, Adept or Expert. Talents cost **1 Lot** each. 
 
-**Combat Talents need an Arms tag** — a weapon or a bow: you can't use them with a club, staff or knife. A **Stackable** Talent can be bought up to 3 times; each purchase is another set of uses. The **Requires** column lists anything else a Talent needs: *Might[3]* requires *Might[2]*.
+**Combat Talents need an Arms tag** -- a weapon or a bow: you can't use them with a club, staff or knife. A **Stackable** Talent can be bought up to 3 times; each purchase is another set of uses. The **Requires** column lists anything else a Talent needs: *Might[3]* requires *Might[2]*.
 
 Talents that grant Strikes or Resists can be used once per Breather for every time you've purchased the Talent (up to 3 times).  Combat Resists can't be given to others.
 
