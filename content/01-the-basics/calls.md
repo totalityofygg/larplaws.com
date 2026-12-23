@@ -7,7 +7,7 @@ status: draft
 
 # Calls
 
-**Calls** are how you verbally invoke an **Effect**. When an attack lands or a spell hits you, the attacker will say what it does.
+**Calls** are how you verbally evoke an **Effect**. When an attack lands or a spell hits you, the attacker will say what it does.
 
 That said, the goal in L.A.W.S. is to say as little as possible during combat in order to make it easy to hear spells, effects, and resistances in the heat of melee.
 
