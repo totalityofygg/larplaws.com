@@ -4,14 +4,13 @@ section: The Basics
 order: 5
 status: draft
 ---
-
 # Durations
 
-Most effects last until a [Breather](fights-and-breathers.md), though occasionally they last for a different duration.  If so, use a **duration word** right after the Source, e.g. "Magic Short Count Root".  **Until Breather** is the most common case, and therefore goes unsaid.
+**Most effects last until a [Breather](fights-and-breathers.md)**, though occasionally they last for a different duration.  If so, use a **duration word** right after the Source, e.g. "Magic Short Count Root".  **Until Breather** is the most common case, and therefore goes unsaid.
 
 | Duration word               | Lasts                                            | Example                                 |
 | --------------------------- | ------------------------------------------------ | --------------------------------------- |
-| **Instant**                 | Happens and is done                              | Disarm, points of healing or damage     |
+| **Instant**                 | Resolved immediately                             | Disarm, points of healing or damage     |
 | **Short Count**             | A count of 10                                    | Paralyze                                |
 | **Long Count**              | A count of 100                                   | Knockout, Sleep                         |
 | **Bleed Count**             | A Long Count while you're Bleeding               | See below                               |
@@ -23,25 +22,25 @@ Most effects last until a [Breather](fights-and-breathers.md), though occasional
 ## Counting, not clocks
 
 > [!info] A count is not a stopwatch
-> "A count of 100" means **counting to 100 in your head, at a normal pace** — not 100 seconds on a clock. Nobody in a fight is checking their watch, and counting is something you can do while lying on the ground.
+> "A count of 100" means **counting to 100 in your head, at a normal pace** -- not 100 seconds on a clock. Nobody in a fight is checking their watch, and counting is something you can do while lying on the ground.
 >
 > At a normal pace, a count of 100 comes out to **about a minute**, and a count of 10 to a few seconds. That's fine: the count is the rule, not the clock.
 >
 > - Count **silently**, at the pace you'd naturally count.
 > - Don't race it and don't stretch it.
-> - If you lose track, start again from where you think you were — not from the top.
+> - If you lose track, start again from where you think you were -- not from the top.
 
 ## Expiration dates win
 
-If a card or tag has an expiration date, it stops working on that date — whatever duration word granted it. Meals, Regalia, Costumes and Instruments have a [shelf life](../07-economy/goods.md#shelf-life).
+If a card or tag has an expiration date, it stops working on that date -- whatever duration word granted it. Meals, Regalia, Costumes and Instruments have a [shelf life](../07-economy/goods.md#shelf-life).
 
 ## The Bleed Count
 
-When you're **Bleeding**, you count silently to 100. If nobody aids you before you reach 100, you die — see [Favor](../05-fate/favor.md). A Doctor's touch pauses the count (in games with [Vocations](../06-vocations/index.md)); the Curse of Death's Door cuts it to 50.
+When you're **Bleeding**, you count silently to 100. If nobody aids you before you reach 100, you die -- see [Favor](../05-fate/favor.md). A Doctor's touch pauses the count (in games with [Vocations](../06-vocations/index.md)); the Curse of Death's Door cuts it to 50.
 
 ## Curses
 
-Curses have no duration: **a Curse lasts until it's lifted by its own Remedy** — Remedy Curse, Remedy Greater Curse or Remedy True Curse. See [Curses](../02-characters/curses.md#lifting-a-curse).
+Curses have no duration: **a Curse lasts until it's lifted by its own Remedy** -- Remedy Curse, Remedy Greater Curse or Remedy True Curse. See [Curses](../02-characters/curses.md#lifting-a-curse).
 
 ## Remedies
 
