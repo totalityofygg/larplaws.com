@@ -8,7 +8,7 @@ status: draft
 
 The L.A.W.S. rules are a simple system to get your LARP off the ground, with an optional associated app.
 
-I used Claude to help me make the website and the app, but the rules themselves are from notes I've accumulated over the past 25 years of both running and playing LARPs in the northeastern U.S.
+I used Claude to help me make the website and the app, but the rules themselves are from notes I've accumulated over the past  30+ years of both running and playing LARPs in the northeastern U.S.
 
 ---
 
