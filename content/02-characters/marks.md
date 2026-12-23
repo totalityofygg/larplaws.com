@@ -9,7 +9,7 @@ status: draft
 
 > **Marks are permanent parts of your character**  - what other games might call *attributes*.  Your [Birthright](birthright.md) and [Destiny](destiny.md) afford you some Marks right out of the gate.
 
-**Marks are Eternal.** They survive death, and only a GM can remove one. A [Curse](curses.md) can suppress a Mark for a while; it comes back when the Curse ends.
+**Marks are Eternal.** They survive death, and only a Referee can remove one. A [Curse](curses.md) can suppress a Mark for a while; it comes back when the Curse ends.
 
 **Anyone can buy a Mark for 2 [Lots](levels-and-lots.md#lots)** (unless it says otherwise).  Marks can't be removed, but they can be suppressed by [Curses](curses.md). Marks don't "stack" - they're binary.  You either have one, or you don't.
 
@@ -24,7 +24,7 @@ Talents cost **1 Lot** each, and every Talent in a tree requires that tree's Mar
 
 ## The Marks
 
-These are the basic Marks in the system, though the GM can (and should!) add new ones as they see fit.  **Requires** means you must already have the Mark (or Birthright, or Destiny) to gain the Mark; **Blocked by** means you can't gain this mark if you have *that* one.
+These are the basic Marks in the system, though the Referee can (and should!) add new ones as they see fit.  **Requires** means you must already have the Mark (or Birthright, or Destiny) to gain the Mark; **Blocked by** means you can't gain this mark if you have *that* one.
 
 | Mark            | Requires                              | Blocked by      | What it does                                                                                                                                                                                  |
 | --------------- | ------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ These are the basic Marks in the system, though the GM can (and should!) add new
 | **Broken**      | Mark: Scarred                         | —               | Gained from [the Wheel](../05-fate/the-wheel.md#the-slices), on one limb (left or right arm or leg). A Broken arm can't hold anything; a Broken leg leaves you permanently Slow. Not for sale |
 | **Dogged**      | —                                     | —               | Repel lasts for a Short Count                                                                                                                                                                 |
 | **Eldritch**    | —                                     | —               | Magic Bolt: unlimited Magic 1, called "Magic". You need a spellbook in hand or a [Fetish](../06-vocations/artist.md#fine-goods) worn                                                          |
-| **Enchanted**   | —                                     | —               | Magical. Sense Enchanted finds you. Not for sale: it comes from magic weapons and other items, and from GMs                                                                                   |
+| **Enchanted**   | —                                     | —               | Magical. Sense Enchanted finds you. Not for sale: it comes from magic weapons and other items, and from Referees                                                                                   |
 | **Expert**      | Mark: Adept; level 7 or higher        | —               | You may choose Expert Talents, and gain 1 Favor                                                                                                                                               |
 | **Focused**     | —                                     | —               | Daze lasts for a Short Count                                                                                                                                                                  |
 | **Fortunate**   | —                                     | —               | The [Wheel](../05-fate/the-wheel.md#tilting-the-wheel) is kinder to you: Lucky Break +10, Cursed −5, Broken −5                                                                                |

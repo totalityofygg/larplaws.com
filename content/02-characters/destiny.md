@@ -25,4 +25,4 @@ Superhero grants new Marks:
 
 ## Other Destinies
 
-*Commoners* and other Destinies are reserved for the GMs. See [Destinies](../08-running-a-game/destinies.md).
+*Commoners* and other Destinies are reserved for the Referees. See [Destinies](../08-running-a-game/destinies.md).

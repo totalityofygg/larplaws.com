@@ -52,7 +52,7 @@ Spies get screens nobody else has. Page through your address book, and for each 
 
 And, separately:
 
-- **Identified items** — every item in the game that's been unlocked, with the GM's description of it, but not what it does.
+- **Identified items** — every item in the game that's been unlocked, with the Referee's description of it, but not what it does.
 
 So a careful Spy buys their poison ingredients through Exchanges rather than Storefronts, where anyone could see.
 

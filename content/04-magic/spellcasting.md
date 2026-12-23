@@ -69,14 +69,14 @@ Your Wizard Mark makes a spellbook **yours**: nobody can read or cast from it ex
 
 Every spell you've bound is recorded on your character in the app, so your spells are never lost -- only the book is.
 
-- **Print your spells at any time** from your character page, one spell per page. Each printout carries a **QR code** naming the character it's bound to, and a referee can scan your book at any time.
+- **Print your spells at any time** from your character page, one spell per page. Each printout carries a **QR code** naming the character it's bound to, and a Referee can scan your book at any time.
 - **Making a new spellbook** means buying a **Spellbook** tag from a [Scholar](../06-vocations/scholar.md), putting your Wizard Mark on its front page, and pasting or stapling your printed spells in.
 - **Copying between your own books** needs no Scholar: just print and paste. Only your own spells -- you can't print another mage's.
 
 Losing your book at an event still hurts: you're without your spells until you can print and make a new one.
 
 > [!note] Without Vocations
-> Write each spell on its own page of your spellbook; a GM can check it against your character sheet. A new Spellbook or Fetish comes from treasure, not a Scholar or Artist. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
+> Write each spell on its own page of your spellbook; a Referee can check it against your character sheet. A new Spellbook or Fetish comes from treasure, not a Scholar or Artist. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
 
 
 ## Learning spells

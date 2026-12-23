@@ -24,7 +24,7 @@ A **mage** can **bind** a whole scroll into their spellbook -- **between games o
 - You can then [print it](spellcasting.md#your-spells-in-the-app) and add it to your spellbook.
 
 > [!note] Without Vocations
-> Hand the whole scroll to a GM between games; they add the spell to your character sheet, and you copy it into your spellbook by hand. Nobody copies scrolls: they come only as treasure. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
+> Hand the whole scroll to a Referee between games; they add the spell to your character sheet, and you copy it into your spellbook by hand. Nobody copies scrolls: they come only as treasure. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
 
 
 ## Copying scrolls

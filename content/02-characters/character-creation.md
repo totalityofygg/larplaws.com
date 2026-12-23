@@ -6,7 +6,7 @@ status: draft
 ---
 # Character Creation
 
-You have **one main character at a time** (retire them to start a new one), whom you play at events, and up to three **[Mules](../06-vocations/mules.md)**, who work a vocation off screen.  Mules only come into play if your game uses Vocations and the GMs allow them. This page is for characters; Mules are always Mortal Commoners.
+You have **one main character at a time** (retire them to start a new one), whom you play at events, and up to three **[Mules](../06-vocations/mules.md)**, who work a vocation off screen.  Mules only come into play if your game uses Vocations and the Referees allow them. This page is for characters; Mules are always Mortal Commoners.
 
 1. **Choose your [Birthright](birthright.md).**
    Mortal, Fae, Daemon or Murk. It grants you some [Marks](marks.md) for free.

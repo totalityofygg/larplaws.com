@@ -7,18 +7,18 @@ status: draft
 
 # Destinies
 
-Every player character is a **Hero**, and every [Mule](../06-vocations/mules.md) is a **Commoner** (if your game uses Vocations and allows Mules). All three Destinies are available to you when you make NPCs and monsters on the GM's NPC screen.
+Every player character is a **Hero**, and every [Mule](../06-vocations/mules.md) is a **Commoner** (if your game uses Vocations and allows Mules). All three Destinies are available to you when you make NPCs and monsters on the Referee's NPC screen.
 
 | Destiny | Who | Favor | Free Marks |
 |---|---|---|---|
-| **Commoner** | GM, Mules | 0 | — (spins a plain Wheel) |
+| **Commoner** | Referee, Mules | 0 | — (spins a plain Wheel) |
 | **Hero** | Players | 1, up to 4 | Novice, Fortunate, Martial |
-| **Superhero** | GM; Heroes who reach Legend | 4 | Novice, Adept, Expert, Legend; Indomitable, Lucky, Glorybound |
+| **Superhero** | Referee; Heroes who reach Legend | 4 | Novice, Adept, Expert, Legend; Indomitable, Lucky, Glorybound |
 
 - **Commoner** — townsfolk, crafters, the people of the world.
 - **Superhero** — rivals, champions, villains who keep coming back — and any Hero who buys Mark: Legend.
 - **Fortunate:** the [Wheel](../05-fate/the-wheel.md) is kinder to you. **Lucky** gives one free respin per event.
 
-## Building GM characters
+## Building Referee characters
 
-GM characters are built with **Lots**, on the GM's NPC screen, using the same [Lots table](../02-characters/levels-and-lots.md) as players. Give an NPC or monster a level and it gets the Lots a player of that level would have — so it comes out naturally balanced against the players.
+Referee characters are built with **Lots**, on the Referee's NPC screen, using the same [Lots table](../02-characters/levels-and-lots.md) as players. Give an NPC or monster a level and it gets the Lots a player of that level would have — so it comes out naturally balanced against the players.

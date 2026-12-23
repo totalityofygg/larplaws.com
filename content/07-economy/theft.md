@@ -11,7 +11,7 @@ status: draft
 
 - If you carry coin, it goes in a game coin pouch. Forget your pouch and you simply can't carry coin.
 - A thief steals by **clipping your pouch** with a clip that carries a numbered theft card.
-- When you find the clip, you take it to the **marshal's station** on your own and hand over the coin there. The thief collects it later.
+- When you find the clip, you take it to the **Referee's station** on your own and hand over the coin there. The thief collects it later.
 
 The thief stays anonymous, nobody has to hand things over in public, and finding the clip — "someone robbed me" — is part of the fun.
 

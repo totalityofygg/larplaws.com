@@ -33,7 +33,7 @@ At the end of the game, turn in:
 1. **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games -- see [Going hungry](#going-hungry).
 2. **Any tags and coin you want to keep safe.** They go into your Ledger, just like depositing coin. Anything you hold on to stays at risk.
 
-**Never turn in used, expired or useless items.** Throw them away. A torn scroll, a crushed vial or a dead tag is junk, not something for the GMs to sort.
+**Never turn in used, expired or useless items.** Throw them away. A torn scroll, a crushed vial or a dead tag is junk, not something for the Referees to sort.
 
 ### Going hungry
 

@@ -9,7 +9,7 @@ status: draft
 
 A **tag** is a small printed card with a QR code. It's how the game knows what you're carrying: scan it and the app tells you what it is (see [Your Phone](your-phone.md#tags)). A prop without a tag is just a prop; a tag without a prop, for gear, is no item at all (see [Physical items](../07-economy/goods.md#physical-items)).
 
-These are the tags a game needs, **with or without [Vocations](../06-vocations/index.md)**. With Vocations, crafters make them and sell them; without, the GMs print them and hand them out — see [Playing without Vocations](playing-without-vocations.md).
+These are the tags a game needs, **with or without [Vocations](../06-vocations/index.md)**. With Vocations, crafters make them and sell them; without, the Referees print them and hand them out — see [Playing without Vocations](playing-without-vocations.md).
 
 > [!note] Proposed
 > A first list, pulled from every tag the rules mention. Raw materials and crafting goods (Ore, Lumber, Ink, Cloth and so on) are left out: they only matter with Vocations.

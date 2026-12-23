@@ -8,7 +8,7 @@ status: draft
 # Mules
 
 > [!info] Optional
-> Mules only come into play if your game uses Vocations and the GMs allow them.
+> Mules only come into play if your game uses Vocations and the Referees allow them.
 
 **Each player has one main character at a time, and up to three Mules.**
 
@@ -56,6 +56,6 @@ A Mule gains levels the way any character does: by "playing" events. You pay the
 
 *Example:* your game costs $50 an event. The Mule fee is $25. Paying $25 for your Mule at an event counts as that Mule attending.
 
-## The GM decides
+## The Referee decides
 
-Whether Mules are allowed at all, and what the Mule fee is, are set by the GM when [setting up the game](../08-running-a-game/setting-up-a-game.md).
+Whether Mules are allowed at all, and what the Mule fee is, are set by the Referee when [setting up the game](../08-running-a-game/setting-up-a-game.md).

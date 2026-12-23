@@ -51,7 +51,7 @@ An **Arcane Lock** is a tag you attach to a container — a chest, a box, a satc
 
 ### Forbidden Scroll
 
-A scroll of a spell **the GMs have banned** — anything with the Death or Corruption Source, say. It's made like any scroll, plus an ILLEGAL material:
+A scroll of a spell **the Referees have banned** — anything with the Death or Corruption Source, say. It's made like any scroll, plus an ILLEGAL material:
 
 | Tier | From | Actions |
 |---|---|---|
@@ -87,7 +87,7 @@ Some things in the game are **real items with a QR code** — a necklace, a dagg
 | Adept | Free | Free | 3 Actions |
 | Expert | Free | Free | Free |
 
-**Locked items.** A GM can make an item that **can't** be identified by anyone below its tier — no amount of Research will do it until you level up.
+**Locked items.** A Referee can make an item that **can't** be identified by anyone below its tier — no amount of Research will do it until you level up.
 
 ### What you see when you scan
 
@@ -101,11 +101,11 @@ Some things in the game are **real items with a QR code** — a necklace, a dagg
 
 Want to know something else — how to kill the thing in the old mine, who forged the black sword? Start a **Research Project**:
 
-1. Send your question to the GMs through the app.
-2. The GMs either **reject** it ("there's no way you could know that") or set a **Difficulty** and write the answer.
+1. Send your question to the Referees through the app.
+2. The Referees either **reject** it ("there's no way you could know that") or set a **Difficulty** and write the answer.
 3. Spend as many **Actions** on it as you like, over as many Sessions as it takes. Progress carries over from one Session to the next.
 4. When your Actions reach the Difficulty, the answer is revealed — and it stays in your app for good.
 
-*Example:* I research how to kill the big bad. The GMs know it has a weakness; they set a Difficulty of 15 and write it down. Over the next few Sessions I spend 15 Actions, and the answer appears.
+*Example:* I research how to kill the big bad. The Referees know it has a weakness; they set a Difficulty of 15 and write it down. Over the next few Sessions I spend 15 Actions, and the answer appears.
 
 Research is a Scholar's alone: it's one of the things only Consumers can do.

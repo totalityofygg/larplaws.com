@@ -16,7 +16,7 @@ What you actually need to play LAWS, or to run it.
 - **[Packets](#packets)** — a handful to throw as spells, arrows and other calls.
 - **Props for the character you want to play:** a boffer weapon, a set of "lockpicks", a journal to use as a [spellbook](../04-magic/spellcasting.md#spellbooks), a holy symbol. Tags attach to props, so the prop should look the part.
 
-## GMs
+## Referees
 
 If you run a game, you'll also need:
 

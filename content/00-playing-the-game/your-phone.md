@@ -9,7 +9,7 @@ status: draft
 
 **LAWS is played partly on your phone.** The **LAWS Companion** app holds your character, your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger) and the people you've met, and it's how you pick locks, read tags and identify strange items. It works offline, so no signal is needed once you've checked in.
 
-No phone, or a dead one? A marshal can do anything the app does, with a printed card.
+No phone, or a dead one? A Referee can do anything the app does, with a printed card.
 
 > [!note] Without Vocations
 > The app only exists in games that use Vocations. Without them, everything here is done on paper. See [Playing without Vocations](playing-without-vocations.md#without-the-app).
@@ -28,8 +28,8 @@ No phone, or a dead one? A marshal can do anything the app does, with a printed 
 **Scan someone's code, and they're in your address book.** It's one-way: scanning them doesn't put you in theirs.
 
 - Each entry shows their **name and picture**, with space underneath for your **notes**. You can add notes in the app, or on the website between games.
-- **Players' characters** go in it when you scan them. Some **NPCs** are already there: the GMs can make an NPC known to everyone. **Mules** (if your game allows them) never appear in anyone's.
-- **A GM who scans you** sees your character sheet instead.
+- **Players' characters** go in it when you scan them. Some **NPCs** are already there: the Referees can make an NPC known to everyone. **Mules** (if your game allows them) never appear in anyone's.
+- **A Referee who scans you** sees your character sheet instead.
 
 Your address book decides who you can deal with in the app:
 

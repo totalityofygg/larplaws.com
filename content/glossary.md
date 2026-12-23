@@ -11,7 +11,7 @@ status: draft
 
 **Adaptable** — a Mortal Mark: +1 Lot at level 1 only.
 
-**Address book** — the characters you've scanned (one-way). You can only deal with players in it; Storefronts, the Black Market and Fences are open to all. Mules are never in anyone's; GMs can put an NPC in everyone's. Everyone can keep notes; a Spy can only watch their contacts.
+**Address book** — the characters you've scanned (one-way). You can only deal with players in it; Storefronts, the Black Market and Fences are open to all. Mules are never in anyone's; Referees can put an NPC in everyone's. Everyone can keep notes; a Spy can only watch their contacts.
 
 **Adept** — the tier for levels 4–6, and the Mark you have then.
 
@@ -93,7 +93,7 @@ status: draft
 
 **Delivery** — how an attack reaches you: Melee, Missile, Touch, Voice, Aura, Special.
 
-**Destiny** — your power tier. Players are Heroes; Mules (if allowed) are Commoners; GMs can use all four.
+**Destiny** — your power tier. Players are Heroes; Mules (if allowed) are Commoners; Referees can use all four.
 
 **Diagnose** — Doctor, in game: "Vocation Sense Status". Learn if someone's Alive, Stunned, Bleeding, Dead or Other; pauses their bleed count while you touch them.
 
@@ -111,7 +111,7 @@ status: draft
 
 **Enchanted** — a Mark: the person or item is magical. Sense Enchanted finds it. Magic weapons have it.
 
-**Eternal** — the duration of every Mark: permanent, survives death, and only a GM can remove it.
+**Eternal** — the duration of every Mark: permanent, survives death, and only a Referee can remove it.
 
 **Exchange** — a Merchant's safe deal between two players, legal goods only. Bought for the Merchant's price (default 2 coin) by one side, who names the other; both must be in the buyer's address book. Lapses at lockdown. Formerly *escrow*.
 
@@ -135,9 +135,9 @@ status: draft
 
 **Gambit** — a Spy's trick on a Drop, fired when the State lands on it: Muddy the Waters (Novice), Name Names (Adept), Clean Hands (Expert).
 
-**Gift of the Fae** — a GM-only Mark: weapon hits do nothing unless the weapon is magic.
+**Gift of the Fae** — a Referee-only Mark: weapon hits do nothing unless the weapon is magic.
 
-**Gift of the Moon** — a GM-only Mark: weapon hits do nothing unless the weapon is silver or magic. Werewolves.
+**Gift of the Moon** — a Referee-only Mark: weapon hits do nothing unless the weapon is silver or magic. Werewolves.
 
 **Glorybound** — a Superhero Mark, to be decided.
 
@@ -165,7 +165,7 @@ status: draft
 
 **Industrious** — Mortal linking Quality: opens Industry free.
 
-**Infernal** — a GM-only Mark for demonkind: Chaos heals you; Law harms you.
+**Infernal** — a Referee-only Mark for demonkind: Chaos heals you; Law harms you.
 
 **Initiate** — a Mark: choose Faith Talents from your Small God's gifts.
 
@@ -187,7 +187,7 @@ status: draft
 
 **Lucky** — a Superhero Mark: one free respin of the Wheel per event.
 
-**Mark** — a Quality that's part of who or what you are: a Birthright, a tier, a curse, Sacred, Illegal. Eternal: can't be Remedied or Suppressed, survives death, and only a GM can change or remove it. Every character starts with their Birthright and its four Marks, their free Discipline's Mark, and Hero. Formerly *Essence Quality*.
+**Mark** — a Quality that's part of who or what you are: a Birthright, a tier, a curse, Sacred, Illegal. Eternal: can't be Remedied or Suppressed, survives death, and only a Referee can change or remove it. Every character starts with their Birthright and its four Marks, their free Discipline's Mark, and Hero. Formerly *Essence Quality*.
 
 **Marketplace** — player-facing trade in the app: Storefronts and Exchanges.
 
@@ -199,9 +199,9 @@ status: draft
 
 **Misinform** — Spy sabotage: each Action adds 1 to a contact's Research Difficulty.
 
-**Monster Creation** — the GM rules for building creatures and NPCs, including the GM-only Birthrights.
+**Monster Creation** — the Referee rules for building creatures and NPCs, including the Referee-only Birthrights.
 
-**Mule** — an off-screen Mortal Commoner who works a vocation for you and shares your inventory. Up to 3, from a limited list of professions; levelled by paying the Mule fee. Only if your game uses Vocations and the GMs allow them.
+**Mule** — an off-screen Mortal Commoner who works a vocation for you and shares your inventory. Up to 3, from a limited list of professions; levelled by paying the Mule fee. Only if your game uses Vocations and the Referees allow them.
 
 **Mundane** — the lowest rarity.
 
@@ -225,7 +225,7 @@ status: draft
 
 **Product** — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Regalia, Costumes and Instruments wear out.
 
-**Profane** — a GM-only Mark for monsters: Corruption heals you; Purity harms you.
+**Profane** — a Referee-only Mark for monsters: Corruption heals you; Purity harms you.
 
 **Protection** — points lost before Grit, from one source at a time: Armor, Ward, or a boost someone gives you. Repaired, never healed. 6 at most.
 
@@ -241,9 +241,9 @@ status: draft
 
 **Requires** — what a Quality needs before you can buy it: its Discipline, its tier, and anything in its Requires column.
 
-**Research** — Actions a Scholar spends to identify an item or answer a question set by the GMs.
+**Research** — Actions a Scholar spends to identify an item or answer a question set by the Referees.
 
-**Research Project** — a question sent to the GMs, with a Difficulty to reach in Actions.
+**Research Project** — a question sent to the Referees, with a Difficulty to reach in Actions.
 
 **Runesteel** — a Smith's metal for Magic Weapons and Magic Shields, made from a Fabled Gem and Steel.
 
@@ -293,7 +293,7 @@ status: draft
 
 **Stubborn** — Combat: Resist Pain.
 
-**Superhero** — the Destiny a Hero gains on buying Mark: Legend. Grants Mark: Indomitable, Lucky and Glorybound. Also used by GMs.
+**Superhero** — the Destiny a Hero gains on buying Mark: Legend. Grants Mark: Indomitable, Lucky and Glorybound. Also used by Referees.
 
 **Tainted Meal** — a Meal a Cook makes from nothing (Sum'bits). Nobody can tell; it's eaten first between games, and has a 25% chance of costing the eater 2 Actions. ILLEGAL: seized in Storefront raids, and its Cook fined.
 
@@ -329,6 +329,6 @@ status: draft
 
 **Wheel** — what you spin when you die with no Favor left.
 
-**Will** — written by a Scholar; when a character dies for good or stops coming, the GM hands their coin and goods to whoever it names.
+**Will** — written by a Scholar; when a character dies for good or stops coming, the Referee hands their coin and goods to whoever it names.
 
 **Wizard Mark** — the design on a spellbook's front page, including the owner's character name. Only the owner can read or cast from that book.

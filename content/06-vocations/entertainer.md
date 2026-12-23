@@ -48,7 +48,7 @@ Spend Actions on tips: **each Action earns 2 coins, plus the game's [Culture tie
 
 ## Find Patron
 
-Each Session, the Treasury posts a **Patron board**, like the Commission board. Patrons are wealthy NPCs, chosen at random; the higher the Culture, the more of them there are, and GMs can add more at any time.
+Each Session, the Treasury posts a **Patron board**, like the Commission board. Patrons are wealthy NPCs, chosen at random; the higher the Culture, the more of them there are, and Referees can add more at any time.
 
 **Each Patron has a cost in Actions** — at least 1 — and **a gift**: goods (never coin) for the Entertainer who wins them over. The bigger the Patron, the more Actions it takes and the better the gift. You can only try for a Patron whose cost you can pay.
 
@@ -66,7 +66,7 @@ Each Session, the Treasury posts a **Patron board**, like the Commission board. 
 
 *Example:* performing with Uncommon Regalia, with 18 players in my address book, my chance is 50% + 18% = **68%**.
 
-Win, and the gift is yours — **25% more** if you're performing with a Costume (the GM adds the extra goods). Lose, and the Actions are spent anyway.
+Win, and the gift is yours — **25% more** if you're performing with a Costume (the Referee adds the extra goods). Lose, and the Actions are spent anyway.
 
 **Patrons come back.** They cycle through the game and may show up on the board again. If you've won a particular Patron before, you get **+10%** on your chance with them, each time you've had them.
 
@@ -80,7 +80,7 @@ A Patron's gift should be worth about **8 coins for every Action** it costs:
 | 4 Actions | 32 | A Steel Shield and some Vellum |
 | 10 Actions | 80 | A Magic Weapon and a suit of Heavy Armor |
 
-That makes a Patron a good bet with decent Regalia — at 50%, each Action is worth about 4 coins, twice what an Action makes elsewhere — and a poor one without it. The gifts are goods the GM adds to the game, so they cost the Treasury no coin.
+That makes a Patron a good bet with decent Regalia — at 50%, each Action is worth about 4 coins, twice what an Action makes elsewhere — and a poor one without it. The gifts are goods the Referee adds to the game, so they cost the Treasury no coin.
 
 ## In game
 
@@ -102,7 +102,7 @@ Why charm a Patron when you can inherit from them? Instead of rolling to win a P
 
 - **Only Novice and Adept Patrons** (a cost of 6 or less). Expert Patrons have food tasters.
 - **A dead Patron is gone from the game for good.** They never come back to the board, and anyone who'd won them before loses their repeat bonus with them.
-- The GMs are always told.
+- The Referees are always told.
 
 Then roll:
 

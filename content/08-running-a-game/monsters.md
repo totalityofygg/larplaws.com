@@ -19,8 +19,8 @@ Monsters are statted **flat**: a monster's **level equals its Grit**, from 1 to 
 | **Armored[1-6]** | Adds that much Protection on top of Grit | Goblin: Armored[1] |
 | Hits for 2 / 3 / 5 *(proposed)* | Every hit it lands calls Might 2, 3 or 5 | Ogre: hits for 3 |
 | Resistant [Source] *(proposed)* | Resists that Source | Fire elemental: Resistant Nature |
-| **Gift of the Moon** *(GM-only Mark, high level)* | Weapon hits — Melee and Bolts — do nothing unless the weapon is silver (blue tape) or magic (white tape, or a Magic Bolt). Spells and other calls still work | Werewolf |
-| **Gift of the Fae** *(GM-only Mark, high level)* | Weapon hits do nothing unless the weapon is magic. Spells and other calls still work | Ghost, elemental |
+| **Gift of the Moon** *(Referee-only Mark, high level)* | Weapon hits — Melee and Bolts — do nothing unless the weapon is silver (blue tape) or magic (white tape, or a Magic Bolt). Spells and other calls still work | Werewolf |
+| **Gift of the Fae** *(Referee-only Mark, high level)* | Weapon hits do nothing unless the weapon is magic. Spells and other calls still work | Ghost, elemental |
 | Hallowed / Unhallowed | Purity and Corruption flip as for characters | Skeleton: Unhallowed |
 | Clawed *(proposed)* | Natural weapons: can't be Disarmed, can be Maimed | Wolf, ghoul |
 | Fearsome *(proposed)* | Can call Voice Fear once per Breather | Dragon |

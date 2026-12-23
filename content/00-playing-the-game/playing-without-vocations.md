@@ -11,13 +11,13 @@ While the rules were built around Vocations (rather than the other way around), 
 
 **There's no app without Vocations.** Characters, tags and spells all live on paper.
 
-The [tags](tags.md) still matter. Players still need Arms to swing a sword, a Spellbook to cast and a Holy Symbol to pray. **The GMs make them instead**, and hand them out as starting equipment and as **treasure**.
+The [tags](tags.md) still matter. Players still need Arms to swing a sword, a Spellbook to cast and a Holy Symbol to pray. **The Referees make them instead**, and hand them out as starting equipment and as **treasure**.
 
 ## What changes
 
 | Rule | Without Vocations |
 |---|---|
-| **Tags** | The GMs print them, and give them out as [starting equipment](../02-characters/birthright.md#starting-equipment) and as treasure. Nobody can buy or make them |
+| **Tags** | The Referees print them, and give them out as [starting equipment](../02-characters/birthright.md#starting-equipment) and as treasure. Nobody can buy or make them |
 | **Scrolls** | Treasure only. Casting from one, and binding a whole one into a spellbook between games, work as normal |
 | **Mark: Industrious** | A Mortal swaps it for any other Mark that doesn't open a Talent tree — see [Birthright](../02-characters/birthright.md) |
 | **Meals and Hungry** | Skip them entirely |
@@ -25,7 +25,7 @@ The [tags](tags.md) still matter. Players still need Arms to swing a sword, a Sp
 | **Check-in and checkout** | Just picking up and turning in your character card and tags — no Bank, no withdrawals |
 | **Coins** | Optional. Without a market they're only good for trading between players |
 | **Healing** | Comes from Purity, and from potions, salves and bandages found as treasure |
-| **Identifying items** | There are no Scholars to identify a find, so **treasure comes identified**: the GM says what it does when they hand it out |
+| **Identifying items** | There are no Scholars to identify a find, so **treasure comes identified**: the Referee says what it does when they hand it out |
 | **Repairs** | A Shattered weapon or Brittle armor stays broken until treasure replaces it — Armor Kits help with Brittle |
 | **ILLEGAL goods** | Mostly irrelevant. Keep them only if your plot has a State that cares. **Forbidden worship** still counts: an outlawed god's Holy Symbol is Illegal |
 
@@ -63,20 +63,20 @@ A starting point **per 10 players, per event**. Watch how fast it gets used, an
 
 - **On monsters and NPCs**, to be looted. Scrolls especially: monsters carry them, and may cast them at the players first.
 - **Hidden around the site**, as rewards for exploring.
-- **As quest rewards**, handed out by the GMs.
+- **As quest rewards**, handed out by the Referees.
 
 ## Without the app
 
-Everything the app normally does, the GMs and players do on paper:
+Everything the app normally does, the Referees and players do on paper:
 
 | The app normally… | Without it |
 |---|---|
 | Holds your character | A **paper character sheet**. A free sheet generator will be on the website |
 | Tells you what a tag is when you scan it | **Tags are printed in plain words**: "Healing Potion[3]", not just a QR code |
-| Tracks your Favor | Mark it on your sheet. Report a death to a GM as usual |
-| Spins the Wheel | The GM rolls **d100** against the [Wheel](../05-fate/the-wheel.md) table, adjusted for Fortunate, Broken and Doomed |
-| Prints your spells | Write each spell on its own page of your spellbook. A GM can check it against your sheet |
-| Binds a scroll | Hand the whole scroll to a GM between games; they add the spell to your sheet |
+| Tracks your Favor | Mark it on your sheet. Report a death to a Referee as usual |
+| Spins the Wheel | The Referee rolls **d100** against the [Wheel](../05-fate/the-wheel.md) table, adjusted for Fortunate, Broken and Doomed |
+| Prints your spells | Write each spell on its own page of your spellbook. A Referee can check it against your sheet |
+| Binds a scroll | Hand the whole scroll to a Referee between games; they add the spell to your sheet |
 | Shows a thief part of a lock's combination | Each lock comes with **sealed cards** marked "first 1", "first 2" and "first 3". A thief opens the cards up to their Locks level: Locks[2] opens "first 1" and "first 2" |
 | Ties a key to its lock | A key's tag has its lock's combination written on it |
 

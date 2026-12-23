@@ -19,7 +19,7 @@ status: draft
 | **Breather** <br>*(never said)* | Until you take a Breather                        | "Magic Pacify"                          |
 | **Days**                        | Until the end of the event                       |                                         |
 | **Weeks**                       | Until the start of the next event                |                                         |
-| **Eternal**                     | Forever; survives death; only a GM can remove it | Every [Mark](../02-characters/marks.md) |
+| **Eternal**                     | Forever; survives death; only a Referee can remove it | Every [Mark](../02-characters/marks.md) |
 
 ## Counting, not clocks
 

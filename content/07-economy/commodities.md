@@ -38,7 +38,7 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Fine Cloth** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 10 |  |
 | **Fine Leather** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 10 |  |
 | **Foodstuff** | Raw Material — Staple | — | [Farmer](../06-vocations/gathering.md), [Hunter](../06-vocations/gathering.md) | — | 2 |  |
-| **Forbidden Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 16–28 | **ILLEGAL**. A GM-banned spell |
+| **Forbidden Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 16–28 | **ILLEGAL**. A Referee-banned spell |
 | **Gem** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Healing Potion** | Consumable | 1–9 | [Alchemist](../06-vocations/alchemist.md) | — | 6–30 | Drink it yourself |
 | **Poppy Tincture** | Consumable | Lesser · Standard · Greater | [Doctor](../06-vocations/doctor.md#poppy-tincture) | — | 6–15 | **ILLEGAL**. Grit 2 / 3 / 5, given by someone else |

@@ -118,7 +118,7 @@ Doctors and their salves treat *other people*; potions are drunk by *anyone, on 
 
 Every profession but the Merchant has one thing it can make that the State won't allow. Each needs an **ILLEGAL material**, and can only change hands in person or on the [Black Market](black-market.md). Merchants work within the State's rules, so they have none.
 
-**Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the GMs: a good is ILLEGAL because of what's in it. The Tainted Meal gets the same Quality from how it's made, and keeps it hidden.
+**Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the Referees: a good is ILLEGAL because of what's in it. The Tainted Meal gets the same Quality from how it's made, and keeps it hidden.
 
 | Good | Made by | What it does |
 |---|---|---|

@@ -34,4 +34,4 @@ So a Farmer Mule's Foodstuff is ready in time for a Cook Mule to turn into Meals
 
 ## Mules
 
-A Mule is an off-screen character whose only job is a vocation. Mules only come into play if your game uses Vocations and the GMs allow them. See [Mules](mules.md).
+A Mule is an off-screen character whose only job is a vocation. Mules only come into play if your game uses Vocations and the Referees allow them. See [Mules](mules.md).

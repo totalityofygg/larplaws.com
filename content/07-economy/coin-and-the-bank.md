@@ -56,11 +56,11 @@ The State can **fine** you — for Tainted Meals found in a raid, for a [Poisone
 - You can't pay around it: tips, sales, Care Packages, all of it goes to the State first.
 - You could simply never let coin into your Ledger again — no sales, no deposits. That's **going on the lam**, and it's allowed; you just can't use your coin.
 
-The GMs see every fine on the [GM screen](../08-running-a-game/the-gm-screen.md).
+The Referees see every fine on the [GM screen](../08-running-a-game/the-gm-screen.md).
 
 ## The vault
 
-- Only the admin refills the vault, by buying new coins.
+- Only the Referee refills the vault, by buying new coins.
 - Knowing how much coin is in the vault is a job for [Spies](../06-vocations/spy.md) (Assess Bank).
 
 Games only need to buy a small number of physical coins: roughly players × 5, plus some for NPCs and plot.
@@ -75,6 +75,6 @@ A bank run doesn't stop the economy: trade and purchases all run on Ledgers. Onl
 
 ## When a character leaves
 
-- **Dormant Ledgers.** If a character misses a set number of Sessions — the GM sets how many — **the State** recovers their coin and returns it to the Treasury.
-- **Retired characters.** A GM can retire a character: everything in their Ledger, coin and goods, goes back to the Treasury.
-- **Wills.** A Scholar can write a character's **Will** (1 Action). If that character dies for good or doesn't come back, the GM carries it out — handing their coin and goods to whoever the Will names — before anything returns to the Treasury. **A Will can only name people in that character's address book.**
+- **Dormant Ledgers.** If a character misses a set number of Sessions — the Referee sets how many — **the State** recovers their coin and returns it to the Treasury.
+- **Retired characters.** A Referee can retire a character: everything in their Ledger, coin and goods, goes back to the Treasury.
+- **Wills.** A Scholar can write a character's **Will** (1 Action). If that character dies for good or doesn't come back, the Referee carries it out — handing their coin and goods to whoever the Will names — before anything returns to the Treasury. **A Will can only name people in that character's address book.**

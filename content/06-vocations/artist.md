@@ -122,4 +122,4 @@ Unlike other professions, an Artist earns a **title** they can use in game. It's
 | 9 | **Gran Maestro** |
 
 > [!note] Proposed
-> - Bring a real painting or carving to hang in the tavern, and the GM may reward it.
+> - Bring a real painting or carving to hang in the tavern, and the Referee may reward it.

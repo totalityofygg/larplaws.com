@@ -7,17 +7,17 @@ status: draft
 
 # The Black Market
 
-The **Black Market** is a screen on the LAWS Companion, and like Storefronts it's **open to everyone**. Nobody needs anyone in their address book. **Sellers and Buyers are anonymous**, to each other and to the Spy running the Fence. Only the GMs see who's who.
+The **Black Market** is a screen on the LAWS Companion, and like Storefronts it's **open to everyone**. Nobody needs anyone in their address book. **Sellers and Buyers are anonymous**, to each other and to the Spy running the Fence. Only the Referees see who's who.
 
 Legal and ILLEGAL goods can both go through it.
 
 ## ILLEGAL goods
 
-Some goods are **ILLEGAL**. **Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the GMs: a good is ILLEGAL because of what's in it. It starts with the [ILLEGAL materials](raw-materials.md#illegal-materials) producers gather, and carries through into everything made from them. Every profession but the Merchant has an ILLEGAL good it can make — see [ILLEGAL goods](goods.md#illegal-goods).
+Some goods are **ILLEGAL**. **Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the Referees: a good is ILLEGAL because of what's in it. It starts with the [ILLEGAL materials](raw-materials.md#illegal-materials) producers gather, and carries through into everything made from them. Every profession but the Merchant has an ILLEGAL good it can make — see [ILLEGAL goods](goods.md#illegal-goods).
 
 The Cook's [Tainted Meal](../06-vocations/cook.md#sumbits) gets the Illegal Quality from how it's made, and it's hidden: nobody can tell.
 
-**ILLEGAL goods can never go through the Marketplace.** They can't go in a Storefront or to the Treasury, and if you put one in an Exchange and try to ship it, **the State seizes it — every time** — and the GMs are told.
+**ILLEGAL goods can never go through the Marketplace.** They can't go in a Storefront or to the Treasury, and if you put one in an Exchange and try to ship it, **the State seizes it — every time** — and the Referees are told.
 
 **Law enforcement can call Sense Illegal** — a pat-down — and anyone carrying something Illegal must answer. See [What every game assumes](../08-running-a-game/setting-up-a-game.md#what-every-game-assumes).
 
@@ -81,7 +81,7 @@ At each lockdown, the State rolls **twice**: once to **raid the Black Market**, 
 
 When things are quiet, nobody raids.
 
-When the State catches a Drop, it **seizes** everything in it — both sides — and **arrests the Fence**, which disappears. The GMs are told.
+When the State catches a Drop, it **seizes** everything in it — both sides — and **arrests the Fence**, which disappears. The Referees are told.
 
 ### Crackdown hurts everyone
 

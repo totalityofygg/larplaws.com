@@ -29,7 +29,7 @@ A Remedy lifts only its own kind: Remedy Curse won't touch a Greater Curse, and 
 
 ## Common Curses
 
-**Here are some common Curses.** GMs are encouraged to create their own — see [Curse Ideas](../08-running-a-game/curse-ideas.md).
+**Here are some common Curses.** Referees are encouraged to create their own — see [Curse Ideas](../08-running-a-game/curse-ideas.md).
 
 | Curse of…        | What it does                                                                                                                     |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |

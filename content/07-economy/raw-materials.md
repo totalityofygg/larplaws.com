@@ -63,6 +63,6 @@ Every precious material has an **ILLEGAL** counterpart: ILLEGAL Gems, ILLEGAL Bu
 - **Staples are never ILLEGAL.** Ore is Ore.
 - The Treasury won't touch them. They change hands only in person or on the [Black Market](black-market.md).
 
-**Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the GMs: a good is ILLEGAL because of what's in it. Every [ILLEGAL good](goods.md#illegal-goods) needs at least one ILLEGAL material, and so does anything a GM invents.
+**Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the Referees: a good is ILLEGAL because of what's in it. Every [ILLEGAL good](goods.md#illegal-goods) needs at least one ILLEGAL material, and so does anything a Referee invents.
 
 Prices are base prices; see [Prices](prices.md).

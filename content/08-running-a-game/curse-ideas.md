@@ -7,7 +7,7 @@ status: draft
 
 # Curse Ideas
 
-Curses for GMs to hand out, on top of the [common Curses](../02-characters/curses.md#common-curses). Like any Curse, they never wear off and are lifted only by the matching Remedy.
+Curses for Referees to hand out, on top of the [common Curses](../02-characters/curses.md#common-curses). Like any Curse, they never wear off and are lifted only by the matching Remedy.
 
 | Curse of… | Needs | What it does |
 |---|---|---|
