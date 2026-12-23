@@ -30,7 +30,7 @@ See also [Sessions and Actions](../06-vocations/sessions-and-actions.md) and [Fa
 
 At the end of the game, turn in:
 
-1. **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games — see [Going hungry](#going-hungry).
+1. **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games -- see [Going hungry](#going-hungry).
 2. **Any tags and coin you want to keep safe.** They go into your Ledger, just like depositing coin. Anything you hold on to stays at risk.
 
 **Never turn in used, expired or useless items.** Throw them away. A torn scroll, a crushed vial or a dead tag is junk, not something for the GMs to sort.
@@ -41,15 +41,15 @@ At the end of the game, turn in:
 
 **Your character eats between games.** The app takes one Meal from your Ledger: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). If there's no Meal in your Ledger, you start the next game **Hungry**:
 
-| Missed Meals | You start the next game | Effect                                                                                                                                        |
-| ------------ | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1            | Hungry[1]               | −1 Grit (never below 1)                                                                                                                       |
-| 2            | Hungry[2]               | −2 Grit                                                                                                                                       |
-| 3            | Hungry[3]               | −3 Grit                                                                                                                                       |
-| 4 | — | Your character **starves to death** between games. Your first step at the next game is to spin the [Wheel](../05-fate/the-wheel.md) |
+| Missed Meals | You start the next game | Effect                                                                                                                              |
+| ------------ | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 1            | Hungry[1]               | −1 Grit (never below 1)                                                                                                             |
+| 2            | Hungry[2]               | −2 Grit                                                                                                                             |
+| 3            | Hungry[3]               | −3 Grit                                                                                                                             |
+| 4            | —                       | Your character **starves to death** between games. Your first step at the next game is to spin the [Wheel](../05-fate/the-wheel.md) |
 
-Meals **expire after 4 events** — one of the few things that do (see [Shelf life](../07-economy/goods.md#shelf-life)) — so there's no point banking more than 4.
+Meals **expire after 4 events** -- one of the few things that do (see [Shelf life](../07-economy/goods.md#shelf-life)) -- so there's no point banking more than 4.
 
 **A single Meal resets it.** Eat one Meal between games and Hungry goes back to nothing. Starving resets it too: once you've spun the Wheel, you start fresh.
 
-Hungry can't take your Grit below **1** — but missing a fourth Meal still kills you.
+Hungry can't take your Grit below **1** -- but missing a fourth Meal still kills you.
