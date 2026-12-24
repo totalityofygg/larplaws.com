@@ -17,11 +17,11 @@ The everyday materials. Staples have **no rarity**: every one costs **1 Action**
 
 | Staple | Tag label | Producer |
 |---|---|---|
-| Ore | Ore | Miner |
-| Lumber | Lumber | Farmer |
 | Fiber | Fiber | Farmer |
 | Foodstuff | Food | Farmer, Hunter |
 | Hide | Hide | Hunter |
+| Lumber | Lumber | Farmer |
+| Ore | Ore | Miner |
 
 Foodstuff has two producers, which makes it the hardest raw material to corner.
 
@@ -40,11 +40,11 @@ The examples are flavor only; each game names its own.
 
 | Precious material | Tag label | Producer | Mundane | Uncommon | Scarce | Fabled |
 |---|---|---|---|---|---|---|
-| Gem | Gem | Miner | Quartz | Malachite | Zircon | Tourmaline |
 | Bullion | Bullion | Miner | Silver | Gold | Platinum | Orichalcum |
+| Gem | Gem | Miner | Quartz | Malachite | Zircon | Tourmaline |
+| Reagent (Animal) | Reagent (A) | Hunter | Fish Scales | Rabbit Foot | Turtle Shell | Unicorn Horn |
 | Reagent (Mineral) | Reagent (M) | Miner | Salt | Sulfur | Mercury | Crystallized Mana |
 | Reagent (Plant) | Reagent (P) | Farmer | Silverweed | Goldweed | White Lotus | Bloodroot |
-| Reagent (Animal) | Reagent (A) | Hunter | Fish Scales | Rabbit Foot | Turtle Shell | Unicorn Horn |
 
 Every producer gathers at least one precious material, so every producer has a reason to chase the rare stuff.
 

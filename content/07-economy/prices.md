@@ -40,85 +40,85 @@ Inputs are Mundane unless the table says otherwise.
 
 | Good | Made by | From | Actions | Value | Treasury Buy | Treasury Sell |
 |---|---|---|---|---|---|---|
-| Dye | Tailor | Reagent (Plant) | 1 | 4 | 4 | 2 |
-| Ink | Scholar | Reagent (Plant or Animal) | 1 | 4 | 4 | 2 |
-| Vellum | Scholar | Hide, Reagent (Mineral) | 1 | 6 | 6 | 4 |
-| Leather | Tailor | Hide | 1 | 4 | 4 | 2 |
 | Cloth | Tailor | Fiber | 1 | 4 | 4 | 2 |
-| Reinforced Leather | Tailor | 2 Leather | 1 | 10 | 10 | 6 |
-| Reinforced Cloth | Tailor | 2 Cloth | 1 | 10 | 10 | 6 |
-| Fine Leather | Tailor | Leather, Dye | 1 | 10 | 10 | 6 |
+| Dye | Tailor | Reagent (Plant) | 1 | 4 | 4 | 2 |
 | Fine Cloth | Tailor | Cloth, Dye | 1 | 10 | 10 | 6 |
-| Steel | Smith | Ore | 1 | 4 | 4 | 2 |
+| Fine Leather | Tailor | Leather, Dye | 1 | 10 | 10 | 6 |
+| Ink | Scholar | Reagent (Plant or Animal) | 1 | 4 | 4 | 2 |
+| Leather | Tailor | Hide | 1 | 4 | 4 | 2 |
+| Reinforced Cloth | Tailor | 2 Cloth | 1 | 10 | 10 | 6 |
+| Reinforced Leather | Tailor | 2 Leather | 1 | 10 | 10 | 6 |
 | Runesteel | Smith | Fabled Gem, Steel | 3 | 35 | — | 21 |
+| Steel | Smith | Ore | 1 | 4 | 4 | 2 |
+| Vellum | Scholar | Hide, Reagent (Mineral) | 1 | 6 | 6 | 4 |
 
 ## Products and Consumables
 
 | Good | Made by | From | Actions | Value | Treasury Buy | Treasury Sell |
 |---|---|---|---|---|---|---|
-| Arms | Smith | Steel, Lumber | 2 | 10 | 10 | 6 |
-| Silver Weapon | Smith | Steel, Scarce Bullion | 4 | 22 | 22 | 13 |
-| Magic Weapon | Smith | Runesteel, Lumber | 4 | 45 | — | 27 |
-| Light Armor[1] | Tailor | Leather, Cloth | 1 | 10 | 10 | 6 |
-| Light Armor[2] | Tailor | Reinforced Leather, Cloth | 2 | 18 | 18 | 11 |
-| Light Armor[3] | Tailor | Reinforced Leather, Reinforced Cloth | 3 | 26 | 26 | 16 |
-| Heavy Armor[4] | Smith | Reinforced Leather, Reinforced Cloth, Steel | 4 | 32 | 32 | 19 |
-| Heavy Armor[5] | Smith | Reinforced Leather, Reinforced Cloth, 2 Steel | 5 | 38 | 38 | 23 |
-| Heavy Armor[6] | Smith | Reinforced Leather, Reinforced Cloth, 3 Steel | 6 | 44 | 44 | 26 |
+| Antitoxin | Doctor | Uncommon Reagent (Plant) | 2 | 9 | 9 | 5 |
+| Arcane Key, extra *(proposed)* | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
+| Arcane Lock, with its Key *(proposed)* | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
 | Armor Kit[1] | Smith | Ore, Hide | 4 | 12 | 12 | 7 |
 | Armor Kit[2] | Smith | Ore, Hide | 5 | 14 | 14 | 8 |
 | Armor Kit[3] | Smith | Ore, Hide | 6 | 16 | 16 | 10 |
-| Shield | Smith | Lumber, Reinforced Leather | 1 | 14 | 14 | 8 |
-| Steel Shield | Smith | Steel, Lumber, Reinforced Leather | 3 | 22 | 22 | 13 |
-| Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | 4 | 55 | — | 33 |
+| Arms | Smith | Steel, Lumber | 2 | 10 | 10 | 6 |
 | Bandage | Doctor | Cloth | 1 | 6 | 6 | 4 |
-| Meal ¹ | Cook | Foodstuff | 1–3 | 2 | 2 | 1 |
-| Stone Soup, Rope Noodles, Shoeleather Pie, Peppermint Bark | Cook | 2 Ore, Fiber, Hide or Lumber | 1 | 6 | — | — |
-| Healing Potion[1-3] ³ | Alchemist | Mundane + Mundane Reagent (Plant) | 1–3 | 6–10 | 6–10 | 4–6 |
+| Costumes | Artist | Fine Cloth, Uncommon Gem | 3 | 21 | 21 | 13 |
+| Fetish *(proposed)* | Artist | Hide, Uncommon Gem | 2 | 11 | 11 | 7 |
+| Healing Potion[1-3] ¹ | Alchemist | Mundane + Mundane Reagent (Plant) | 1–3 | 6–10 | 6–10 | 4–6 |
 | Healing Potion[4-6] | Alchemist | Uncommon + Mundane Reagent (Plant) | 4–6 | 15–19 | 15–19 | 9–11 |
 | Healing Potion[7-9] | Alchemist | Scarce + Mundane Reagent (Plant) | 7–9 | 26–30 | 26–30 | 16–18 |
-| Potion of Fortitude[1-3] | Alchemist | Mundane Reagent (Animal) + Mundane Reagent (Plant) | 1–3 | 6–10 | 6–10 | 4–6 |
-| Potion of Fortitude[4-6] | Alchemist | Uncommon Reagent (Animal) + Mundane Reagent (Plant) | 4–6 | 15–19 | 15–19 | 9–11 |
-| Potion of Fortitude[7] | Alchemist | Scarce Reagent (Animal) + Mundane Reagent (Plant) | 7 | 26 | 26 | 16 |
-| Potion of Resist…[1] | Alchemist | Mundane key + Mundane base | 1 | 6 | 6 | 4 |
-| Potion of Resist…[2] | Alchemist | Uncommon key + Mundane base | 4 | 15 | 15 | 9 |
-| Potion of Resist…[3] | Alchemist | Scarce key + Mundane base | 7 | 26 | 26 | 16 |
+| Healing Salve[1-3] | Doctor | Mundane Reagent (Plant), Cloth | 1–3 | 8–12 | 8–12 | 5–7 |
+| Healing Salve[4-6] | Doctor | Uncommon Reagent (Plant), Cloth | 4–6 | 17–21 | 17–21 | 10–13 |
+| Healing Salve[7-9] | Doctor | Scarce Reagent (Plant), Cloth | 7–9 | 28–32 | 28–32 | 17–19 |
+| Heavy Armor[4] | Smith | Reinforced Leather, Reinforced Cloth, Steel | 4 | 32 | 32 | 19 |
+| Heavy Armor[5] | Smith | Reinforced Leather, Reinforced Cloth, 2 Steel | 5 | 38 | 38 | 23 |
+| Heavy Armor[6] | Smith | Reinforced Leather, Reinforced Cloth, 3 Steel | 6 | 44 | 44 | 26 |
+| Holy Symbol *(proposed)* | Artist | Mundane Bullion, Lumber | 1 | 6 | 6 | 4 |
+| Instruments | Artist | Lumber, Uncommon Bullion | 3 | 13 | 13 | 8 |
+| Jewelry | Artist | Uncommon Bullion, Uncommon Gem | 2 | 14 | 14 | 8 |
+| Light Armor[1] | Tailor | Leather, Cloth | 1 | 10 | 10 | 6 |
+| Light Armor[2] | Tailor | Reinforced Leather, Cloth | 2 | 18 | 18 | 11 |
+| Light Armor[3] | Tailor | Reinforced Leather, Reinforced Cloth | 3 | 26 | 26 | 16 |
+| Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | 4 | 55 | — | 33 |
+| Magic Weapon | Smith | Runesteel, Lumber | 4 | 45 | — | 27 |
+| Magicwash | Alchemist | Gem, Reagent (Mineral) | 2 | 8 | 8 | 5 |
+| Meal ² | Cook | Foodstuff | 1–3 | 2 | 2 | 1 |
+| Meal, make-do (Stone Soup, Rope Noodles, Shoeleather Pie, Peppermint Bark) | Cook | 2 Ore, Fiber, Hide or Lumber | 1 | 6 | — | — |
 | Oil of Sharpness[2] | Alchemist | Reagent (Mineral), Reagent (Animal) | 1 | 6 | 6 | 4 |
 | Oil of Sharpness[3] | Alchemist | Reagent (Mineral), Reagent (Animal) | 2 | 8 | 8 | 5 |
 | Oil of Sharpness[5] | Alchemist | Reagent (Mineral), Reagent (Animal) | 4 | 12 | 12 | 7 |
 | Oil of Strength or Stickiness[1] | Alchemist | Reagent (Mineral), Reagent (Animal) | 1 | 6 | 6 | 4 |
 | Oil of Strength or Stickiness[2] | Alchemist | Reagent (Mineral), Reagent (Animal) | 4 | 12 | 12 | 7 |
 | Oil of Strength or Stickiness[3] | Alchemist | Reagent (Mineral), Reagent (Animal) | 7 | 18 | 18 | 11 |
-| Silverwash | Alchemist | Bullion, Reagent (Mineral) | 2 | 8 | 8 | 5 |
-| Magicwash | Alchemist | Gem, Reagent (Mineral) | 2 | 8 | 8 | 5 |
-| Splint | Doctor | Lumber, Cloth | 1 | 8 | 8 | 5 |
-| Antitoxin | Doctor | Uncommon Reagent (Plant) | 2 | 9 | 9 | 5 |
-| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | 2 | 9 | 9 | 5 |
-| Healing Salve[1-3] | Doctor | Mundane Reagent (Plant), Cloth | 1–3 | 8–12 | 8–12 | 5–7 |
-| Healing Salve[4-6] | Doctor | Uncommon Reagent (Plant), Cloth | 4–6 | 17–21 | 17–21 | 10–13 |
-| Healing Salve[7-9] | Doctor | Scarce Reagent (Plant), Cloth | 7–9 | 28–32 | 28–32 | 17–19 |
-| Scroll (Novice) | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
-| Scroll (Adept) | Scholar | Vellum, Ink, Uncommon Reagent | 4 | 23 | 23 | 14 |
-| Scroll (Expert) | Scholar | Vellum, Ink, Scarce Reagent | 7 | 34 | 34 | 20 |
-| Spellbook (Novice) | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
-| Spellbook (Adept) | Scholar | Vellum, Ink | 4 | 18 | 18 | 11 |
-| Spellbook (Expert) | Scholar | Vellum, Ink | 7 | 24 | 24 | 14 |
-| Arcane Lock, with its Key *(proposed)* | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
-| Arcane Key, extra *(proposed)* | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
-| Jewelry | Artist | Uncommon Bullion, Uncommon Gem | 2 | 14 | 14 | 8 |
+| Potion of Fortitude[1-3] | Alchemist | Mundane Reagent (Animal) + Mundane Reagent (Plant) | 1–3 | 6–10 | 6–10 | 4–6 |
+| Potion of Fortitude[4-6] | Alchemist | Uncommon Reagent (Animal) + Mundane Reagent (Plant) | 4–6 | 15–19 | 15–19 | 9–11 |
+| Potion of Fortitude[7] | Alchemist | Scarce Reagent (Animal) + Mundane Reagent (Plant) | 7 | 26 | 26 | 16 |
+| Potion of Resist…[1] | Alchemist | Mundane key + Mundane base | 1 | 6 | 6 | 4 |
+| Potion of Resist…[2] | Alchemist | Uncommon key + Mundane base | 4 | 15 | 15 | 9 |
+| Potion of Resist…[3] | Alchemist | Scarce key + Mundane base | 7 | 26 | 26 | 16 |
 | Regalia (Mundane) | Artist | Fine Cloth, Mundane Bullion | 3 | 18 | 18 | 11 |
 | Regalia (Uncommon) | Artist | Fine Cloth, Uncommon Bullion | 3 | 21 | 21 | 13 |
 | Regalia (Scarce) | Artist | Fine Cloth, Scarce Bullion | 3 | 26 | 26 | 16 |
 | Regalia (Fabled) | Artist | Fine Cloth, Fabled Bullion | 3 | 41 | — | 25 |
-| Instruments | Artist | Lumber, Uncommon Bullion | 3 | 13 | 13 | 8 |
-| Fetish *(proposed)* | Artist | Hide, Uncommon Gem | 2 | 11 | 11 | 7 |
-| Holy Symbol *(proposed)* | Artist | Mundane Bullion, Lumber | 1 | 6 | 6 | 4 |
+| Scroll (Novice) | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
+| Scroll (Adept) | Scholar | Vellum, Ink, Uncommon Reagent | 4 | 23 | 23 | 14 |
+| Scroll (Expert) | Scholar | Vellum, Ink, Scarce Reagent | 7 | 34 | 34 | 20 |
+| Shield | Smith | Lumber, Reinforced Leather | 1 | 14 | 14 | 8 |
+| Silver Weapon | Smith | Steel, Scarce Bullion | 4 | 22 | 22 | 13 |
+| Silverwash | Alchemist | Bullion, Reagent (Mineral) | 2 | 8 | 8 | 5 |
+| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | 2 | 9 | 9 | 5 |
+| Spellbook (Novice) | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
+| Spellbook (Adept) | Scholar | Vellum, Ink | 4 | 18 | 18 | 11 |
+| Spellbook (Expert) | Scholar | Vellum, Ink | 7 | 24 | 24 | 14 |
+| Splint | Doctor | Lumber, Cloth | 1 | 8 | 8 | 5 |
+| Steel Shield | Smith | Steel, Lumber, Reinforced Leather | 3 | 22 | 22 | 13 |
 | Tools | Artist | Ore, Lumber | 1 | 6 | 6 | 4 |
-| Costumes | Artist | Fine Cloth, Uncommon Gem | 3 | 21 | 21 | 13 |
 
-¹ 1 Foodstuff makes 2, 3 or 4 Meals for 1, 2 or 3 Actions — about 2 coins a Meal either way. The make-do Meals cost more to make, but once made they're ordinary Meals: the Treasury buys and sells every Meal at the same price.
+¹ Salves are the Doctor's; Alchemists make potions and oils.
 
-³ Salves are the Doctor's; Alchemists make potions and oils.
+² 1 Foodstuff makes 2, 3 or 4 Meals for 1, 2 or 3 Actions — about 2 coins a Meal either way. The make-do Meals cost more to make, but once made they're ordinary Meals: the Treasury buys and sells every Meal at the same price.
 
 ## ILLEGAL goods
 
@@ -126,18 +126,18 @@ The Treasury never buys or sells these (though a Tainted Meal can slip through, 
 
 | Good | Made by | From | Actions | Value |
 |---|---|---|---|---|
-| Poppy Tincture[2/3/5] | Doctor | ILLEGAL Reagent (Plant): Mundane / Mundane / Uncommon | 1 / 2 / 4 | 6 / 8 / 15 |
-| Oil of Maiming | Alchemist | Uncommon Reagent (Mineral), ILLEGAL material | 4 | 17 |
-| Oil of Death | Alchemist | Fabled Reagent (Mineral), Fabled Gem, Scarce ILLEGAL material | 7 | 76 |
-| Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | 7 | 43 |
-| Poisoned Chalice | Entertainer | ILLEGAL material (a Station action, not a good) | The Patron's cost | — |
-| Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | 2 / 3 / 5 | 10 / 12 / 16 |
 | Assassin's Poison | Spy | Scarce ILLEGAL Reagent (Plant), Scarce Reagent (Animal) | 7 | 36 |
+| Forbidden Scroll (Novice / Adept / Expert) | Scholar | Vellum, Ink, ILLEGAL material; Adept adds an Uncommon Reagent, Expert a Scarce one | 1 / 4 / 7 | 16 / 27 / 38 |
+| Oil of Death | Alchemist | Fabled Reagent (Mineral), Fabled Gem, Scarce ILLEGAL material | 7 | 76 |
+| Oil of Maiming | Alchemist | Uncommon Reagent (Mineral), ILLEGAL material | 4 | 17 |
+| Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | 2 / 3 / 5 | 10 / 12 / 16 |
+| Poisoned Chalice | Entertainer | ILLEGAL material (a Station action, not a good) | The Patron's cost | — |
+| Poisoner's Ring | Artist | Jewelry, ILLEGAL material | 3 | 24 |
+| Poppy Tincture[2/3/5] | Doctor | ILLEGAL Reagent (Plant): Mundane / Mundane / Uncommon | 1 / 2 / 4 | 6 / 8 / 15 |
+| Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | 7 | 43 |
 | Skeleton Key (Novice / Adept / Expert) | Smith | Steel, ILLEGAL material | 1 / 4 / 7 | 10 / 16 / 22 |
 | Smuggler's Coat | Tailor | Fine Leather, Reinforced Cloth, ILLEGAL material | 3 | 30 |
 | Tainted Meal (Sum'bits) | Cook | Nothing | 1 | 2 — sells as a Meal, since nobody can tell |
-| Forbidden Scroll (Novice / Adept / Expert) | Scholar | Vellum, Ink, ILLEGAL material; Adept adds an Uncommon Reagent, Expert a Scarce one | 1 / 4 / 7 | 16 / 27 / 38 |
-| Poisoner's Ring | Artist | Jewelry, ILLEGAL material | 3 | 24 |
 
 ## Using better materials
 

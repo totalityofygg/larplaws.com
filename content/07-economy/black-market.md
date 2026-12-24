@@ -106,7 +106,7 @@ A Drop can hold **one Gambit**. It fires when the State lands on the Drop and th
 | Tier | Gambit | Cost | What happens | Bounty |
 |---|---|---|---|---|
 | Novice | **Muddy the Waters** | 0 Actions | The State picks again. It may land on you again | 5 coin |
-| Adept | **Name Names** | 2 Actions | Choose a Fence when you add the Gambit. The State goes after it instead. If that Fence has a Drop in flight, the State searches it; if it's idle, it's arrested | 10 coin |
+| Adept | **Name Names** | 2 Actions | Choose a Fence when you add the Gambit. **It can't be one you created.** The State goes after it instead. If that Fence has a Drop in flight, the State searches it; if it's idle, it's arrested | 10 coin |
 | Expert | **Clean Hands** | 4 Actions | The Drop is still caught, and the Fence is sacrificed: arrested, and it counts against your Fence limit. But everything goes back to its owners, and the Spy's hands stay clean | — |
 
 **Bounty.** If your Gambit sends the State somewhere and it arrests that Fence, the Treasury pays you, as long as the Fence isn't one of yours. **Only the last bounce counts:** if your Gambit sends the State to a Drop that bounces it on (with a Bribe or its own Gambit), the trail is no longer yours, and any bounty goes to whoever sent the State to the catch.

@@ -23,40 +23,40 @@ Products other professions need to make things.
 
 | Good | Made by | From | Used by |
 |---|---|---|---|
-| Dye | Tailor | Reagent (Plant) | Tailor, Artist |
-| Ink | Scholar | Reagent (Animal or Plant) | Scholar |
-| Vellum | Scholar | Hide, Reagent (Mineral) | Scholar |
-| Leather | Tailor | Hide | Tailor |
 | Cloth | Tailor | Fiber | Tailor, Doctor |
-| Reinforced Leather | Tailor | 2 Leather | Tailor, Smith — armor and shields |
-| Reinforced Cloth | Tailor | 2 Cloth | Tailor, Smith — armor |
-| Fine Leather | Tailor | Leather, Dye | Tailor, Artist |
+| Dye | Tailor | Reagent (Plant) | Tailor, Artist |
 | Fine Cloth | Tailor | Cloth, Dye | Artist |
-| Steel | Smith | Ore | Smith |
+| Fine Leather | Tailor | Leather, Dye | Tailor, Artist |
+| Ink | Scholar | Reagent (Animal or Plant) | Scholar |
+| Leather | Tailor | Hide | Tailor |
+| Reinforced Cloth | Tailor | 2 Cloth | Tailor, Smith — armor |
+| Reinforced Leather | Tailor | 2 Leather | Tailor, Smith — armor and shields |
 | Runesteel | Smith | Fabled Gem, Steel | Smith |
+| Steel | Smith | Ore | Smith |
+| Vellum | Scholar | Hide, Reagent (Mineral) | Scholar |
 
 ### Made to keep
 
 | Good | Made by | From | Used by |
 |---|---|---|---|
-| Arms | Smith | Steel, Lumber | Anyone with Mark: Martial |
-| Silver Weapon | Smith | Steel, Scarce Bullion | Anyone who can use it — permanently Silver |
-| Magic Weapon | Smith | Runesteel, Lumber | Anyone who can use it — permanently Magic |
-| Light Armor[1-3] | Tailor | Leather or Reinforced Leather, Cloth or Reinforced Cloth | Anyone who can wear it |
-| Heavy Armor[4-6] | Smith | Reinforced Leather, Reinforced Cloth, Steel | Anyone who can wear it |
-| Armor Kit[1-3] | Smith | Ore, Hide | Anyone, during a Breather — repairs Heavy Armor up to 4 / 5 / 6 Protection. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) |
-| Shield | Smith | Lumber, Reinforced Leather | Combat |
-| Steel Shield | Smith | Steel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather |
-| Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather; can't be Shattered |
-| Spellbook (Novice, Adept, Expert) | Scholar | Vellum, Ink | Mages |
 | Arcane Lock (with its Key), Arcane Key | Scholar | Vellum, Ink *(proposed)* | Anyone — seals a container, opened only in the Ledger. See [Scholar](../06-vocations/scholar.md#arcane-lock-and-key) |
-| Fetish | Artist | Hide, Uncommon Gem *(proposed)* | Mages — worn; Bolt without a spellbook in hand |
-| Holy Symbol | Artist | Mundane Bullion, Lumber *(proposed)* | Anointed — needed to use a god's gifts |
-| Tools | Artist | Ore, Lumber | Guile — needed to pick locks |
-| Jewelry | Artist | Uncommon Bullion, Uncommon Gem | Spy — pays for Bribes |
-| Regalia (Mundane–Fabled) | Artist | Fine Cloth, Bullion of that grade | Entertainer — sets Patron chance |
+| Armor Kit[1-3] | Smith | Ore, Hide | Anyone, during a Breather — repairs Heavy Armor up to 4 / 5 / 6 Protection. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) |
+| Arms | Smith | Steel, Lumber | Anyone with Mark: Martial |
 | Costumes | Artist | Fine Cloth, Uncommon Gem | Entertainer — Patron gifts 25% bigger |
+| Fetish | Artist | Hide, Uncommon Gem *(proposed)* | Mages — worn; Bolt without a spellbook in hand |
+| Heavy Armor[4-6] | Smith | Reinforced Leather, Reinforced Cloth, Steel | Anyone who can wear it |
+| Holy Symbol | Artist | Mundane Bullion, Lumber *(proposed)* | Anointed — needed to use a god's gifts |
 | Instruments | Artist | Lumber, Uncommon Bullion | Entertainer — +1 coin per Action on tips |
+| Jewelry | Artist | Uncommon Bullion, Uncommon Gem | Spy — pays for Bribes |
+| Light Armor[1-3] | Tailor | Leather or Reinforced Leather, Cloth or Reinforced Cloth | Anyone who can wear it |
+| Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather; can't be Shattered |
+| Magic Weapon | Smith | Runesteel, Lumber | Anyone who can use it — permanently Magic |
+| Regalia (Mundane–Fabled) | Artist | Fine Cloth, Bullion of that grade | Entertainer — sets Patron chance |
+| Shield | Smith | Lumber, Reinforced Leather | Combat |
+| Silver Weapon | Smith | Steel, Scarce Bullion | Anyone who can use it — permanently Silver |
+| Spellbook (Novice, Adept, Expert) | Scholar | Vellum, Ink | Mages |
+| Steel Shield | Smith | Steel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather |
+| Tools | Artist | Ore, Lumber | Guile — needed to pick locks |
 
 ## Consumables
 
@@ -68,15 +68,15 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Assassin's Poison | Spy | Scarce ILLEGAL Reagent (Plant), Scarce Reagent (Animal) | Anyone, on a weapon — one Death Blow with no count. ILLEGAL |
 | Bandage | Doctor | Cloth | Anyone — Remedy Bleeding: back up to 1 Grit, only on someone who is Bleeding |
 | Healing Potion[1-9] | Alchemist | 2 Reagent (Plant), graded by strength — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Vocation Heal 1–9 |
-| Potion of Fortitude[1-7] | Alchemist | Reagent (Animal), Reagent (Plant), graded by strength | Anyone, on themselves — +1–7 Grit until a Breather |
 | Healing Salve[1-9] | Doctor | Reagent (Plant), Cloth | Anyone, on someone else — Vocation Heal 1–9 |
 | Magicwash | Alchemist | Gem, Reagent (Mineral) | On Arms — until a Breather |
 | Meals | Cook | 1 Foodstuff → 2, 3 or 4 Meals (1, 2 or 3 Actions); or 1 Meal from 2 Ore, 2 Fiber, 2 Hide or 2 Lumber — see [Cook](../06-vocations/cook.md) | Everyone — one between every game |
 | Oil of Sharpness[2/3/5] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — one hit |
 | Oil of Strength / Stickiness[1-3] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — Resists that many times, or until a Breather |
 | Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | Anyone, on their Arms — highly illegal |
-| Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | Anyone, on themselves — Resists Death once, or until a Breather. ILLEGAL |
+| Potion of Fortitude[1-7] | Alchemist | Reagent (Animal), Reagent (Plant), graded by strength | Anyone, on themselves — +1–7 Grit until a Breather |
 | Potion of Resist…[1-3] | Alchemist | A key and a base, by effect — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Resists that many times, or until a Breather |
+| Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | Anyone, on themselves — Resists Death once, or until a Breather. ILLEGAL |
 | Scroll (Novice, Adept, Expert) | Scholar | Vellum, Ink (Adept: and an Uncommon Reagent; Expert: a Scarce one) — plus a scroll of that spell to copy from | Anyone Literate |
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | On Arms — until a Breather |
 | Skeleton Key (Novice, Adept, Expert) | Smith | Steel, ILLEGAL material | Anyone — shows the combination of any lock, 1 / 2 / 3 times. ILLEGAL |
@@ -123,18 +123,18 @@ Every profession but the Merchant has one thing it can make that the State won't
 
 | Good | Made by | What it does |
 |---|---|---|
-| Poppy Tincture | [Doctor](../06-vocations/doctor.md#poppy-tincture) | Grit 2 / 3 / 5 until a Breather — cheaper than a Potion of Fortitude |
-| Oil of Maiming, Oil of Death | [Alchemist](../06-vocations/alchemist.md#illegal) | Your next hit calls Maim or Death |
-| Potion of Resist Death | [Alchemist](../06-vocations/alchemist.md#resist-death) | Death doesn't kill you until a Breather |
-| Poisoned Chalice | [Entertainer](../06-vocations/entertainer.md#poisoned-chalice) | Poison a Patron and inherit their gift (an action, not a good) |
-| Poison | [Spy](../06-vocations/spy.md#making-poison) | Your hits call Blight until a Breather |
 | Assassin's Poison | [Spy](../06-vocations/spy.md#making-poison) | One Death Blow with no count |
+| Forbidden Scroll | [Scholar](../06-vocations/scholar.md#illegal) | A banned spell |
+| ILLEGAL materials | [Farmer, Hunter, Miner](../06-vocations/gathering.md#illegal-materials) | The ILLEGAL version of every precious material, one Action dearer to gather |
+| Oil of Maiming, Oil of Death | [Alchemist](../06-vocations/alchemist.md#illegal) | Your next hit calls Maim or Death |
+| Poison | [Spy](../06-vocations/spy.md#making-poison) | Your hits call Blight until a Breather |
+| Poisoned Chalice | [Entertainer](../06-vocations/entertainer.md#poisoned-chalice) | Poison a Patron and inherit their gift (an action, not a good) |
+| Poisoner's Ring | [Artist](../06-vocations/artist.md#poisoners-ring) | Better odds on a Poisoned Chalice |
+| Poppy Tincture | [Doctor](../06-vocations/doctor.md#poppy-tincture) | Grit 2 / 3 / 5 until a Breather — cheaper than a Potion of Fortitude |
+| Potion of Resist Death | [Alchemist](../06-vocations/alchemist.md#resist-death) | Death doesn't kill you until a Breather |
 | Skeleton Key | [Smith](../06-vocations/smith.md#illegal) | Shows you the combination of any lock. Works 1 / 2 / 3 times |
 | Smuggler's Coat | [Tailor](../06-vocations/tailor.md#illegal) | Keep 3 ILLEGAL tags when looted |
 | Tainted Meal | [Cook](../06-vocations/cook.md#sumbits) | A Meal from nothing. Nobody can tell it's tainted; whoever eats it has a 25% chance of 2 fewer Actions next Session |
-| Forbidden Scroll | [Scholar](../06-vocations/scholar.md#illegal) | A banned spell |
-| Poisoner's Ring | [Artist](../06-vocations/artist.md#poisoners-ring) | Better odds on a Poisoned Chalice |
-| ILLEGAL materials | [Farmer, Hunter, Miner](../06-vocations/gathering.md#illegal-materials) | The ILLEGAL version of every precious material, one Action dearer to gather |
 
 ## Physical items
 
@@ -146,11 +146,11 @@ Every profession but the Merchant has one thing it can make that the State won't
 
 | Good | Lasts | Why |
 |---|---|---|
-| **Meals** | 4 events | They rot — so nobody banks more than 4 |
 | **Armor Kits** | 4 events | The rivets, straps and polish run out |
-| **Regalia** | 8 events | The patrons grow bored of it |
-| **Costumes** | 8 events | The patrons grow bored of them too |
+| **Costumes** | 8 events | The patrons grow bored of them |
 | **Instruments** | 8 events | Bows break, strings snap, and drum heads puncture |
+| **Meals** | 4 events | They rot — so nobody banks more than 4 |
+| **Regalia** | 8 events | The patrons grow bored of it too |
 
 The tag — and your Ledger — shows how many events it has left. Once it's past, it's gone from tags and Ledgers alike.
 

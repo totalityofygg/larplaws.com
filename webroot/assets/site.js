@@ -1,4 +1,4 @@
-// LAWS rules site: mobile menu and search. No libraries.
+// LAWS rules site: mobile menu, search and sortable tables. No libraries.
 (function () {
   var body = document.body;
   var btn = document.querySelector('.menu-btn');
@@ -70,4 +70,71 @@
       if (e.key === 'Enter') { var a = list.querySelector('a'); if (a) location.href = a.getAttribute('href'); }
     });
   }
+})();
+
+// Sortable tables: click a column heading for A-Z, again for Z-A, again for the original order.
+(function () {
+  // Words with an order of their own sort by rank, not alphabetically.
+  var RANK = { mundane: 1, uncommon: 2, scarce: 3, fabled: 4, novice: 1, adept: 2, expert: 3, legend: 4 };
+
+  function tokens(cell) {
+    var s = cell.textContent.trim().toLowerCase()
+      .replace(/[¹²³'’]/g, '')
+      .replace(/(\d),(?=\d{3})/g, '$1')
+      .replace(/^[−-](?=\d)/, 'neg');
+    var neg = s.indexOf('neg') === 0 && /\d/.test(s.charAt(3));
+    if (neg) s = s.slice(3);
+    var t = (s.match(/\d+(?:\.\d+)?|[a-zà-ÿ]+/g) || []).map(function (w) { return /^\d/.test(w) ? parseFloat(w) : w; });
+    if (neg) t[0] = -t[0];
+    return t; // empty for a blank or a dash
+  }
+  function compare(a, b) {
+    for (var i = 0; i < Math.min(a.length, b.length); i++) {
+      var x = a[i], y = b[i];
+      if (x === y) continue;
+      var xn = typeof x === 'number', yn = typeof y === 'number';
+      if (xn && yn) return x - y;
+      if (xn !== yn) return xn ? -1 : 1;
+      if (RANK[x] && RANK[y]) return RANK[x] - RANK[y];
+      return x < y ? -1 : 1;
+    }
+    return a.length - b.length;
+  }
+
+  document.querySelectorAll('article table').forEach(function (table) {
+    var tbody = table.tBodies[0];
+    var heads = table.tHead ? Array.prototype.slice.call(table.tHead.rows[0].cells) : [];
+    if (!tbody || tbody.rows.length < 2) return;
+    if (!heads.some(function (th) { return th.textContent.trim(); })) return; // layout table, no headings
+    var original = Array.prototype.slice.call(tbody.rows);
+
+    heads.forEach(function (th, col) {
+      if (th.querySelector('a')) return;
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'sort-btn';
+      button.title = 'Sort by this column';
+      while (th.firstChild) button.appendChild(th.firstChild);
+      if (!button.textContent.trim()) button.setAttribute('aria-label', 'Sort by row name');
+      th.appendChild(button);
+      th.setAttribute('aria-sort', 'none');
+
+      button.addEventListener('click', function () {
+        var now = th.getAttribute('aria-sort');
+        var next = now === 'none' ? 'ascending' : now === 'ascending' ? 'descending' : 'none';
+        heads.forEach(function (h) { if (h.hasAttribute('aria-sort')) h.setAttribute('aria-sort', 'none'); });
+        th.setAttribute('aria-sort', next);
+        var rows = original;
+        if (next !== 'none') {
+          var dir = next === 'ascending' ? 1 : -1;
+          rows = original.map(function (row, i) { return { row: row, i: i, key: row.cells[col] ? tokens(row.cells[col]) : [] }; })
+            .sort(function (a, b) {
+              if (!a.key.length || !b.key.length) return (b.key.length ? 1 : 0) - (a.key.length ? 1 : 0) || a.i - b.i; // blanks last
+              return dir * compare(a.key, b.key) || a.i - b.i;
+            }).map(function (o) { return o.row; });
+        }
+        rows.forEach(function (row) { tbody.appendChild(row); });
+      });
+    });
+  });
 })();

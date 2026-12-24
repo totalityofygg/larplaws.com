@@ -43,8 +43,6 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Forbidden Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 16–38 | **ILLEGAL**. A Referee-banned spell |
 | **Gem** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Healing Potion** | Consumable | 1–9 | [Alchemist](../06-vocations/alchemist.md) | — | 6–30 | Drink it yourself |
-| **Poppy Tincture** | Consumable | 2 · 3 · 5 | [Doctor](../06-vocations/doctor.md#poppy-tincture) | — | 6–15 | **ILLEGAL**. Grit 2 / 3 / 5, given by someone else |
-| **Potion of Fortitude** | Consumable | 1–7 | [Alchemist](../06-vocations/alchemist.md#fortitude) | — | 6–26 | Drink it yourself. +1–7 Grit until a Breather |
 | **Healing Salve** | Consumable | 1–9 | [Doctor](../06-vocations/doctor.md) | — | 8–32 | Applied by someone else |
 | **Heavy Armor** | Product — to keep | 4 · 5 · 6 | [Smith](../06-vocations/smith.md) | — | 32–44 | Must be a real prop |
 | **Hide** | Raw Material — Staple | — | [Hunter](../06-vocations/gathering.md) | — | 2 |  |
@@ -67,8 +65,10 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Ore** | Raw Material — Staple | — | [Miner](../06-vocations/gathering.md) | — | 2 |  |
 | **Poison** | Consumable | 2 · 3 · 5 | [Spy](../06-vocations/spy.md) | — | 10–16 | **ILLEGAL** |
 | **Poisoner's Ring** | Product — to keep | — | [Artist](../06-vocations/artist.md) | — | 24 | **ILLEGAL**. Better odds on a Poisoned Chalice; a real prop |
-| **Potion of Resist Death** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 43 | **ILLEGAL**. Works once |
+| **Poppy Tincture** | Consumable | 2 · 3 · 5 | [Doctor](../06-vocations/doctor.md#poppy-tincture) | — | 6–15 | **ILLEGAL**. Grit 2 / 3 / 5, given by someone else |
+| **Potion of Fortitude** | Consumable | 1–7 | [Alchemist](../06-vocations/alchemist.md#fortitude) | — | 6–26 | Drink it yourself. +1–7 Grit until a Breather |
 | **Potion of Resist…** | Consumable | 1 · 2 · 3 | [Alchemist](../06-vocations/alchemist.md) | — | 6–26 | Nine effects. The number is how many times it Resists |
+| **Potion of Resist Death** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 43 | **ILLEGAL**. Works once |
 | **Reagent (Animal)** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Hunter](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Reagent (Mineral)** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Reagent (Plant)** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Farmer](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |

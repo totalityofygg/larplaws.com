@@ -52,7 +52,7 @@ What matters isn't how much of a good there is, but how long it would **last**:
 - Target cover is **2 Sessions**.
 - **For each Session above target, that good is 10% cheaper.** For each Session below, **10% dearer.** Up to **±50%**.
 
->*Example:* players use about 30 Meals a Session, and 150 are around — 5 Sessions of cover, 3 over target. Meals are **30% cheaper**, a hint for Cooks to ease off for a while. Let cover fall to 1 Session and Meals are 10% dearer: a hint for someone to cook.
+>*Example:* players use about 30 Meals a Session, and 150 are around -- 5 Sessions of cover, 3 over target. Meals are **30% cheaper**, a hint for Cooks to ease off for a while. Let cover fall to 1 Session and Meals are 10% dearer: a hint for someone to cook.
 
 A new good with no history yet uses an estimate of 1 per player per Session (or whatever the Referee sets).
 
