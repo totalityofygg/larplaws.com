@@ -1,13 +1,15 @@
 ---
 title: The Treasury
 section: Economy
-order: 4
+order: 1
 status: draft
 ---
 
 # The Treasury
 
-The **Treasury** is the economy outside the game — the whole LARP world's coin and goods. Merchants buy from it and sell to it, and its prices react to what players do.
+The **Treasury** is the economy outside the game -- the whole LARP world's coin and goods. Merchants buy from it and sell to it, and its prices react to what players do.
+
+Your **[Ledger](coin-and-the-bank.md#your-ledger)** is your character's inventory in the app: every coin and every good you own.
 
 ## Buy and Sell prices
 

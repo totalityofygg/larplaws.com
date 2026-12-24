@@ -1,7 +1,7 @@
 ---
 title: Tips and Patrons
 section: Economy
-order: 6
+order: 9
 status: draft
 ---
 

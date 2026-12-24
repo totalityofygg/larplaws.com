@@ -1,7 +1,7 @@
 ---
 title: Raw Materials
 section: Economy
-order: 12
+order: 7
 status: draft
 ---
 

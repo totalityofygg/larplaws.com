@@ -1,7 +1,7 @@
 ---
 title: Commodities
 section: Economy
-order: 11
+order: 6
 status: draft
 ---
 

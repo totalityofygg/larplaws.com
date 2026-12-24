@@ -6,7 +6,15 @@ status: draft
 ---
 # Spy
 
-Spies are the **black marketeers** of the game. They see more of the game than anyone else, deal in what's illegal, and work against people behind the scenes. Most of what a Spy does is limited to the people in their **address book**. The Black Market is the exception: it's open to everyone.
+Spies are the **black marketeers** of the game. They see more of the game than anyone else, deal in what's illegal, and work against people behind the scenes. Most of what a Spy does is limited to the people in their **[address book](../00-playing-the-game/your-phone.md#your-address-book)**: their *contacts*. The [Black Market](../07-economy/black-market.md) is the exception: it's open to everyone.
+
+> [!info] New to the Economy?
+> A Spy's work makes more sense with these in hand. The full story starts at [Economy](../07-economy/index.md).
+> - **[Storefront](../07-economy/storefronts.md)** -- everyone's shop window: set a price, sell for coin.
+> - **[Exchange](../07-economy/merchants-and-trade.md#exchange)** -- a safe, private deal between two players, bought from a Merchant. Legal goods only.
+> - **[Fence](../07-economy/black-market.md#fences)** -- a false name, created by a Spy, that deals on the Black Market are made through.
+> - **[Drop](../07-economy/black-market.md#drops)** -- one deal on the Black Market.
+> - **[Bribes and Gambits](../07-economy/black-market.md#bribes-and-gambits)** -- how a Spy protects a Drop from the State.
 
 ## At a glance
 
@@ -15,16 +23,16 @@ Spies are the **black marketeers** of the game. They see more of the game than a
 | **Make Poison**            | 2, 3 or 5 Actions      | Poison[2/3/5], from an ILLEGAL Reagent (Plant) and a Reagent (Animal)                           |
 | **Make Assassin's Poison** | 7 Actions              | One Death Blow without the count, from a Scarce ILLEGAL Reagent (Plant) and a Scarce Reagent (Animal) |
 | **Create Fence**           | 1 Action               | Put a Fence on the [Black Market](../07-economy/black-market.md#fences)                         |
-| **Bribe**                  | 1–4 Actions or Jewelry | Add a Bribe to a Drop on one of your Fences: 1 Action or 1 Jewelry per level                    |
-| **Disguise**               | —                      | Act as one of your Fences: buy from Storefronts, or trade in an Exchange                        |
-| **Gambit**                 | 0, 2 or 4 Actions      | Add a Gambit to a Drop on one of your Fences                                                    |
+| **Bribe**                  | 1–4 Actions or Jewelry | Add a [Bribe](../07-economy/black-market.md#bribes-and-gambits) to a [Drop](../07-economy/black-market.md#drops) on one of your Fences: 1 Action or 1 Jewelry per level                    |
+| **Disguise**               | —                      | [Act as one of your Fences](../07-economy/black-market.md#wearing-a-fence): buy from [Storefronts](../07-economy/storefronts.md), or trade in an [Exchange](../07-economy/merchants-and-trade.md#exchange)                        |
+| **Gambit**                 | 0, 2 or 4 Actions      | Add a [Gambit](../07-economy/black-market.md#bribes-and-gambits) to a Drop on one of your Fences                                                    |
 | **Inspect Exchange**       | 1 Action               | See what was in one of a contact's settled Exchanges                                            |
 | **Inspect Drop**           | 3 Actions              | See everything in a Drop, including what was paid, but never who                                |
 | **Assess Bank**            | 1 Action               | See how much coin is in the [Bank's vault](../07-economy/coin-and-the-bank.md#the-vault) right now, and how much is out in the wild |
-| **Read Research**          | 1 Action               | See the question in a contact's Research Project, but never the answer                          |
+| **Read Research**          | 1 Action               | See the question in a contact's [Research Project](scholar.md#research-projects), but never the answer                          |
 | **Misinform**              | 1 or more Actions      | Add Difficulty to a contact's Research Project                                                  |
 | **Stall**                  | 4 Actions              | Make one of a contact's open Exchanges lapse                                                    |
-| **Care Package**           | 1 Action               | Send coin to someone in your address book                                                       |
+| **Care Package**           | 1 Action               | [Send coin](../07-economy/coin-and-the-bank.md#care-packages) to someone in your address book                                                       |
 
 You can only Inspect an Exchange **once it's settled**, and any number of Spies can Inspect the same one. Since ILLEGAL goods can't go through an Exchange, Inspecting mostly tells you who's trading what: useful intel, not evidence.
 

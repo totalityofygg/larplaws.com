@@ -1,7 +1,7 @@
 ---
 title: Goods
 section: Economy
-order: 13
+order: 8
 status: draft
 ---
 
