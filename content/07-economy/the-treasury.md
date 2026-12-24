@@ -28,8 +28,10 @@ Every good has a **base price**, set in [Prices](prices.md). Two things move it,
 
 The **Treasury** holds all the coin that isn't in players' hands. The game puts in **100 coins per player** when they join, plus each year's top-up. The Treasury's **base** is **80%** of all the coin the game has ever put in: at base, players hold the other 20%, and prices are normal.
 
-- **Treasury below base** → players are holding more coin → the Treasury **charges more and pays less**.
-- **Treasury above base** → coin is scarce → the Treasury **charges less and pays more**.
+>[!info]
+>**Treasury below base** → players are holding more coin → the Treasury **charges more and pays less**.
+>
+>**Treasury above base** → coin is scarce → the Treasury **charges less and pays more**.
 
 **For every 10% the Treasury is away from base, prices move 5%**, up to **±50%**. Buy and Sell prices always move in **opposite directions**, so a Treasury that's short of coin draws it back in instead of paying it out faster.
 
