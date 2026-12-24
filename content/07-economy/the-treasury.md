@@ -9,7 +9,7 @@ status: draft
 
 The **Treasury** is the economy outside the game -- the whole LARP world's coin and goods. Merchants buy from it and sell to it, and its prices react to what players do.
 
-Your **[Ledger](coin-and-the-bank.md#your-ledger)** is your character's share of the Treasury -- your inventory in the app containing every coin and every good you own.
+Your **[Ledger](coin-and-the-bank.md#your-ledger)** is your character's inventory in the app, containing every coin and every good you own.
 
 ## Buy and Sell prices
 
@@ -26,16 +26,16 @@ Every good has a **base price**, set in [Prices](prices.md). Two things move it,
 
 ### 1. The Treasury: every price at once
 
-The **Treasury** holds all the coin that isn't in players' hands. Its **base** is all the coin the game has ever put in: **100 coins per player** when they join, plus each year's top-up.
+The **Treasury** holds all the coin that isn't in players' hands. The game puts in **100 coins per player** when they join, plus each year's top-up. The Treasury's **base** is **80%** of all the coin the game has ever put in: at base, players hold the other 20%, and prices are normal.
 
-- **Treasury below base** → players are holding more coin → **everything costs more**.
-- **Treasury above base** → coin is scarce → **everything costs less**.
+- **Treasury below base** → players are holding more coin → the Treasury **charges more and pays less**.
+- **Treasury above base** → coin is scarce → the Treasury **charges less and pays more**.
 
-**For every 10% the Treasury is away from base, prices move 5%**, up to **±50%**.
+**For every 10% the Treasury is away from base, prices move 5%**, up to **±50%**. Buy and Sell prices always move in **opposite directions**, so a Treasury that's short of coin draws it back in instead of paying it out faster.
 
-*Example:* There are 30 players, so the base Treasury is 3,000 coins. Players start with almost nothing, so the Treasury sits at base and prices are normal. Gatherers sell to the Treasury and coin flows out: once players hold 1,000 coins of "stuff", the Treasury is now at 2,000 coins, which is a third below base, making prices about **17% higher** i.e. a 10-coin sword now costs 12. As players buy from the Treasury, coin flows back and prices ease.
+*Example:* There are 30 players, so the game has put in 3,000 coins, and the base is 2,400. Players start with almost nothing, so the Treasury holds nearly all 3,000. That's 25% above base, so a new game opens with prices about 12% cheaper than normal: a 10-coin sword costs 9. Gatherers sell to the Treasury and coin flows out. Once players hold 1,400 coins, the Treasury is down to 1,600, a third below base, so it charges about **17% more** and pays about **17% less**. A sword it normally sells for 10 coins now costs 12, and it pays 5 for one instead of 6. Crafters do better selling to other players, coin flows back as people buy from the Treasury, and prices ease.
 
-Player count alone doesn't move prices: each new player brings both their 100 coins and their Actions, so the balance stays the same.
+Player count alone barely moves prices: each new player brings both their 100 coins and their Actions, so the balance stays about the same.
 
 ### 2. Cover: one good at a time
 
@@ -57,6 +57,8 @@ A new good with no history yet uses an estimate of 1 per player per Session (or 
 ### Putting it together
 
 > **Price = base price × Treasury effect × cover effect**, rounded to whole coins, minimum 1.
+
+Work it out once for the Buy price and once for the Sell price, starting from each one's base in [Prices](prices.md). The Treasury effect pushes them in opposite directions; cover moves both the same way.
 
 ### Tracking tags
 
