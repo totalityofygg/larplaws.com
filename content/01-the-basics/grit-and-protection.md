@@ -18,7 +18,7 @@ Every character starts with **2 Grit** and gains **+1 per level**, reaching 11 a
 
 When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit -- and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
 
-Various potions and spells can boost your Grit. You can only have one effect that boosts your Grit active at a time (see [Effects]((effects.md#one-at-a-time)).  Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
+Various potions and spells can boost your Grit. You can only have one effect that boosts your Grit active at a time (see [Effects](effects.md#one-at-a-time).  Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
 
 The amount of extra Grit you can have is never greater than +7.
 

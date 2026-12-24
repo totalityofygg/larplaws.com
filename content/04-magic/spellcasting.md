@@ -31,7 +31,7 @@ You can't cast while holding anything else. Voice spells are rare. The one excep
 | **Expert** | 11 or more | *"By the Infernal fires of Hell, I burn thee!"* -- then cast Fireball ("Magic 5")                   |
 | **Legend** | 13 or more | *"Earth to earth, ashes to ashes, dust to dust. Now die."* -- then cast Death Touch ("Magic Death") |
 
-**The incantation spends the cast.** Speaking it puts the spell into the packet in your hand, and that spell is used up until your next Breather -- whether or not the packet ever lands. The call ("Magic 5") comes as you throw. **[Magic Bolt](#bolt)** isn't a spell and needs no incantation.
+**The incantation spends the cast.** Speaking it puts the spell into the packet in your hand, and that spell is used up until your next Breather -- whether or not the packet ever lands. The call ("Magic 5") comes as you throw. **[Magic Bolt](#magic-bolt)** isn't a spell and needs no incantation.
 
 ### Readying a spell
 

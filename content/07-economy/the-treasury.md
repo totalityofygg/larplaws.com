@@ -31,7 +31,7 @@ The **Treasury** holds all the coin that isn't in players' hands. Its **base** i
 
 **For every 10% the Treasury is away from base, prices move 5%**, up to **±50%**.
 
-*Example:* 30 players, so the base Treasury is 3,000 coins. Players start with almost nothing, so the Treasury sits at base and prices are normal. Gatherers sell to the Treasury and coin flows out: once players hold 1,000, the Treasury is 2,000 — a third below base — and prices are about **17% higher**. A 14-coins sword now costs 16. As players buy from the Treasury, coin flows back and prices ease.
+*Example:* 30 players, so the base Treasury is 3,000 coins. Players start with almost nothing, so the Treasury sits at base and prices are normal. Gatherers sell to the Treasury and coin flows out: once players hold 1,000, the Treasury is 2,000 — a third below base — and prices are about **17% higher**. A 10-coin sword now costs 12. As players buy from the Treasury, coin flows back and prices ease.
 
 Player count alone doesn't move prices: each new player brings both their 100 coins and their Actions, so the balance stays the same.
 

@@ -77,7 +77,7 @@ Everything the app normally does, the Referees and players do on paper:
 | Spins the Wheel | The Referee rolls **d100** against the [Wheel](../05-fate/the-wheel.md) table, adjusted for Fortunate, Broken and Doomed |
 | Prints your spells | Write each spell on its own page of your spellbook. A Referee can check it against your sheet |
 | Binds a scroll | Hand the whole scroll to a Referee between games; they add the spell to your sheet |
-| Shows a thief part of a lock's combination | Each lock comes with **sealed cards** marked "first 1", "first 2" and "first 3". A thief opens the cards up to their Locks level: Locks[2] opens "first 1" and "first 2" |
-| Ties a key to its lock | A key's tag has its lock's combination written on it |
+| Shows a thief a lock's combination | Each lock comes with **sealed cards** marked "first 1", "first 2", "first 3" and "all 4". A thief opens the cards up to their Locks level: Locks[2] opens "first 1" and "first 2" |
+| Counts a Skeleton Key's uses | A Skeleton Key opens the "all 4" card. Mark off one use on the key's tag each time; when the last is gone, throw the tag away |
 
 **Arcane Locks and Keys** only open in the Ledger, so they don't exist without Vocations. They're Scholar products anyway.

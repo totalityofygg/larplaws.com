@@ -17,10 +17,10 @@ A **Session** runs from the start of one game to the start of the next. It has t
 
 ## Actions
 
-Each Session you can take **Actions equal to your level**, up to **9**. Your Vocation stops at level 9: a level 10 Legend still has 9 Actions, and draws their extra power from their Discipline instead. Every product costs a number of Actions, and you always need the materials.
+Each Session you can take **Actions equal to your level**, up to **9**. Your Vocation stops at level 9: a level 10 Legend still has 9 Actions, and draws their extra power from their Talents instead. Every product costs a number of Actions, and you always need the materials.
 
-- Forging a shield might cost 1 Action; a suit of plate, 7.
-- Because you only get your level in Actions, the cost is also a **level gate**: plate needs level 7 because it costs 7.
+- Forging a shield might cost 1 Action; a suit of Full Plate, 6.
+- Because you only get your level in Actions, the cost is also a **level gate**: Full Plate needs level 6 because it costs 6.
 - **Actions can't be banked.** Unused Actions are lost when the next Session starts.
 
 ## Order of work

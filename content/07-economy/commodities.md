@@ -25,20 +25,22 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | Commodity | Type | Grades or strengths | Gathered or made by | Shelf life (events) | Value | Notes |
 |---|---|---|---|---|---|---|
 | **Antitoxin** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 9 | Remedy Blight |
+| **Arcane Key** | Product — to keep | — | [Scholar](../06-vocations/scholar.md#arcane-lock-and-key) | — | 12 *(proposed)* | An extra Key for one Arcane Lock |
+| **Arcane Lock** | Product — to keep | — | [Scholar](../06-vocations/scholar.md#arcane-lock-and-key) | — | 14 *(proposed)* | Comes with its Key; opened only in the Ledger |
 | **Armor Kit** | Product — to keep | 1 · 2 · 3 | [Smith](../06-vocations/smith.md) | 4 | 12–16 | Repairs Heavy Armor up to 4 / 5 / 6 Protection in a Breather |
 | **Arms** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 10 | Must be a real prop. Swords, axes, spears — and bows |
-| **Assassin's Poison** | Consumable | — | [Spy](../06-vocations/spy.md) | — | 40 *(proposed)* | **ILLEGAL**. One Death Blow with no count: "Blight Death" |
+| **Assassin's Poison** | Consumable | — | [Spy](../06-vocations/spy.md) | — | 36 | **ILLEGAL**. One Death Blow with no count: "Blight Death" |
 | **Bandage** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 6 |  |
 | **Bullion** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Cloth** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 4 |  |
 | **Costume** | Product — to keep | — | [Artist](../06-vocations/artist.md) | 8 | 21 | Entertainer: Patron gifts +25% |
 | **Dye** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 4 |  |
-| **Fetish** | Product — to keep | — | [Artist](../06-vocations/artist.md) | — | 8 *(proposed)* | Worn; Bolt without a spellbook in hand |
+| **Fetish** | Product — to keep | — | [Artist](../06-vocations/artist.md) | — | 11 *(proposed)* | Worn; Bolt without a spellbook in hand |
 | **Fiber** | Raw Material — Staple | — | [Farmer](../06-vocations/gathering.md) | — | 2 |  |
 | **Fine Cloth** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 10 |  |
 | **Fine Leather** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 10 |  |
 | **Foodstuff** | Raw Material — Staple | — | [Farmer](../06-vocations/gathering.md), [Hunter](../06-vocations/gathering.md) | — | 2 |  |
-| **Forbidden Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 16–28 | **ILLEGAL**. A Referee-banned spell |
+| **Forbidden Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 16–38 | **ILLEGAL**. A Referee-banned spell |
 | **Gem** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Miner](../06-vocations/gathering.md) | — | 2 · 5 · 10 · 25 | Fabled: found, never gathered. |
 | **Healing Potion** | Consumable | 1–9 | [Alchemist](../06-vocations/alchemist.md) | — | 6–30 | Drink it yourself |
 | **Poppy Tincture** | Consumable | 2 · 3 · 5 | [Doctor](../06-vocations/doctor.md#poppy-tincture) | — | 6–15 | **ILLEGAL**. Grit 2 / 3 / 5, given by someone else |
@@ -49,9 +51,8 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Holy Symbol** | Product — to keep | — | [Artist](../06-vocations/artist.md) | — | 6 *(proposed)* | Must be a real prop; needed to use a god's gifts |
 | **ILLEGAL precious materials** | Raw Material — Precious | Mundane · Uncommon · Scarce · Fabled | [Farmer, Hunter, Miner](../06-vocations/gathering.md#illegal-materials) | — | 4 · 7 · 12 · 27 | **ILLEGAL**. One Action dearer to gather than the legal kind |
 | **Ink** | Product — for crafting | — | [Scholar](../06-vocations/scholar.md) | — | 4 |  |
-| **Instrument** | Consumable | — | [Artist](../06-vocations/artist.md) | 8 | 13 | Entertainer: +1 coin per Action on tips |
+| **Instrument** | Product — to keep | — | [Artist](../06-vocations/artist.md) | 8 | 13 | Entertainer: +1 coin per Action on tips |
 | **Jewelry** | Product — to keep | — | [Artist](../06-vocations/artist.md) | — | 14 | Pays for a Spy's Bribe |
-| **Key** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 4 | Opens one lock, ever |
 | **Leather** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 4 |  |
 | **Light Armor** | Product — to keep | 1 · 2 · 3 | [Tailor](../06-vocations/tailor.md) | — | 10–26 | Must be a real prop |
 | **Lumber** | Raw Material — Staple | — | [Farmer](../06-vocations/gathering.md) | — | 2 |  |
@@ -75,11 +76,11 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Reinforced Cloth** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 10 |  |
 | **Reinforced Leather** | Product — for crafting | — | [Tailor](../06-vocations/tailor.md) | — | 10 |  |
 | **Runesteel** | Product — for crafting | — | [Smith](../06-vocations/smith.md) | — | 35 | Fabled input: Treasury won't sell it |
-| **Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 12–24 |  |
+| **Scroll** | Consumable | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 12–34 |  |
 | **Shield** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 14 | Must be a real prop |
 | **Silver Weapon** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 22 | Must be a real prop |
 | **Silverwash** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 8 |  |
-| **Skeleton Key** | Product — to keep | Novice · Adept · Expert | [Smith](../06-vocations/smith.md) | — | 10–22 | **ILLEGAL**. One lock, no Tools needed |
+| **Skeleton Key** | Consumable | Novice · Adept · Expert | [Smith](../06-vocations/smith.md) | — | 10–22 | **ILLEGAL**. Opens any lock, 1 / 2 / 3 times |
 | **Smelling Salts** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 9 | Remedy Stun |
 | **Smuggler's Coat** | Product — to keep | — | [Tailor](../06-vocations/tailor.md) | — | 30 | **ILLEGAL**. Must be a real prop; keep 3 ILLEGAL tags when looted |
 | **Spellbook** | Product — to keep | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 14–24 | Must be a real prop |

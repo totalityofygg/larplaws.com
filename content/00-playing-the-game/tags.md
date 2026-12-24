@@ -33,7 +33,6 @@ Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each ne
 | **Holy Symbol** | Needed to use your Small God's gifts | Artist |
 | **Fetish** | Worn: Magic Bolt without a spellbook in hand | Artist |
 | **Tools** | Needed to pick locks | Artist |
-| **Key** | Opens one lock, forever | Smith |
 | **Arcane Lock** and **Arcane Key** | A container that only its Key opens, in the Ledger | Scholar |
 
 ## Consumables
@@ -88,7 +87,7 @@ Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
 | **Potion of Resist Death** | Drink it: Resist Death once, until used or a Breather | Alchemist |
 | **Oil of Maiming** | Your next hit calls Maim | Alchemist |
 | **Oil of Death** | Your next hit calls Death | Alchemist |
-| **Skeleton Key** | Shows part or all of one lock's combination | Smith |
+| **Skeleton Key** (Novice, Adept, Expert) | Shows you the combination of any lock. Works 1 / 2 / 3 times | Smith |
 | **Smuggler's Coat** | Keep 3 ILLEGAL tags when looted | Tailor |
 | **Forbidden Scroll** | A banned spell | Scholar |
 

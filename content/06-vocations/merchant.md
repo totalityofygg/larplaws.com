@@ -22,15 +22,15 @@ Merchants move goods. They don't gather or make anything; they run the **Exchang
 
 **Merchants are the only ones who can buy from and sell to the Treasury** directly.
 
-**Merchants always know the game's current [Culture](artist.md#culture) and [Heat](../07-economy/black-market.md#heat).**
+**Merchants always know the game's current [Culture](artist.md#culture) and [Heat](../07-economy/black-market.md#heat).***
 
-**New Merchants start with 10 coins** instead of the usual 5, so they can start buying and selling straight away. **Mules can't be Merchants**, in games that allow Mules.
+**New Merchants start with 10 coins** instead of the usual 5, so they can start buying and selling straight away. **Mules can't be Merchants** in games that allow Mules.
 
 **Every game opens with an NPC Merchant**, known to everyone, so Exchanges work from the first Session. It only stays for the first five Sessions (see [Starting NPCs](../08-running-a-game/setting-up-a-game.md#starting-npcs)); after that, without a player Merchant there are no Exchanges, and trade happens only through Storefronts and the Black Market.
 
 ## Exchanges
 
-A Merchant creates Exchanges and sets their price (default **2 coin**). Players buy them to make safe deals with each other. How Exchanges work — who can buy one, work orders, lapsing at lockdown — is on [Merchants and Trade](../07-economy/merchants-and-trade.md#exchange).
+A Merchant creates Exchanges and sets their price (default **2 coin**). Players buy them to make safe deals with each other. How Exchanges work -- who can buy one, work orders, lapsing at lockdown -- is detailed in [Merchants and Trade](../07-economy/merchants-and-trade.md#exchange).
 
 ## The Treasury
 

@@ -11,7 +11,7 @@ Every attack has a **Delivery**: *how* it reaches you. You almost never say it o
 | Delivery    | How it reaches you                                                                                                |
 | ----------- | ----------------------------------------------------------------------------------------------------------------- |
 | **Aura**    | When someone hits you with a melee weapon, you call an effect back at them (like thorns)                          |
-| **Bolt**    | A thrown packet that doesn't contain a [Spell](../04-magic/spells)                                                |
+| **Bolt**    | A thrown packet that doesn't contain a [Spell](../04-magic/spells.md)                                                |
 | **Melee**   | A weapon swing                                                                                                    |
 | **Special** | Anything else, described on its card                                                                              |
 | **Touch**   | A packet held against the target -- see [Player Safety](../00-playing-the-game/player-safety.md#what-touch-means) |

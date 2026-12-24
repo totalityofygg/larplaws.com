@@ -124,7 +124,7 @@ Every potion takes **two ingredients**: a **key**, which gives the potion its ef
 | **Resist Silence** | Reagent (Mineral) | Reagent (Animal) |
 | **Resist Death** | Fabled Reagent (Animal) | Any **ILLEGAL** Reagent |
 
-*Example:* a Potion of Resist Sleep[3] takes a Scarce Reagent (Plant) — White Lotus — and a Mundane Gem, and 7 Actions.
+*Example:* a Potion of Resist Sleep[3] takes a Scarce Reagent (Plant) -- White Lotus, say -- and a Mundane Gem, and 7 Actions.
 
 You can always use a higher grade than the recipe asks for; it just costs you more.
 

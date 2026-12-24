@@ -4,10 +4,9 @@ section: Vocations
 order: 13
 status: draft
 ---
-
 # Tailor
 
-Tailors are a **gateway** for other professions. They make little they'd use themselves; almost everything they make goes into someone else's work — the Smith's armor, the Artist's finery, the Doctor's bandages. A Tailor sells from their [Storefront](../07-economy/storefronts.md), or to one person through an [Exchange](../07-economy/merchants-and-trade.md#exchange).
+Tailors are a **gateway** for other professions. They make little they'd use themselves; almost everything they make goes into someone else's work: the Smith's armor, the Artist's finery, or the Doctor's bandages. A Tailor sells from their [Storefront](../07-economy/storefronts.md), or to one person through an [Exchange](../07-economy/merchants-and-trade.md#exchange).
 
 ## At a glance
 
@@ -25,12 +24,12 @@ Tailors are a **gateway** for other professions. They make little they'd use the
 
 | Good | From | Who needs it |
 |---|---|---|
-| **Leather** | Hide | Tailor (Light Armor), Smith |
+| **Leather** | Hide | Tailor (Light Armor, Reinforced Leather, Fine Leather) |
 | **Cloth** | Fiber | Tailor (Light Armor), Doctor (Bandages, Splints) |
 | **Reinforced Leather** | 2 Leather | Tailor (Light Armor[2-3]), Smith (Heavy Armor, Shields) |
 | **Reinforced Cloth** | 2 Cloth | Tailor (Light Armor[3]), Smith (Heavy Armor) |
 | **Dye** | Reagent (Plant) | Tailor (Fine goods), Artist |
-| **Fine Leather** | Leather, Dye | Artist |
+| **Fine Leather** | Leather, Dye | Tailor (Smuggler's Coat), Artist (Commissions) |
 | **Fine Cloth** | Cloth, Dye | Artist |
 
 ## Products, to keep

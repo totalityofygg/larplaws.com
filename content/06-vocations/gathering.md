@@ -42,21 +42,21 @@ Every precious material also has an **ILLEGAL** version (below). Full details ar
 
 Each Session, a gatherer picks raw materials from their profession's list:
 
-| Material | Cost |
-|---|---|
-| A **Staple** (Ore, Lumber, Fiber, Foodstuff, Hide) | 1 Action |
-| A **precious material**, Mundane | 1 Action |
-| A precious material, Uncommon | 2 Actions |
-| A precious material, Scarce | 3 Actions |
-| A precious material, Fabled | Can't be picked — field tags and quests only |
-| An **ILLEGAL** precious material | One Action more than the legal one of the same grade |
+| Material                                           | Cost                                                 |
+| -------------------------------------------------- | ---------------------------------------------------- |
+| A **Staple** (Ore, Lumber, Fiber, Foodstuff, Hide) | 1 Action                                             |
+| A **precious material**, Mundane                   | 1 Action                                             |
+| A precious material, Uncommon                      | 2 Actions                                            |
+| A precious material, Scarce                        | 3 Actions                                            |
+| A precious material, Fabled                        | Can't be picked -- field tags and quests only        |
+| An **ILLEGAL** precious material                   | One Action more than the legal one of the same grade |
 
 Any mix is allowed: a level 6 Farmer could take two Scarce Reagents (Plant), or six Lumber. See [Raw Materials](../07-economy/raw-materials.md).
 
 ## Pick early
 
 - **Picks made before check-in** get your full Actions.
-- **Picks made at the check-in table** get one fewer. (A new level 1 character gets none — your first goods come from what you find.)
+- **Picks made at the check-in table** get one fewer. (A new level 1 character gets none -- your first goods come from what you find.)
 - **Standing orders:** save a default set of picks that repeats every Session. It counts as picking early.
 
 The app sends a **reminder** to anyone who hasn't picked a few days before the game.
@@ -67,6 +67,6 @@ Raw materials also turn up as **tags** around the site, rewarding people who go 
 
 ## ILLEGAL materials
 
-Every producer can also pick the **ILLEGAL** version of their precious materials — a Farmer's Nightshade, a Miner's Grave Dust — for **one Action more** than the legal one of the same grade. See [ILLEGAL materials](../07-economy/raw-materials.md#illegal-materials).
+Every producer can also pick the **ILLEGAL** version of their precious materials -- a Farmer's Nightshade, a Miner's Grave Dust -- for **one Action more** than the legal one of the same grade. See [ILLEGAL materials](../07-economy/raw-materials.md#illegal-materials).
 
 Every ILLEGAL good in the game needs one, so the gatherers who pick them are where the Black Market starts.

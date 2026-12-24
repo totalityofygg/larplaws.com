@@ -18,7 +18,7 @@ Gather raw materials, split by what they gather. They produce at a steady clip, 
 | Profession | Makes                                     | Sells to                                                |
 | ---------- | ----------------------------------------- | ------------------------------------------------------- |
 | **Farmer** | Fiber, Lumber, Foodstuff, Reagent (Plant) | Tailor, Cook, Alchemist, Smith, Scholar, Artist, Doctor |
-| **Hunter** | Hide, Foodstuff, Reagent (Animal)         | Tailor, Cook, Alchemist, Smith, Scholar, Doctor         |
+| **Hunter** | Hide, Foodstuff, Reagent (Animal)         | Tailor, Cook, Alchemist, Smith, Scholar, Artist         |
 | **Miner**  | Ore, Gem, Bullion, Reagent (Mineral)      | Smith, Artist, Alchemist, Scholar, Doctor               |
 
 ## Middlemen
@@ -28,9 +28,9 @@ Turn raw materials into goods -- and supply each other.
 | Profession                    | Takes in                                                              | Makes                                                                                                   |
 | ----------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | **[Alchemist](alchemist.md)** | Reagents, Gem, Bullion                                                | **Create Elixir** (potions) and **Create Oil**                                                          |
-| **[Artist](artist.md)**       | Bullion, Gem, Fine Cloth, Fine Leather, Lumber, Ore                   | Jewelry, Regalia, Instruments, Costumes, **Tools**; **Commissions**                                     |
+| **[Artist](artist.md)**       | Bullion, Gem, Fine Cloth, Fine Leather, Lumber, Ore, Hide             | Jewelry, Regalia, Instruments, Costumes, Fetishes, Holy Symbols, **Tools**; **Commissions**             |
 | **[Cook](cook.md)**           | Staples: Foodstuff, or at a pinch Ore, Fiber, Hide or Lumber          | Meals                                                                                                   |
-| **[Smith](smith.md)**         | Ore, Lumber, Hide, Bullion, Gem, Reinforced Leather, Reinforced Cloth | Heavy Armor, Arms, Shields, Armor Kits, Keys, Steel, Runesteel                                          |
+| **[Smith](smith.md)**         | Ore, Lumber, Hide, Bullion, Gem, Reinforced Leather, Reinforced Cloth | Heavy Armor, Arms, Shields, Armor Kits, Skeleton Keys, Steel, Runesteel                                 |
 | **[Tailor](tailor.md)**       | Fiber, Hide, Reagent (Plant)                                          | Leather, Cloth, Reinforced Leather and Cloth, Fine Leather and Cloth, Dye, Light Armor                  |
 
 ## Consumers

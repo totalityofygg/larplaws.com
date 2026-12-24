@@ -34,9 +34,13 @@ A **mage** can **bind** a whole scroll into their spellbook -- **between games o
 - Copying is limited by the Scholar's [Actions](../06-vocations/sessions-and-actions.md) and by **materials**: higher-tier spells need rarer ingredients.
 - **Master copies are worth a lot** to Scholars. As long as one whole scroll of a spell survives, the spell isn't extinct.
 
-> [!note] Proposed
-> - Copying costs Actions by tier: Novice 1, Adept 4, Expert 7 — which also means only a level 7 Scholar can copy an Expert scroll.
-> - Ingredient rarity follows tier: Novice copies need Mundane Reagents, Adept Uncommon or Scarce, Expert Scarce or Fabled. Fabled only comes from field tags and quests, so the best spells depend on someone exploring.
+| Scroll | Materials | Actions |
+|---|---|---|
+| Novice | Vellum, Ink | 1 |
+| Adept | Vellum, Ink, an Uncommon Reagent of any kind | 4 |
+| Expert | Vellum, Ink, a Scarce Reagent of any kind | 7 |
+
+You can't spend more Actions than your level, so only a level 7 Scholar can copy an Expert scroll.
 
 ## Where scrolls turn up
 

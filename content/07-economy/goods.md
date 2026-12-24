@@ -26,11 +26,11 @@ Products other professions need to make things.
 | Dye | Tailor | Reagent (Plant) | Tailor, Artist |
 | Ink | Scholar | Reagent (Animal or Plant) | Scholar |
 | Vellum | Scholar | Hide, Reagent (Mineral) | Scholar |
-| Leather | Tailor | Hide | Tailor, Smith |
+| Leather | Tailor | Hide | Tailor |
 | Cloth | Tailor | Fiber | Tailor, Doctor |
 | Reinforced Leather | Tailor | 2 Leather | Tailor, Smith — armor and shields |
 | Reinforced Cloth | Tailor | 2 Cloth | Tailor, Smith — armor |
-| Fine Leather | Tailor | Leather, Dye | Artist |
+| Fine Leather | Tailor | Leather, Dye | Tailor, Artist |
 | Fine Cloth | Tailor | Cloth, Dye | Artist |
 | Steel | Smith | Ore | Smith |
 | Runesteel | Smith | Fabled Gem, Steel | Smith |
@@ -48,14 +48,15 @@ Products other professions need to make things.
 | Shield | Smith | Lumber, Reinforced Leather | Combat |
 | Steel Shield | Smith | Steel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather |
 | Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather; can't be Shattered |
-| Key | Smith | Ore | Anyone — opens one lock, ever |
 | Spellbook (Novice, Adept, Expert) | Scholar | Vellum, Ink | Mages |
+| Arcane Lock (with its Key), Arcane Key | Scholar | Vellum, Ink *(proposed)* | Anyone — seals a container, opened only in the Ledger. See [Scholar](../06-vocations/scholar.md#arcane-lock-and-key) |
 | Fetish | Artist | Hide, Uncommon Gem *(proposed)* | Mages — worn; Bolt without a spellbook in hand |
 | Holy Symbol | Artist | Mundane Bullion, Lumber *(proposed)* | Anointed — needed to use a god's gifts |
 | Tools | Artist | Ore, Lumber | Guile — needed to pick locks |
-| Jewelry | Artist | Bullion, Gem | Spy — pays for Bribes |
+| Jewelry | Artist | Uncommon Bullion, Uncommon Gem | Spy — pays for Bribes |
 | Regalia (Mundane–Fabled) | Artist | Fine Cloth, Bullion of that grade | Entertainer — sets Patron chance |
-| Costumes | Artist | Fine Cloth, Gem | Entertainer — Patron gifts 25% bigger |
+| Costumes | Artist | Fine Cloth, Uncommon Gem | Entertainer — Patron gifts 25% bigger |
+| Instruments | Artist | Lumber, Uncommon Bullion | Entertainer — +1 coin per Action on tips |
 
 ## Consumables
 
@@ -64,11 +65,11 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Good | Made by | From | Used by |
 |---|---|---|---|
 | Antitoxin | Doctor | Uncommon Reagent (Plant) | Anyone — Remedy Blight |
+| Assassin's Poison | Spy | Scarce ILLEGAL Reagent (Plant), Scarce Reagent (Animal) | Anyone, on a weapon — one Death Blow with no count. ILLEGAL |
 | Bandage | Doctor | Cloth | Anyone — Remedy Bleeding: back up to 1 Grit, only on someone who is Bleeding |
 | Healing Potion[1-9] | Alchemist | 2 Reagent (Plant), graded by strength — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Vocation Heal 1–9 |
 | Potion of Fortitude[1-7] | Alchemist | Reagent (Animal), Reagent (Plant), graded by strength | Anyone, on themselves — +1–7 Grit until a Breather |
 | Healing Salve[1-9] | Doctor | Reagent (Plant), Cloth | Anyone, on someone else — Vocation Heal 1–9 |
-| Instrument | Artist | Lumber, Bullion | Entertainer — +1 coin per Action on tips |
 | Magicwash | Alchemist | Gem, Reagent (Mineral) | On Arms — until a Breather |
 | Meals | Cook | 1 Foodstuff → 2, 3 or 4 Meals (1, 2 or 3 Actions); or 1 Meal from 2 Ore, 2 Fiber, 2 Hide or 2 Lumber — see [Cook](../06-vocations/cook.md) | Everyone — one between every game |
 | Oil of Sharpness[2/3/5] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — one hit |
@@ -76,8 +77,9 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | Anyone, on their Arms — highly illegal |
 | Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | Anyone, on themselves — Resists Death once, or until a Breather. ILLEGAL |
 | Potion of Resist…[1-3] | Alchemist | A key and a base, by effect — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Resists that many times, or until a Breather |
-| Scroll (Novice, Adept, Expert) | Scholar | Vellum, Ink — plus a scroll of that spell to copy from | Anyone Literate |
+| Scroll (Novice, Adept, Expert) | Scholar | Vellum, Ink (Adept: and an Uncommon Reagent; Expert: a Scarce one) — plus a scroll of that spell to copy from | Anyone Literate |
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | On Arms — until a Breather |
+| Skeleton Key (Novice, Adept, Expert) | Smith | Steel, ILLEGAL material | Anyone — shows the combination of any lock, 1 / 2 / 3 times. ILLEGAL |
 | Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone — Remedy Stun |
 | Splint | Doctor | Lumber, Cloth | Anyone, on someone else — Remedy Maim |
 
@@ -96,7 +98,7 @@ Using something up is **physical**, and then the item is **junk**: throw it away
 
 - **Scroll:** tear it in half.
 - **Potion or salve:** it comes in a small plastic vial. Crush the vial.
-- **Anything else** used up in one go — poison, an oil, a bandage: tear its tag.
+- **Anything else** used up in one go — poison, an oil, a bandage: tear its tag. A Skeleton Key's tag is torn after its last use.
 
 Expired goods are junk too.
 
@@ -104,7 +106,7 @@ Expired goods are junk too.
 
 | Type | Who makes it | How it's used |
 |---|---|---|
-| **Salve** | Doctors | Applied to you by **someone else — never yourself**. Works on the Incapacitated |
+| **Salve** | Doctors | Applied to you by **someone else — never yourself**. Always instant. Works on the Incapacitated |
 | **Potion** | Alchemists | **Drunk** by the person it affects. Can't be slipped into a drink, or given to someone Incapacitated |
 
 The salve rule stops "I fell on my salve, it broke, I'm healed, now I'll play dead." Salves are for helping people who can't help themselves; potions are for looking after yourself.
@@ -117,7 +119,7 @@ Doctors and their salves treat *other people*; potions are drunk by *anyone, on 
 
 Every profession but the Merchant has one thing it can make that the State won't allow. Each needs an **ILLEGAL material**, and can only change hands in person or on the [Black Market](black-market.md). Merchants work within the State's rules, so they have none.
 
-**Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the Referees: a good is ILLEGAL because of what's in it. The Tainted Meal gets the same Quality from how it's made, and keeps it hidden.
+**Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the Referees: a good is ILLEGAL because of what's in it. The Tainted Meal gets the same Mark from how it's made, and keeps it hidden.
 
 | Good | Made by | What it does |
 |---|---|---|
@@ -126,7 +128,8 @@ Every profession but the Merchant has one thing it can make that the State won't
 | Potion of Resist Death | [Alchemist](../06-vocations/alchemist.md#resist-death) | Death doesn't kill you until a Breather |
 | Poisoned Chalice | [Entertainer](../06-vocations/entertainer.md#poisoned-chalice) | Poison a Patron and inherit their gift (an action, not a good) |
 | Poison | [Spy](../06-vocations/spy.md#making-poison) | Your hits call Blight until a Breather |
-| Skeleton Key | [Smith](../06-vocations/smith.md#illegal) | Shows part or all of any one lock's combination |
+| Assassin's Poison | [Spy](../06-vocations/spy.md#making-poison) | One Death Blow with no count |
+| Skeleton Key | [Smith](../06-vocations/smith.md#illegal) | Shows you the combination of any lock. Works 1 / 2 / 3 times |
 | Smuggler's Coat | [Tailor](../06-vocations/tailor.md#illegal) | Keep 3 ILLEGAL tags when looted |
 | Tainted Meal | [Cook](../06-vocations/cook.md#sumbits) | A Meal from nothing. Nobody can tell it's tainted; whoever eats it has a 25% chance of 2 fewer Actions next Session |
 | Forbidden Scroll | [Scholar](../06-vocations/scholar.md#illegal) | A banned spell |

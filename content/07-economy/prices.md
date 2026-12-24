@@ -41,7 +41,7 @@ Inputs are Mundane unless the table says otherwise.
 | Good | Made by | From | Actions | Value | Treasury Buy | Treasury Sell |
 |---|---|---|---|---|---|---|
 | Dye | Tailor | Reagent (Plant) | 1 | 4 | 4 | 2 |
-| Ink | Scholar | Reagent (Animal) | 1 | 4 | 4 | 2 |
+| Ink | Scholar | Reagent (Plant or Animal) | 1 | 4 | 4 | 2 |
 | Vellum | Scholar | Hide, Reagent (Mineral) | 1 | 6 | 6 | 4 |
 | Leather | Tailor | Hide | 1 | 4 | 4 | 2 |
 | Cloth | Tailor | Fiber | 1 | 4 | 4 | 2 |
@@ -71,7 +71,6 @@ Inputs are Mundane unless the table says otherwise.
 | Shield | Smith | Lumber, Reinforced Leather | 1 | 14 | 14 | 8 |
 | Steel Shield | Smith | Steel, Lumber, Reinforced Leather | 3 | 22 | 22 | 13 |
 | Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | 4 | 55 | — | 33 |
-| Key | Smith | Ore | 1 | 4 | 4 | 2 |
 | Bandage | Doctor | Cloth | 1 | 6 | 6 | 4 |
 | Meal ¹ | Cook | Foodstuff | 1–3 | 2 | 2 | 1 |
 | Stone Soup, Rope Noodles, Shoeleather Pie, Peppermint Bark | Cook | 2 Ore, Fiber, Hide or Lumber | 1 | 6 | — | — |
@@ -99,18 +98,20 @@ Inputs are Mundane unless the table says otherwise.
 | Healing Salve[4-6] | Doctor | Uncommon Reagent (Plant), Cloth | 4–6 | 17–21 | 17–21 | 10–13 |
 | Healing Salve[7-9] | Doctor | Scarce Reagent (Plant), Cloth | 7–9 | 28–32 | 28–32 | 17–19 |
 | Scroll (Novice) | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
-| Scroll (Adept) | Scholar | Vellum, Ink | 4 | 18 | 18 | 11 |
-| Scroll (Expert) | Scholar | Vellum, Ink | 7 | 24 | 24 | 14 |
+| Scroll (Adept) | Scholar | Vellum, Ink, Uncommon Reagent | 4 | 23 | 23 | 14 |
+| Scroll (Expert) | Scholar | Vellum, Ink, Scarce Reagent | 7 | 34 | 34 | 20 |
 | Spellbook (Novice) | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
 | Spellbook (Adept) | Scholar | Vellum, Ink | 4 | 18 | 18 | 11 |
 | Spellbook (Expert) | Scholar | Vellum, Ink | 7 | 24 | 24 | 14 |
+| Arcane Lock, with its Key *(proposed)* | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
+| Arcane Key, extra *(proposed)* | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
 | Jewelry | Artist | Uncommon Bullion, Uncommon Gem | 2 | 14 | 14 | 8 |
 | Regalia (Mundane) | Artist | Fine Cloth, Mundane Bullion | 3 | 18 | 18 | 11 |
 | Regalia (Uncommon) | Artist | Fine Cloth, Uncommon Bullion | 3 | 21 | 21 | 13 |
 | Regalia (Scarce) | Artist | Fine Cloth, Scarce Bullion | 3 | 26 | 26 | 16 |
 | Regalia (Fabled) | Artist | Fine Cloth, Fabled Bullion | 3 | 41 | — | 25 |
 | Instruments | Artist | Lumber, Uncommon Bullion | 3 | 13 | 13 | 8 |
-| Fetish *(proposed)* | Artist | Hide, Uncommon Gem | 1 | 8 | 8 | 5 |
+| Fetish *(proposed)* | Artist | Hide, Uncommon Gem | 2 | 11 | 11 | 7 |
 | Holy Symbol *(proposed)* | Artist | Mundane Bullion, Lumber | 1 | 6 | 6 | 4 |
 | Tools | Artist | Ore, Lumber | 1 | 6 | 6 | 4 |
 | Costumes | Artist | Fine Cloth, Uncommon Gem | 3 | 21 | 21 | 13 |
@@ -131,10 +132,11 @@ The Treasury never buys or sells these (though a Tainted Meal can slip through, 
 | Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | 7 | 43 |
 | Poisoned Chalice | Entertainer | ILLEGAL material (a Station action, not a good) | The Patron's cost | — |
 | Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | 2 / 3 / 5 | 10 / 12 / 16 |
+| Assassin's Poison | Spy | Scarce ILLEGAL Reagent (Plant), Scarce Reagent (Animal) | 7 | 36 |
 | Skeleton Key (Novice / Adept / Expert) | Smith | Steel, ILLEGAL material | 1 / 4 / 7 | 10 / 16 / 22 |
 | Smuggler's Coat | Tailor | Fine Leather, Reinforced Cloth, ILLEGAL material | 3 | 30 |
 | Tainted Meal (Sum'bits) | Cook | Nothing | 1 | 2 — sells as a Meal, since nobody can tell |
-| Forbidden Scroll (Novice / Adept / Expert) | Scholar | Vellum, Ink, ILLEGAL material | 1 / 4 / 7 | 16 / 22 / 28 |
+| Forbidden Scroll (Novice / Adept / Expert) | Scholar | Vellum, Ink, ILLEGAL material; Adept adds an Uncommon Reagent, Expert a Scarce one | 1 / 4 / 7 | 16 / 27 / 38 |
 | Poisoner's Ring | Artist | Jewelry, ILLEGAL material | 3 | 24 |
 
 ## Using better materials

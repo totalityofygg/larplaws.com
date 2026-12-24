@@ -7,7 +7,7 @@ status: draft
 
 # Entertainer
 
-Entertainers **perform**. They make nothing that lasts — that's the Artist — but every Entertainer who plays an event raises the game's [Culture](artist.md#culture), and the higher the Culture, the better they're paid.
+Entertainers **perform**. They make nothing that lasts -- that's the [Artist](artist.md) -- but every Entertainer who plays an event raises the game's [Culture](artist.md#culture), and the higher the Culture, the better they're paid.
 
 Entertainers have two things they can do.
 
@@ -20,9 +20,9 @@ Entertainers have two things they can do.
 | Poisoned Chalice (ILLEGAL) | The Patron's cost, plus an ILLEGAL material |
 | Care Package (send coin) | 1 |
 
-## Performing with
+## Performance
 
-Each Session, an Entertainer **performs with one luxury good** from their Ledger, made by an [Artist](artist.md#fine-goods). Choose before you spend your Actions:
+Each Session, an Entertainer can **perform with one luxury good** from their Ledger, made by an [Artist](artist.md#fine-goods). Choose before you spend your Actions:
 
 | Good | What it does |
 |---|---|
@@ -50,9 +50,9 @@ Spend Actions on tips: **each Action earns 2 coins, plus the game's [Culture tie
 
 Each Session, the Treasury posts a **Patron board**, like the Commission board. Patrons are wealthy NPCs, chosen at random; the higher the Culture, the more of them there are, and Referees can add more at any time.
 
-**Each Patron has a cost in Actions** — at least 1 — and **a gift**: goods (never coin) for the Entertainer who wins them over. The bigger the Patron, the more Actions it takes and the better the gift. You can only try for a Patron whose cost you can pay.
+**Each Patron has a cost in Actions** -- at least 1 -- and **a gift**: goods (never coin) for the Entertainer who wins them over. The bigger the Patron, the more Actions it takes and the better the gift. You can only try for a Patron whose cost you can pay.
 
-**Once per Session**, pick a Patron from the board — first come, first served — spend its Actions, and roll. Your chance depends on the **Regalia** you're performing with:
+**Once per Session**, pick a Patron from the board, spend its Actions, and roll. First come, first served. Your chance depends on the **Regalia** you're performing with:
 
 | Regalia | Chance |
 |---|---|
@@ -66,7 +66,7 @@ Each Session, the Treasury posts a **Patron board**, like the Commission board. 
 
 *Example:* performing with Uncommon Regalia, with 18 players in my address book, my chance is 50% + 18% = **68%**.
 
-Win, and the gift is yours — **25% more** if you're performing with a Costume (the Referee adds the extra goods). Lose, and the Actions are spent anyway.
+Win, and the gift is yours -- **25% more** if you're performing with a Costume (the Referee adds the extra goods). Lose, and the Actions are spent anyway.
 
 **Patrons come back.** They cycle through the game and may show up on the board again. If you've won a particular Patron before, you get **+10%** on your chance with them, each time you've had them.
 
@@ -78,19 +78,19 @@ A Patron's gift should be worth about **8 coins for every Action** it costs:
 |---|---|---|
 | 1 Action | 8 | 3 Meals and a Hide |
 | 4 Actions | 32 | A Steel Shield and some Vellum |
-| 10 Actions | 80 | A Magic Weapon and a suit of Heavy Armor |
+| 9 Actions | 72 | A Magic Weapon and a suit of Light Armor[3] |
 
-That makes a Patron a good bet with decent Regalia — at 50%, each Action is worth about 4 coins, twice what an Action makes elsewhere — and a poor one without it. The gifts are goods the Referee adds to the game, so they cost the Treasury no coin.
+That makes a Patron a good bet with decent Regalia -- at 50%, each Action is worth about 4 coins, twice what an Action makes elsewhere -- and a poor one without it. The gifts are goods the Referee adds to the game, so they cost the Treasury no coin.
 
 ## In game
 
 Once per Session each, depending on your tier:
 
-| Tier | Call | What it does |
-|---|---|---|
-| Novice | "Voice Vocation Remedy Sleep" | Wakes everyone who hears you |
-| Adept | "Voice Vocation Remedy Silence" | Everyone who hears you can speak and cast again |
-| Expert | "Voice Vocation Remedy Slow" | Everyone who hears you can move freely again |
+| Tier   | Call                                    | What it does                                    |
+| ------ | --------------------------------------- | ----------------------------------------------- |
+| Novice | "Voice to all: Vocation Remedy Sleep"   | Wakes everyone who hears you                    |
+| Adept  | "Voice to all: Vocation Remedy Silence" | Everyone who hears you can speak and cast again |
+| Expert | "Voice to all: Vocation Remedy Slow"    | Everyone who hears you can move freely again    |
 
 Like any Voice call, it doesn't affect you. It's a **Vocation** call, so it can't be Resisted.
 
@@ -116,4 +116,4 @@ Then roll:
 
 A [Poisoner's Ring](artist.md#poisoners-ring) shifts the odds in your favor.
 
-You can target a Patron you know a rival Entertainer depends on — but you'd need to have learned that in game.
+You can target a Patron you know a rival Entertainer depends on -- but you'd need to have learned that in game.

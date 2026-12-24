@@ -72,12 +72,12 @@ Locks in LAWS are real **4-number combination locks** with a QR code on the back
 *Example:* the combination is 7-2-3-6. With Locks[1] you see **7**, and still have to work through the other three dials.
 
 > [!note] Without Vocations
-> No app, so no scanning. Each lock comes with sealed cards marked "first 1", "first 2" and "first 3"; open the cards up to your Locks level. Keys simply come with the combination written on them. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
+> No app, so no scanning. Each lock comes with sealed cards marked "first 1", "first 2", "first 3" and "all 4"; open the cards up to your Locks level. A Skeleton Key opens the "all 4" card: mark off one use on its tag. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
 
 
-### Keys
+### Skeleton Keys
 
-A **key** is a physical key with a QR code on a string. Anyone can use one: scan the lock, then scan the key. The app gives you the combination — and **ties that key to that lock forever**. It will never open anything else. Keys are made by Smiths.
+A **Skeleton Key** fits any lock, and anyone can use one: scan the lock, then scan the key's tag, and the app shows you the combination. It works 1, 2 or 3 times, depending on how it was made, and then it's worthless. Smiths make them, and they're ILLEGAL. See [Smith](../06-vocations/smith.md#skeleton-key).
 
 ## Poison
 

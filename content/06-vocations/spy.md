@@ -4,33 +4,33 @@ section: Vocations
 order: 12
 status: draft
 ---
-
 # Spy
 
 Spies are the **black marketeers** of the game. They see more of the game than anyone else, deal in what's illegal, and work against people behind the scenes. Most of what a Spy does is limited to the people in their **address book**. The Black Market is the exception: it's open to everyone.
 
 ## At a glance
 
-| Action | Cost | What it does |
-|---|---|---|
-| **Make Poison** | 2, 3 or 5 Actions | Poison[2/3/5], from an ILLEGAL Reagent (Plant) and a Reagent (Animal) |
-| **Make Assassin's Poison** *(proposed)* | 7 Actions | One Death Blow without the count, from an ILLEGAL Reagent (Plant) and a Scarce Reagent (Animal) |
-| **Create Fence** | 1 Action | Put a Fence on the [Black Market](../07-economy/black-market.md#fences) |
-| **Bribe** | 1–4 Actions or Jewelry | Add a Bribe to a Drop on one of your Fences: 1 Action or 1 Jewelry per level |
-| **Wear Fence** | — | Act as one of your Fences: buy from Storefronts, or trade in an Exchange |
-| **Gambit** | 0, 2 or 4 Actions | Add a Gambit to a Drop on one of your Fences |
-| **Inspect Exchange** | 1 Action | See what was in one of a contact's settled Exchanges |
-| **Inspect Drop** | 3 Actions | See everything in a Drop, including what was paid — never who |
-| **Read Research** | 1 Action | See the question in a contact's Research Project — never the answer |
-| **Misinform** | 1 or more Actions | Add Difficulty to a contact's Research Project |
-| **Stall** | 4 Actions | Make one of a contact's open Exchanges lapse |
-| **Care Package** | 1 Action | Send coin to someone in your address book |
+| Action                     | Cost                   | What it does                                                                                    |
+| -------------------------- | ---------------------- | ----------------------------------------------------------------------------------------------- |
+| **Make Poison**            | 2, 3 or 5 Actions      | Poison[2/3/5], from an ILLEGAL Reagent (Plant) and a Reagent (Animal)                           |
+| **Make Assassin's Poison** | 7 Actions              | One Death Blow without the count, from a Scarce ILLEGAL Reagent (Plant) and a Scarce Reagent (Animal) |
+| **Create Fence**           | 1 Action               | Put a Fence on the [Black Market](../07-economy/black-market.md#fences)                         |
+| **Bribe**                  | 1–4 Actions or Jewelry | Add a Bribe to a Drop on one of your Fences: 1 Action or 1 Jewelry per level                    |
+| **Disguise**               | —                      | Act as one of your Fences: buy from Storefronts, or trade in an Exchange                        |
+| **Gambit**                 | 0, 2 or 4 Actions      | Add a Gambit to a Drop on one of your Fences                                                    |
+| **Inspect Exchange**       | 1 Action               | See what was in one of a contact's settled Exchanges                                            |
+| **Inspect Drop**           | 3 Actions              | See everything in a Drop, including what was paid, but never who                                |
+| **Assess Bank**            | 1 Action               | See how much coin is in the [Bank's vault](../07-economy/coin-and-the-bank.md#the-vault) right now, and how much is out in the wild |
+| **Read Research**          | 1 Action               | See the question in a contact's Research Project, but never the answer                          |
+| **Misinform**              | 1 or more Actions      | Add Difficulty to a contact's Research Project                                                  |
+| **Stall**                  | 4 Actions              | Make one of a contact's open Exchanges lapse                                                    |
+| **Care Package**           | 1 Action               | Send coin to someone in your address book                                                       |
 
 You can only Inspect an Exchange **once it's settled**, and any number of Spies can Inspect the same one. Since ILLEGAL goods can't go through an Exchange, Inspecting mostly tells you who's trading what: useful intel, not evidence.
 
 ## Cover
 
-When you create a Spy, you also choose a **cover profession** — the profession everyone else sees. To the rest of the game, you're a Tailor, or a Cook, or a Scholar.
+When you create a Spy, you also choose a **cover profession** -- the profession everyone else sees. To the rest of the game, you're a Tailor, or a Cook, or a Scholar.
 
 You get **none of your cover's abilities**. If someone asks your "Tailor" for Cloth, you'll have to buy it from someone else and pass it off as your own. Keeping your cover is part of the game.
 
@@ -43,20 +43,20 @@ You get **none of your cover's abilities**. If someone asks your "Tailor" for Cl
 
 Spies get screens nobody else has. Page through your address book, and for each person you can see:
 
-| | What you see | To learn more |
-|---|---|---|
-| **Profession** | Their profession — or their cover, if they're a Spy | — |
-| **Transactions** | That they traded with someone, and who — or **?** if that person isn't in your address book | **Inspect** the Exchange: 1 Action |
-| **Storefront** | Everything they've put up for sale, and everything they've bought on the open market | — |
-| **Research** | Whether they've opened a Research Project | 1 Action to see the **question** — never the answer |
+|                  | What you see                                                                                         | To learn more                                          |
+| ---------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| **Profession**   | Their profession (or their cover, if they're a Spy)                                                  | —                                                      |
+| **Transactions** | That they traded with someone, and who.  Will show a **?** if that person isn't in your address book | **Inspect** the Exchange: 1 Action                     |
+| **Storefront**   | Everything they've put up for sale, and everything they've bought on the open market                 | —                                                      |
+| **Research**     | Whether they've opened a Research Project                                                            | 1 Action to see the **question**, but never the answer |
 
 And, separately:
 
-- **Identified items** — every item in the game that's been unlocked, with the Referee's description of it, but not what it does.
+- **Identified items**: every item in the game that's been unlocked, with the Referee's description of it, but not what it does.
 
-So a careful Spy buys their poison ingredients through Exchanges rather than Storefronts, where anyone could see.
+A careful Spy buys the legal half of a poison, the Reagent (Animal), through an Exchange rather than a Storefront, where any Spy could see it. The ILLEGAL half can only come hand to hand or from the Black Market.
 
-*Example:* I'm a Spy. At an event I scan Alice's sheet. Later, I open Alice in my address book and see **six transactions between Alice and ?**. I pick one and Inspect it: Alice has been buying Nightshade from someone I don't know.
+*Example:* I'm a Spy. At an event I scan Alice's sheet. Later, I open Alice in my address book and see **six transactions between Alice and ?**. I pick one and Inspect it: Alice has been buying a lot of Rabbit Foot from someone I don't know. That's perfectly legal, but it's also half of a poison.
 
 Inspecting shows **what** was traded, not who the unknown party was. To learn that, you'll need them in your address book too.
 
@@ -66,27 +66,25 @@ Spies run the Black Market: they create the **Fences** everyone else trades thro
 
 ## Making poison
 
-Poison is illegal, so no Alchemist will risk making it: **Spies make Poison[2/3/5]**, from an **ILLEGAL Reagent (Plant)** and a Reagent (Animal) — see [ILLEGAL materials](../07-economy/raw-materials.md#illegal-materials). It can only be sold hand to hand or on the Black Market.
+Poison is illegal, so no Alchemist will risk making it: **Spies make Poison[2/3/5]**, from an **ILLEGAL Reagent (Plant)** and a Reagent (Animal) -- see [ILLEGAL materials](../07-economy/raw-materials.md#illegal-materials). It can only be sold hand to hand or on the Black Market.
 
-Poison isn't the only ILLEGAL good: every profession but the Merchant has one, and each needs an ILLEGAL material. See [ILLEGAL goods](../07-economy/goods.md#illegal-goods).
+Poison is **powerful**. Coat your Arms, and every hit that lands calls Blight 2, 3 or 5  **until you take a Breather**, making them exceptionally deadly.
 
-Poison is **powerful**. Coat your Arms, and every hit that lands calls Blight 2, 3 or 5 — **until you take a Breather**. That's why it's so illegal to own.
-
-**Assassin's Poison** is worse. Coat a weapon, touch it to an **Incapacitated** character, and say "**Blight Death**" — a [Death Blow](../01-the-basics/grit-and-protection.md#the-death-blow) with no count. **One use**, and it can still be Resisted. *(Recipe and cost proposed.)*
+**Assassin's Poison** is the most dangerous. Coat a weapon, touch it to an **Incapacitated** character, and say "**Blight Death**" (a [Death Blow](../01-the-basics/grit-and-protection.md#the-death-blow) with no count). **One use**, and it can still be Resisted. 
 
 ## In game
 
-A Spy's in-game abilities are ones **nobody can see** — nothing that would give you away. They unlock by tier:
+A Spy's in-game abilities are ones **nobody can see** 
 
 | Tier   | Ability           | What it does                                                                                                                                                |
 | ------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Novice | **Poker Face**    | When someone calls **Sense Illegal** on you, you can lie about the answer — the pat-down finds nothing. As often as you like                                |
+| Novice | **Poker Face**    | When someone calls **Sense Illegal** on you, you can lie about the answer, and the pat-down finds nothing. As often as you like                             |
 | Adept  | **Hidden Pocket** | When you're looted, keep back up to **3 ILLEGAL** tags. The searcher only takes what you hand over                                                          |
 | Expert | **Read the Mark** | When you swap contacts with someone, you can later check your phone to see what they're probably carrying: what they withdrew from their Ledger at check-in |
 
 ## Sabotage
 
-Spies can work against people quietly. Every sabotage tells its victim that *something* happened — never who.
+Spies can work against people quietly. Every sabotage tells its victim that *something* happened, but never who caused it.
 
 ### Misinform
 

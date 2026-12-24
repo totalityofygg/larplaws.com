@@ -15,7 +15,7 @@ Legal and ILLEGAL goods can both go through it.
 
 Some goods are **ILLEGAL**. **Anything made with an ILLEGAL ingredient is immediately ILLEGAL**: it carries the Mark [Illegal](../02-characters/marks.md#illegal), and passes it on to anything made from it in turn. Nobody marks goods ILLEGAL by hand, not even the Referees: a good is ILLEGAL because of what's in it. It starts with the [ILLEGAL materials](raw-materials.md#illegal-materials) producers gather, and carries through into everything made from them. Every profession but the Merchant has an ILLEGAL good it can make — see [ILLEGAL goods](goods.md#illegal-goods).
 
-The Cook's [Tainted Meal](../06-vocations/cook.md#sumbits) gets the Illegal Quality from how it's made, and it's hidden: nobody can tell.
+The Cook's [Tainted Meal](../06-vocations/cook.md#sumbits) gets Mark: Illegal from how it's made, and it's hidden: nobody can tell.
 
 **ILLEGAL goods can never go through the Marketplace.** They can't go in a Storefront or to the Treasury, and if you put one in an Exchange and try to ship it, **the State seizes it — every time** — and the Referees are told.
 

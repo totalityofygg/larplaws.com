@@ -52,7 +52,7 @@ Mules will have their own, smaller set of actions -- *to come*.
 
 A Mule gains levels the way any character does: by "playing" events. You pay the game's **Mule fee** for each event your Mule attends off screen. A Mule that never attends stays at level 1, with 1 [Action](sessions-and-actions.md) a Session.
 
-**Mules don't get Lots.** Levellng only gives a Mule more Actions: its level is its Actions each Session, like anyone else's.
+**Mules don't get Lots.** Leveling only gives a Mule more Actions: its level is its Actions each Session, like anyone else's.
 
 *Example:* your game costs $50 an event. The Mule fee is $10. Paying $10 for your Mule at an event counts as that Mule attending.
 

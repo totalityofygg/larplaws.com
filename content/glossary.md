@@ -29,6 +29,8 @@ status: draft
 
 **Assassin's Poison** — an ILLEGAL Spy poison: coat a weapon, touch an Incapacitated character, and say "Blight Death". A Death Blow with no count. One use.
 
+**Assess Bank** — a Spy's 1-Action look at how much coin is in the Bank's vault, and how much is out in the wild.
+
 **Authority, The** — the central figure of religion, and the creator of Mortals. No one can worship it: to try is the worst of sins.
 
 **Avert** — an Effect: ignore one attack of any kind ("Boon Avert").
@@ -171,8 +173,6 @@ status: draft
 
 **Initiate** — a Mark: choose Faith Talents from your Small God's gifts.
 
-**Key** — a QR-tagged key that gives the full combination of the first lock it's scanned with, and only ever that lock.
-
 **Knockout** — an Effect: you fall down Incapacitated for a Long Count, insensate to the world. Someone can move you at a slow walk, or at a run with Mark: Strong.
 
 **Ledger** — your character's personal inventory in the app: all your coin and goods. Safe from theft.
@@ -225,7 +225,7 @@ status: draft
 
 **Precious material** — a raw material with grades: Gems, Bullion, Reagents.
 
-**Product** — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Regalia, Costumes and Instruments wear out.
+**Product** — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Armor Kits, Regalia, Costumes and Instruments wear out.
 
 **Profane** — a Referee-only Mark for monsters: Corruption heals you; Purity harms you.
 
@@ -249,7 +249,7 @@ status: draft
 
 **Runesteel** — a Smith's metal for Magic Weapons and Magic Shields, made from a Fabled Gem and Steel.
 
-**Salve** — a Doctor's preparation, applied by someone else, never yourself.
+**Salve** — a Doctor's preparation, applied by someone else, never yourself. Always instant.
 
 **Scarce** — the third rarity grade.
 
@@ -260,6 +260,8 @@ status: draft
 **Session** — Vocations only: from one game's start to the next game's start. Outside Vocations, the rules count in **events**.
 
 **Short Count** — a duration: a count of 10.
+
+**Skeleton Key** — an ILLEGAL Consumable made by a Smith: shows you the combination of any lock. Works 1, 2 or 3 times, then it's worthless.
 
 **Sleep** — an Effect: you fall down Asleep for a Long Count, until harmed or shaken awake.
 
