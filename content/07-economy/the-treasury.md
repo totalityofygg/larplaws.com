@@ -35,7 +35,7 @@ The **Treasury** holds all the coin that isn't in players' hands. The game puts 
 
 **For every 10% the Treasury is away from base, prices move 5%**, up to **±50%**. Buy and Sell prices always move in **opposite directions**, so a Treasury that's short of coin draws it back in instead of paying it out faster.
 
-*Example:* There are 30 players, so the game has put in 3,000 coins, and the base is 2,400. Players start with almost nothing, so the Treasury holds nearly all 3,000. That's 25% above base, so a new game opens with prices about 12% cheaper than normal: a 10-coin sword costs 9. Gatherers sell to the Treasury and coin flows out. Once players hold 1,400 coins, the Treasury is down to 1,600, a third below base, so it charges about **17% more** and pays about **17% less**. A sword it normally sells for 10 coins now costs 12, and it pays 5 for one instead of 6. Crafters do better selling to other players, coin flows back as people buy from the Treasury, and prices ease.
+>*Example:* There are 30 players, so the game has put in 3,000 coins, and the base is 2,400. Players start with almost nothing, so the Treasury holds nearly all 3,000. That's 25% above base, so a new game opens with prices about 12% cheaper than normal: a 10-coin sword costs 9. Gatherers sell to the Treasury and coin flows out. Once players hold 1,400 coins, the Treasury is down to 1,600, a third below base, so it charges about **17% more** and pays about **17% less**. A sword it normally sells for 10 coins now costs 12, and it pays 5 for one instead of 6. Crafters do better selling to other players, coin flows back as people buy from the Treasury, and prices ease.
 
 Player count alone barely moves prices: each new player brings both their 100 coins and their Actions, so the balance stays about the same.
 
@@ -52,7 +52,7 @@ What matters isn't how much of a good there is, but how long it would **last**:
 - Target cover is **2 Sessions**.
 - **For each Session above target, that good is 10% cheaper.** For each Session below, **10% dearer.** Up to **±50%**.
 
-*Example:* players use about 30 Meals a Session, and 150 are around — 5 Sessions of cover, 3 over target. Meals are **30% cheaper**, a hint for Cooks to ease off for a while. Let cover fall to 1 Session and Meals are 10% dearer: a hint for someone to cook.
+>*Example:* players use about 30 Meals a Session, and 150 are around — 5 Sessions of cover, 3 over target. Meals are **30% cheaper**, a hint for Cooks to ease off for a while. Let cover fall to 1 Session and Meals are 10% dearer: a hint for someone to cook.
 
 A new good with no history yet uses an estimate of 1 per player per Session (or whatever the Referee sets).
 
