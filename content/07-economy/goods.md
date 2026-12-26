@@ -87,7 +87,7 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 
 **Smiths make permanent items.** Lasting Marks on gear, like Silver or Magic weapons, come from Smiths. Alchemist washes last until your next Breather.
 
-**Luxury goods** each have one job. An Entertainer performs with one each Session: **Regalia** raises their Patron chance, an **Instrument** adds 1 coin per Action on tips, a **Costume** makes Patron gifts 25% bigger. **Jewelry** pays for a Spy's [Bribe](black-market.md#bribes-and-gambits): 1 Jewelry for each level, instead of an Action.
+**Luxury goods** each have one job. Each Session, an Entertainer performs with **Regalia**, which raises their Patron chance, or an **Instrument**, which adds 1 coin per Action on tips. A **Costume** can be worn along with either, and makes Patron gifts 25% bigger. **Jewelry** pays for a Spy's [Bribe](black-market.md#bribes-and-gambits): 1 Jewelry for each level, instead of an Action.
 
 ## In play
 

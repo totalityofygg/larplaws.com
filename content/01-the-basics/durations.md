@@ -34,7 +34,7 @@ status: draft
 
 ## Expiration dates win
 
-If a card or tag has an expiration date, it stops working on that date -- whatever duration word granted it. Meals, Armor Kits, Regalia, Costumes and Instruments have a [shelf life](../07-economy/goods.md#shelf-life).
+If a card or tag has an expiration date, it stops working on that date -- whatever duration word granted it. Armor Kits, Costumes, Instruments, Meals, Regalia and Satchels have a [shelf life](../07-economy/goods.md#shelf-life).
 
 ## The Bleed Count
 

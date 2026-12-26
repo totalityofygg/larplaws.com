@@ -29,7 +29,7 @@ Because the State picks at random, nobody can point it at a rival.
 
 ## What to charge
 
-Everyone can see the **average price of every good over the last 3 Sessions**, so you know roughly what things are worth. Merchants see the Treasury's current prices -- that's their edge. See [The Treasury](the-treasury.md).
+Everyone can see the **average price of every good over the last 3 Sessions**, so you know roughly what things are worth. Merchants see the Treasury's current prices, and pay 10% less -- that's their edge. See [The Treasury](the-treasury.md).
 
 ## Merchants' Storefronts
 

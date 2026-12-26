@@ -22,15 +22,15 @@ Entertainers have two things they can do.
 
 ## Performance
 
-Each Session, an Entertainer can **perform with one luxury good** from their Ledger, made by an [Artist](artist.md#fine-goods). Choose before you spend your Actions:
+Each Session, an Entertainer can **perform with Regalia or an Instrument, and wear a Costume as well**. They come from your Ledger, and an [Artist](artist.md#fine-goods) makes them. Choose before you spend your Actions:
 
 | Good | What it does |
 |---|---|
 | **Regalia** | Raises your chance of finding a Patron (see below). Wears out after 8 events: the patrons grow bored of it |
 | **Instrument** | **+1 coin per Action** on Collect Tip. Wears out after 8 events: bows break, strings snap, and drum heads puncture |
-| **Costume** | A Patron you win gives **25% more**. Wears out after 8 events |
+| **Costume** | A Patron you win gives **25% more**. Worn along with Regalia or an Instrument. Wears out after 8 events |
 
-Only one counts at a time. Without any, you have the base tips and a 15% Patron chance.
+Regalia and an Instrument don't work together: pick one. A Costume goes with either, but only one Costume counts. Without any of them, you have the base tips and a 15% Patron chance.
 
 ## Collect Tip
 
@@ -75,21 +75,21 @@ Each Session, the Treasury posts a **Patron board**, like the Commission board. 
 
 *Example:* performing with Uncommon Regalia, with 18 players in my address book, my chance is 50% + 18% = **68%**.
 
-Win, and the gift is yours -- **25% more** if you're performing with a Costume (the Referee adds the extra goods). Lose, and the Actions are spent anyway.
+Win, and the gift is yours -- **25% more** if you're wearing a Costume (the Referee adds the extra goods). Lose, and the Actions are spent anyway.
 
 **Patrons come back.** They cycle through the game and may show up on the board again. If you've won a particular Patron before, you get **+10%** on your chance with them, each time you've had them.
 
 ### Sizing a gift
 
-A Patron's gift should be worth about **8 coins for every Action** it costs:
+A Patron's gift should be worth about **5 coins for every Action** it costs:
 
 | Patron's cost | Gift worth about | For example |
 |---|---|---|
-| 1 Action | 8 | 3 Meals and a Hide |
-| 4 Actions | 32 | A Steel Shield and some Vellum |
-| 9 Actions | 72 | A Magic Weapon and a suit of Light Armor[3] |
+| 1 Action | 5 | An Uncommon Gem |
+| 4 Actions | 20 | A Shield and a Healing Potion[1] |
+| 9 Actions | 45 | A suit of Light Armor[3], a sword and an Antitoxin |
 
-That makes a Patron a good bet with decent Regalia -- at 50%, each Action is worth about 4 coins, twice what an Action makes elsewhere -- and a poor one without it. The gifts are goods the Referee adds to the game, so they cost the Treasury no coin.
+That makes a Patron a good bet with decent Regalia and plenty of friends -- at 75%, each Action is worth nearly 4 coins, almost twice what an Action makes elsewhere -- and a poor one without them. The gifts are goods the Referee adds to the game, so they cost the Treasury no coin.
 
 ## In game
 

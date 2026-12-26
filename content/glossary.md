@@ -215,7 +215,7 @@ status: draft
 
 **Paralyze** — an Effect: you fall down, conscious but unable to move or speak. Paralyzed always lasts only a Short Count.
 
-**Patron** — a wealthy NPC on the Patron board, with a cost in Actions. Win one with Find Patron (chance from your Regalia, +1% per real player in your address book, up to +25%), and they give you goods worth about 8 coins per Action.
+**Patron** — a wealthy NPC on the Patron board, with a cost in Actions. Win one with Find Patron (chance from your Regalia, +1% per real player in your address book, up to +25%), and they give you goods worth about 5 coins per Action.
 
 **Poison Bolt** — Sorcery, Novice: cast your spells and Bolt by Blight as well as Magic. Formerly *Blightbolt*.
 
@@ -317,7 +317,7 @@ status: draft
 
 **Touch** — a Delivery: a packet held against the target, never your hand. Can't be used in combat; if the target steps back or pulls away, it fails but isn't spent.
 
-**Treasury** — the economy outside the game: 100 coins × players. Merchants buy from and sell to it; how full it is sets every price.
+**Treasury** — the economy outside the game: 100 coins × players. Merchants buy from it at 10% off, and sell to it; how full it is sets every price.
 
 **Trickster** — a Mark: choose Guile Talents.
 

@@ -38,7 +38,7 @@ The Artist is also the profession that **buys from everyone**: a single Commissi
 | **Regalia** (Mundane, Uncommon, Scarce, Fabled) | Fine Cloth, Bullion of that grade | Entertainer -- the grade sets their chance of finding a Patron. Wears out after 8 events                               |
 | **Tools**                                       | Ore, Lumber                       | Guile -- needed to pick locks                                                                                          |
 
-Luxury goods each have one job. An Entertainer [performs with one](entertainer.md#performance) each Session: **Regalia** raises their chance of finding a Patron, an **Instrument** adds 1 coin per Action on tips, and a **Costume** makes a Patron's gift 25% bigger. **Jewelry** pays for a Spy's [Bribe](../07-economy/black-market.md#bribes-and-gambits): 1 Jewelry for each level, instead of an Action.
+Luxury goods each have one job. Each Session, an Entertainer [performs](entertainer.md#performance) with **Regalia**, which raises their chance of finding a Patron, or an **Instrument**, which adds 1 coin per Action on tips. They can wear a **Costume** along with either, which makes a Patron's gift 25% bigger. **Jewelry** pays for a Spy's [Bribe](../07-economy/black-market.md#bribes-and-gambits): 1 Jewelry for each level, instead of an Action.
 
 
 ## ILLEGAL

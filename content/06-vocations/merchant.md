@@ -44,10 +44,13 @@ A Merchant creates Exchanges and sets their price (default **2 coin**). Players 
 **Only Merchants** deal with the Treasury, and they can buy and sell as much as they like.
 
 - Every good has two prices: a **Buy** price (what the Treasury charges) and a **Sell** price (what it pays). See [The Treasury](../07-economy/the-treasury.md).
+- **You get a trade discount: the Treasury charges you 10% less than its Buy price.** Everyone else only sees the average price, so you can sell at what people expect to pay and still make a profit. Prices round to whole coins, so there's no discount on goods under 6 coins.
 - **One Action moves one Cargo Crate.** Pack as many goods as you want into a crate, and buy or sell the lot for 1 Action.
 - **Coin only**, both ways: you pay coin to buy, and get coin when you sell.
 
 So a Merchant can buy from the Treasury and resell to players, or buy from players and sell to the Treasury.
+
+*Example:* a suit of Light Armor[3] is 26 coins at the Treasury, but I pay 23. I buy four for 92 coins and one Action, and sell them at 26 each: 104 coins, and a profit of 12. With more coin and more customers, the same Action could move ten.
 
 ## Contracts
 

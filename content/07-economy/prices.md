@@ -13,7 +13,7 @@ Every price in LAWS is built from one number: **an Action is worth about 2 coins
 
 > **Value = the value of everything that goes in + 2 coins for every Action it takes to make.**
 
-- The Treasury's **Buy** price (what it charges) is the full **Value**.
+- The Treasury's **Buy** price (what it charges) is the full **Value**. Merchants pay **10% less**: see [Merchant](../06-vocations/merchant.md#the-treasury).
 - Its **Sell** price (what it pays) is about **60%** of Value, rounded, minimum 1.
 - Crafters selling to other players can charge anything; most will land between the two.
 

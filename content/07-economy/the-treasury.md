@@ -13,7 +13,9 @@ status: draft
 
 ## Buy and Sell prices
 
-Every good has a **Buy** price (what the Treasury charges a Merchant) and a lower **Sell** price (what the Treasury pays). The gap between them is what keeps Merchants from simply flipping goods with the Treasury.  The real money is in dealing with players.
+Every good has a **Buy** price (what the Treasury charges) and a lower **Sell** price (what the Treasury pays). The gap between them is what keeps Merchants from simply flipping goods with the Treasury.  The real money is in dealing with players.
+
+**Merchants get a trade discount:** they pay **10% less** than the Buy price. It's worked out last, after everything below, and rounded to whole coins.
 
 ## Who sees what
 
