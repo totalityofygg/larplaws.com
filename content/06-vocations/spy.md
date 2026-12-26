@@ -1,7 +1,7 @@
 ---
 title: Spy
 section: Vocations
-order: 12
+order: 13
 status: draft
 ---
 # Spy
@@ -38,9 +38,9 @@ You can only Inspect an Exchange **once it's settled**, and any number of Spies 
 
 ## Cover
 
-When you create a Spy, you also choose a **cover profession** -- the profession everyone else sees. To the rest of the game, you're a Tailor, or a Cook, or a Scholar.
+When you create a Spy, you also choose a **cover profession** -- the profession everyone else sees. To the rest of the game, you're an Outfitter, or a Cook, or a Scholar.
 
-You get **none of your cover's abilities**. If someone asks your "Tailor" for Cloth, you'll have to buy it from someone else and pass it off as your own. Keeping your cover is part of the game.
+You get **none of your cover's abilities**. If someone asks your "Outfitter" for Cloth, you'll have to buy it from someone else and pass it off as your own. Keeping your cover is part of the game.
 
 **Only another Spy can unmask you**, and it should be very hard.
 

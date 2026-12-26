@@ -40,14 +40,14 @@ Inputs are Mundane unless the table says otherwise.
 
 | Good | Made by | From | Actions | Value | Treasury Buy | Treasury Sell |
 |---|---|---|---|---|---|---|
-| Cloth | Tailor | Fiber | 1 | 4 | 4 | 2 |
-| Dye | Tailor | Reagent (Plant) | 1 | 4 | 4 | 2 |
-| Fine Cloth | Tailor | Cloth, Dye | 1 | 10 | 10 | 6 |
-| Fine Leather | Tailor | Leather, Dye | 1 | 10 | 10 | 6 |
+| Cloth | Outfitter | Fiber | 1 | 4 | 4 | 2 |
+| Dye | Outfitter | Reagent (Plant) | 1 | 4 | 4 | 2 |
+| Fine Cloth | Outfitter | Cloth, Dye | 1 | 10 | 10 | 6 |
+| Fine Leather | Outfitter | Leather, Dye | 1 | 10 | 10 | 6 |
 | Ink | Scholar | Reagent (Plant or Animal) | 1 | 4 | 4 | 2 |
-| Leather | Tailor | Hide | 1 | 4 | 4 | 2 |
-| Reinforced Cloth | Tailor | 2 Cloth | 1 | 10 | 10 | 6 |
-| Reinforced Leather | Tailor | 2 Leather | 1 | 10 | 10 | 6 |
+| Leather | Outfitter | Hide | 1 | 4 | 4 | 2 |
+| Reinforced Cloth | Outfitter | 2 Cloth | 1 | 10 | 10 | 6 |
+| Reinforced Leather | Outfitter | 2 Leather | 1 | 10 | 10 | 6 |
 | Runesteel | Smith | Fabled Gem, Steel | 3 | 35 | — | 21 |
 | Steel | Smith | Ore | 1 | 4 | 4 | 2 |
 | Vellum | Scholar | Hide, Reagent (Mineral) | 1 | 6 | 6 | 4 |
@@ -63,24 +63,24 @@ Inputs are Mundane unless the table says otherwise.
 | Armor Kit[2] | Smith | Ore, Hide | 5 | 14 | 14 | 8 |
 | Armor Kit[3] | Smith | Ore, Hide | 6 | 16 | 16 | 10 |
 | Arms | Smith | Steel, Lumber | 2 | 10 | 10 | 6 |
-| Bandage | Doctor | Cloth | 1 | 6 | 6 | 4 |
+| Bandage | Doctor | Fiber | 1 | 4 | 4 | 2 |
 | Costumes | Artist | Fine Cloth, Uncommon Gem | 3 | 21 | 21 | 13 |
 | Fetish *(proposed)* | Artist | Hide, Uncommon Gem | 2 | 11 | 11 | 7 |
 | Healing Potion[1-3] ¹ | Alchemist | Mundane + Mundane Reagent (Plant) | 1–3 | 6–10 | 6–10 | 4–6 |
 | Healing Potion[4-6] | Alchemist | Uncommon + Mundane Reagent (Plant) | 4–6 | 15–19 | 15–19 | 9–11 |
 | Healing Potion[7-9] | Alchemist | Scarce + Mundane Reagent (Plant) | 7–9 | 26–30 | 26–30 | 16–18 |
-| Healing Salve[1-3] | Doctor | Mundane Reagent (Plant), Cloth | 1–3 | 8–12 | 8–12 | 5–7 |
-| Healing Salve[4-6] | Doctor | Uncommon Reagent (Plant), Cloth | 4–6 | 17–21 | 17–21 | 10–13 |
-| Healing Salve[7-9] | Doctor | Scarce Reagent (Plant), Cloth | 7–9 | 28–32 | 28–32 | 17–19 |
+| Healing Salve[1-3] | Doctor | Mundane Reagent (Plant), Fiber | 1–3 | 6–10 | 6–10 | 4–6 |
+| Healing Salve[4-6] | Doctor | Uncommon Reagent (Plant), Fiber | 4–6 | 15–19 | 15–19 | 9–11 |
+| Healing Salve[7-9] | Doctor | Scarce Reagent (Plant), Fiber | 7–9 | 26–30 | 26–30 | 16–18 |
 | Heavy Armor[4] | Smith | Reinforced Leather, Reinforced Cloth, Steel | 4 | 32 | 32 | 19 |
 | Heavy Armor[5] | Smith | Reinforced Leather, Reinforced Cloth, 2 Steel | 5 | 38 | 38 | 23 |
 | Heavy Armor[6] | Smith | Reinforced Leather, Reinforced Cloth, 3 Steel | 6 | 44 | 44 | 26 |
 | Holy Symbol *(proposed)* | Artist | Mundane Bullion, Lumber | 1 | 6 | 6 | 4 |
 | Instruments | Artist | Lumber, Uncommon Bullion | 3 | 13 | 13 | 8 |
 | Jewelry | Artist | Uncommon Bullion, Uncommon Gem | 2 | 14 | 14 | 8 |
-| Light Armor[1] | Tailor | Leather, Cloth | 1 | 10 | 10 | 6 |
-| Light Armor[2] | Tailor | Reinforced Leather, Cloth | 2 | 18 | 18 | 11 |
-| Light Armor[3] | Tailor | Reinforced Leather, Reinforced Cloth | 3 | 26 | 26 | 16 |
+| Light Armor[1] | Outfitter | Leather, Cloth | 1 | 10 | 10 | 6 |
+| Light Armor[2] | Outfitter | Reinforced Leather, Cloth | 2 | 18 | 18 | 11 |
+| Light Armor[3] | Outfitter | Reinforced Leather, Reinforced Cloth | 3 | 26 | 26 | 16 |
 | Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | 4 | 55 | — | 33 |
 | Magic Weapon | Smith | Runesteel, Lumber | 4 | 45 | — | 27 |
 | Magicwash | Alchemist | Gem, Reagent (Mineral) | 2 | 8 | 8 | 5 |
@@ -102,6 +102,9 @@ Inputs are Mundane unless the table says otherwise.
 | Regalia (Uncommon) | Artist | Fine Cloth, Uncommon Bullion | 3 | 21 | 21 | 13 |
 | Regalia (Scarce) | Artist | Fine Cloth, Scarce Bullion | 3 | 26 | 26 | 16 |
 | Regalia (Fabled) | Artist | Fine Cloth, Fabled Bullion | 3 | 41 | — | 25 |
+| Satchel[1] | Outfitter | Leather, Cloth | 1 | 10 | 10 | 6 |
+| Satchel[2] | Outfitter | Reinforced Leather, Cloth | 4 | 22 | 22 | 13 |
+| Satchel[3] | Outfitter | Reinforced Leather, Reinforced Cloth | 7 | 34 | 34 | 20 |
 | Scroll (Novice) | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
 | Scroll (Adept) | Scholar | Vellum, Ink, Uncommon Reagent | 4 | 23 | 23 | 14 |
 | Scroll (Expert) | Scholar | Vellum, Ink, Scarce Reagent | 7 | 34 | 34 | 20 |
@@ -112,7 +115,7 @@ Inputs are Mundane unless the table says otherwise.
 | Spellbook (Novice) | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
 | Spellbook (Adept) | Scholar | Vellum, Ink | 4 | 18 | 18 | 11 |
 | Spellbook (Expert) | Scholar | Vellum, Ink | 7 | 24 | 24 | 14 |
-| Splint | Doctor | Lumber, Cloth | 1 | 8 | 8 | 5 |
+| Splint | Doctor | Lumber, Fiber | 1 | 6 | 6 | 4 |
 | Steel Shield | Smith | Steel, Lumber, Reinforced Leather | 3 | 22 | 22 | 13 |
 | Tools | Artist | Ore, Lumber | 1 | 6 | 6 | 4 |
 
@@ -136,7 +139,7 @@ The Treasury never buys or sells these (though a Tainted Meal can slip through, 
 | Poppy Tincture[2/3/5] | Doctor | ILLEGAL Reagent (Plant): Mundane / Mundane / Uncommon | 1 / 2 / 4 | 6 / 8 / 15 |
 | Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | 7 | 43 |
 | Skeleton Key (Novice / Adept / Expert) | Smith | Steel, ILLEGAL material | 1 / 4 / 7 | 10 / 16 / 22 |
-| Smuggler's Coat | Tailor | Fine Leather, Reinforced Cloth, ILLEGAL material | 3 | 30 |
+| Smuggler's Coat | Outfitter | Fine Leather, Reinforced Cloth, ILLEGAL material | 3 | 30 |
 | Tainted Meal (Sum'bits) | Cook | Nothing | 1 | 2 — sells as a Meal, since nobody can tell |
 
 ## Using better materials

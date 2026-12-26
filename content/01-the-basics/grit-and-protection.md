@@ -28,7 +28,7 @@ Protection is a **separate pool** of points, lost **before** Grit. It comes from
 
 ### Armor
 
-- An armor tag's number is both its **type** and the **Protection** it gives: Armor[4] (Chain) gives +4 Protection. Types 1–3 are **Light Armor**, made by Tailors; 4–6 are **Heavy Armor**, made by Smiths.
+- An armor tag's number is both its **type** and the **Protection** it gives: Armor[4] (Chain) gives +4 Protection. Types 1–3 are **Light Armor**, made by Outfitters; 4–6 are **Heavy Armor**, made by Smiths.
 - Protection **can't be healed -- only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md), up to 3 Protection. Going higher takes an [Armor Kit](#armor-kits).
 - To wear armor you need the appropriate Talent - **Armor[2/4/6]** under [Combat](../03-talents/combat.md), or **Armor[1-3]** under [Guile](../03-talents/guile.md), which covers light Armor only. Armor[2] lets you wear Hides or Leather; Armor[4] adds Hardened Leather and Chain.  You also need the appropriate **tag** to indicate you own the appropriate Armor.  Finally, the costume you wear in game must reflect the kind of Armor you're wearing -- identifiable at a glance from other players.
 

@@ -35,7 +35,7 @@ status: draft
 
 **Avert** — an Effect: ignore one attack of any kind ("Boon Avert").
 
-**Bank** — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, plus any Meals — and up to 5 coins) at check-in, and takes your deposits back into your Ledger at checkout. Its vault holds the physical coins.
+**Bank** — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, or more with a Satchel, plus any Meals — and up to 5 coins) at check-in, and takes your deposits back into your Ledger at checkout. Its vault holds the physical coins.
 
 **Beckon** — an Effect: take 10 steps toward the attacker.
 
@@ -77,7 +77,7 @@ status: draft
 
 **Commission** — an Artist's big work of art: many Actions and materials; the Treasury pays Value plus 25%.
 
-**Consumable** — a good made by a profession and used up when used: Meals, Potions, Bandages. Only Meals expire. You can withdraw up to 5 for a game, not counting Meals.
+**Consumable** — a good made by a profession and used up when used: Meals, Potions, Bandages. Only Meals expire. You can withdraw up to 5 for a game (up to 8 with a Satchel), not counting Meals.
 
 **Contract** — a Merchant's posted request for goods, at a set price.
 
@@ -133,7 +133,7 @@ status: draft
 
 **Fine** — a debt to the State on your Ledger (including petty fines, 25% for everyone each lockdown during a Crackdown). It takes your coin now and every coin that comes in, until it's paid.
 
-**Fine Leather / Cloth** — dyed Tailor goods for Artists.
+**Fine Leather / Cloth** — dyed Outfitter goods for Artists.
 
 **Fleet of Foot** — Guile: Resist Slow. Stackable.
 
@@ -211,6 +211,8 @@ status: draft
 
 **Novice** — the tier for levels 1–3, and the Mark you have then.
 
+**Outfitter** — the profession that makes Light Armor, Satchels, and the leather and cloth other crafters need.
+
 **Paralyze** — an Effect: you fall down, conscious but unable to move or speak. Paralyzed always lasts only a Short Count.
 
 **Patron** — a wealthy NPC on the Patron board, with a cost in Actions. Win one with Find Patron (chance from your Regalia, +1% per real player in your address book, up to +25%), and they give you goods worth about 8 coins per Action.
@@ -225,7 +227,7 @@ status: draft
 
 **Precious material** — a raw material with grades: Gems, Bullion, Reagents.
 
-**Product** — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Armor Kits, Regalia, Costumes and Instruments wear out.
+**Product** — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Armor Kits, Costumes, Instruments, Regalia and Satchels wear out.
 
 **Profane** — a Referee-only Mark for monsters: Corruption heals you; Purity harms you.
 
@@ -237,7 +239,7 @@ status: draft
 
 **Read the Mark** — Expert Spy: see what a contact withdrew at check-in.
 
-**Reinforced Leather / Cloth** — Tailor goods made from 2 Leather or 2 Cloth, needed for better armor and shields.
+**Reinforced Leather / Cloth** — Outfitter goods made from 2 Leather or 2 Cloth, needed for better armor and shields.
 
 **Remedy** — ends an effect you're already under. (A Resist stops one before it lands.) Remedy Bleeding puts you on 1 Grit. Dead can't be Remedied.
 
@@ -250,6 +252,8 @@ status: draft
 **Runesteel** — a Smith's metal for Magic Weapons and Magic Shields, made from a Fabled Gem and Steel.
 
 **Salve** — a Doctor's preparation, applied by someone else, never yourself. Always instant.
+
+**Satchel** — an Outfitter's bag: Satchel[1-3] lets you take 1, 2 or 3 more Consumables into a game. Only one counts. Wears out after 8 events.
 
 **Scarce** — the third rarity grade.
 

@@ -48,7 +48,7 @@ While wearing a Fence, a Spy can:
 
 Whatever a Fence buys lands in its Spy's Ledger. A Fence can't buy an Exchange itself, and it has no address book.
 
-*Example:* I need Jewelry for a Bribe, but if my "Tailor" buys Jewelry, someone will wonder why. I wear my Fence, Old Mags, and buy two Jewelry from an Artist's Storefront. The Artist sells to Old Mags, and never learns who I am.
+*Example:* I need Jewelry for a Bribe, but if my "Outfitter" buys Jewelry, someone will wonder why. I wear my Fence, Old Mags, and buy two Jewelry from an Artist's Storefront. The Artist sells to Old Mags, and never learns who I am.
 
 ## Drops
 

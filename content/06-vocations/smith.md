@@ -1,7 +1,7 @@
 ---
 title: Smith
 section: Vocations
-order: 11
+order: 12
 status: draft
 ---
 # Smith
@@ -38,7 +38,7 @@ Smiths make weapons, shields and Heavy Armor. A Smith can keep what they make, s
 
 | Good                 | From                                                    | What it does                                                                                                                                                    |
 | -------------------- | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Heavy Armor[4-6]** | Reinforced Leather, Reinforced Cloth, Steel (1, 2 or 3) | Chain, Half Plate, Full Plate. Light Armor comes from the [Tailor](tailor.md)                                                                                   |
+| **Heavy Armor[4-6]** | Reinforced Leather, Reinforced Cloth, Steel (1, 2 or 3) | Chain, Half Plate, Full Plate. Light Armor comes from the [Outfitter](outfitter.md)                                                                                   |
 | **Arms**             | Steel, Lumber                                           | Any weapon that needs Mark: Martial                                                                                                                             |
 | **Silver Weapon**    | Steel, Scarce Bullion                                   | Permanently Silver                                                                                                                                              |
 | **Magic Weapon**     | Runesteel, Lumber                                       | Permanently Magic: a magic sword                                                                                                                                |

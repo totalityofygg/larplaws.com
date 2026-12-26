@@ -28,8 +28,8 @@ The vocation rules are about **moving goods** -- production and sale. What a fin
 	- **[Hunter](gathering.md)** -- Hide, Foodstuff and Reagents (Animal).
 	- **[Merchant](merchant.md)** -- Exchanges, the Treasury, and contracts.
 	- **[Miner](gathering.md)** -- Ore, Gems, Bullion and Reagents (Mineral).
+	- **[Outfitter](outfitter.md)** -- Light Armor, Satchels, and the leather and cloth other crafters need.
 	- **[Scholar](scholar.md)** -- Ink, Vellum, Scrolls and Spellbooks, and Research.
 	- **[Smith](smith.md)** -- weapons, shields, Heavy Armor, Armor Kits and Skeleton Keys.
 	- **[Spy](spy.md)** -- poison, Fences, and the Black Market.
-	- **[Tailor](tailor.md)** -- Leather, Cloth, Dye and Light Armor: the gateway for other professions.
 - **What gets made and traded** -- raw materials, goods and the full commodities list are in [Economy](../07-economy/index.md#commodities).

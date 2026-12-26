@@ -21,7 +21,7 @@ Your **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** is your charac
 
 At check-in you pick up your character card (or it will be in your app), and the [Bank](../07-economy/coin-and-the-bank.md#the-bank) will hand you anything you've **withdrawn** from your Ledger.
 
-- **Goods must be requested before the game.** Want to carry a Silverwash or three potions? Put in a withdrawal in the app ahead of time, and the tags are waiting for you at check-in. You can take **up to 5 Consumables** per game, plus as many Meals as you like.
+- **Goods must be requested before the game.** Want to carry a Silverwash or three potions? Put in a withdrawal in the app ahead of time, and the tags are waiting for you at check-in. You can take **up to 5 Consumables** per game (1 to 3 more with a [Satchel](../06-vocations/outfitter.md#satchels)), plus as many Meals as you like.
 - **Coin is the only thing you can withdraw on the spot.** No request needed — but only up to what the Bank's vault has on hand, first come, first served, and **up to 5 coins**. See [Coin and the Bank](../07-economy/coin-and-the-bank.md).
 
 See also [Sessions and Actions](../06-vocations/sessions-and-actions.md) and [Farmer, Hunter and Miner](../06-vocations/gathering.md).

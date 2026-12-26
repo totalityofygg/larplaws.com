@@ -12,7 +12,7 @@ Everything in the economy is one of three types:
 | Type | What it is | Examples |
 |---|---|---|
 | **Raw Materials** | Gathered by Miners, Farmers and Hunters | Ore, Lumber, Gems — see [Raw Materials](raw-materials.md) |
-| **Products** | Made by a profession, to keep or to craft with. They last until lost — except Armor Kits, Regalia, Costumes and Instruments, which [wear out](#shelf-life) | Arms, Armor, Steel |
+| **Products** | Made by a profession, to keep or to craft with. They last until lost — except Armor Kits, Costumes, Instruments, Regalia and Satchels, which [wear out](#shelf-life) | Arms, Armor, Steel |
 | **Consumables** | Made by a profession, and **used up** when used. Only Meals [expire](#shelf-life) | Meals, Potions, Bandages |
 
 ## Products
@@ -23,14 +23,14 @@ Products other professions need to make things.
 
 | Good | Made by | From | Used by |
 |---|---|---|---|
-| Cloth | Tailor | Fiber | Tailor, Doctor |
-| Dye | Tailor | Reagent (Plant) | Tailor, Artist |
-| Fine Cloth | Tailor | Cloth, Dye | Artist |
-| Fine Leather | Tailor | Leather, Dye | Tailor, Artist |
+| Cloth | Outfitter | Fiber | Outfitter |
+| Dye | Outfitter | Reagent (Plant) | Outfitter, Artist |
+| Fine Cloth | Outfitter | Cloth, Dye | Artist |
+| Fine Leather | Outfitter | Leather, Dye | Outfitter, Artist |
 | Ink | Scholar | Reagent (Animal or Plant) | Scholar |
-| Leather | Tailor | Hide | Tailor |
-| Reinforced Cloth | Tailor | 2 Cloth | Tailor, Smith — armor |
-| Reinforced Leather | Tailor | 2 Leather | Tailor, Smith — armor and shields |
+| Leather | Outfitter | Hide | Outfitter |
+| Reinforced Cloth | Outfitter | 2 Cloth | Outfitter, Smith — armor |
+| Reinforced Leather | Outfitter | 2 Leather | Outfitter, Smith — armor and shields |
 | Runesteel | Smith | Fabled Gem, Steel | Smith |
 | Steel | Smith | Ore | Smith |
 | Vellum | Scholar | Hide, Reagent (Mineral) | Scholar |
@@ -48,10 +48,11 @@ Products other professions need to make things.
 | Holy Symbol | Artist | Mundane Bullion, Lumber *(proposed)* | Anointed — needed to use a god's gifts |
 | Instruments | Artist | Lumber, Uncommon Bullion | Entertainer — +1 coin per Action on tips |
 | Jewelry | Artist | Uncommon Bullion, Uncommon Gem | Spy — pays for Bribes |
-| Light Armor[1-3] | Tailor | Leather or Reinforced Leather, Cloth or Reinforced Cloth | Anyone who can wear it |
+| Light Armor[1-3] | Outfitter | Leather or Reinforced Leather, Cloth or Reinforced Cloth | Anyone who can wear it |
 | Magic Shield | Smith | Runesteel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather; can't be Shattered |
 | Magic Weapon | Smith | Runesteel, Lumber | Anyone who can use it — permanently Magic |
 | Regalia (Mundane–Fabled) | Artist | Fine Cloth, Bullion of that grade | Entertainer — sets Patron chance |
+| Satchel[1-3] | Outfitter | Leather or Reinforced Leather, Cloth or Reinforced Cloth | Anyone — take 1–3 more Consumables into a game. See [Satchels](../06-vocations/outfitter.md#satchels) |
 | Shield | Smith | Lumber, Reinforced Leather | Combat |
 | Silver Weapon | Smith | Steel, Scarce Bullion | Anyone who can use it — permanently Silver |
 | Spellbook (Novice, Adept, Expert) | Scholar | Vellum, Ink | Mages |
@@ -66,9 +67,9 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 |---|---|---|---|
 | Antitoxin | Doctor | Uncommon Reagent (Plant) | Anyone — Remedy Blight |
 | Assassin's Poison | Spy | Scarce ILLEGAL Reagent (Plant), Scarce Reagent (Animal) | Anyone, on a weapon — one Death Blow with no count. ILLEGAL |
-| Bandage | Doctor | Cloth | Anyone — Remedy Bleeding: back up to 1 Grit, only on someone who is Bleeding |
+| Bandage | Doctor | Fiber | Anyone — Remedy Bleeding: back up to 1 Grit, only on someone who is Bleeding |
 | Healing Potion[1-9] | Alchemist | 2 Reagent (Plant), graded by strength — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Vocation Heal 1–9 |
-| Healing Salve[1-9] | Doctor | Reagent (Plant), Cloth | Anyone, on someone else — Vocation Heal 1–9 |
+| Healing Salve[1-9] | Doctor | Reagent (Plant), Fiber | Anyone, on someone else — Vocation Heal 1–9 |
 | Magicwash | Alchemist | Gem, Reagent (Mineral) | On Arms — until a Breather |
 | Meals | Cook | 1 Foodstuff → 2, 3 or 4 Meals (1, 2 or 3 Actions); or 1 Meal from 2 Ore, 2 Fiber, 2 Hide or 2 Lumber — see [Cook](../06-vocations/cook.md) | Everyone — one between every game |
 | Oil of Sharpness[2/3/5] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — one hit |
@@ -81,7 +82,7 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | On Arms — until a Breather |
 | Skeleton Key (Novice, Adept, Expert) | Smith | Steel, ILLEGAL material | Anyone — shows the combination of any lock, 1 / 2 / 3 times. ILLEGAL |
 | Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone — Remedy Daze |
-| Splint | Doctor | Lumber, Cloth | Anyone, on someone else — Remedy Maim |
+| Splint | Doctor | Lumber, Fiber | Anyone, on someone else — Remedy Maim |
 
 
 **Smiths make permanent items.** Lasting Marks on gear, like Silver or Magic weapons, come from Smiths. Alchemist washes last until your next Breather.
@@ -133,16 +134,16 @@ Every profession but the Merchant has one thing it can make that the State won't
 | Poppy Tincture | [Doctor](../06-vocations/doctor.md#poppy-tincture) | Grit 2 / 3 / 5 until a Breather — cheaper than a Potion of Fortitude |
 | Potion of Resist Death | [Alchemist](../06-vocations/alchemist.md#resist-death) | Death doesn't kill you until a Breather |
 | Skeleton Key | [Smith](../06-vocations/smith.md#illegal) | Shows you the combination of any lock. Works 1 / 2 / 3 times |
-| Smuggler's Coat | [Tailor](../06-vocations/tailor.md#illegal) | Keep 3 ILLEGAL tags when looted |
+| Smuggler's Coat | [Outfitter](../06-vocations/outfitter.md#illegal) | Keep 3 ILLEGAL tags when looted |
 | Tainted Meal | [Cook](../06-vocations/cook.md#sumbits) | A Meal from nothing. Nobody can tell it's tainted; whoever eats it has a 25% chance of 2 fewer Actions next Session |
 
 ## Physical items
 
-**Arms, Armor, Shields, Spellbooks and Tools have to look the part.** Each must be a real prop that looks like something in the game — a sword, a suit of armor, a book, a set of picks — with its **tag attached**. No prop, no item; no tag, no item.
+**Arms, Armor, Satchels, Shields, Spellbooks and Tools have to look the part.** Each must be a real prop that looks like something in the game — a sword, a suit of armor, a bag, a book, a set of picks — with its **tag attached**. No prop, no item; no tag, no item.
 
 ## Shelf life
 
-**Almost nothing expires.** Goods last until they're used, lost or crafted into something else. Only five things wear out:
+**Almost nothing expires.** Goods last until they're used, lost or crafted into something else. Only six things wear out:
 
 | Good | Lasts | Why |
 |---|---|---|
@@ -151,7 +152,8 @@ Every profession but the Merchant has one thing it can make that the State won't
 | **Instruments** | 8 events | Bows break, strings snap, and drum heads puncture |
 | **Meals** | 4 events | They rot — so nobody banks more than 4 |
 | **Regalia** | 8 events | The patrons grow bored of it too |
+| **Satchels** | 8 events | The stitching gives out |
 
 The tag — and your Ledger — shows how many events it has left. Once it's past, it's gone from tags and Ledgers alike.
 
-Everything else stays in your Ledger or out in the world until it's used. Hoarding is held in check by the [Bank](coin-and-the-bank.md#the-bank) — you can withdraw **up to 5 Consumables** for a game, not counting Meals — and by prices: a good that piles up gets cheaper (see [Cover](the-treasury.md#2-cover-one-good-at-a-time)).
+Everything else stays in your Ledger or out in the world until it's used. Hoarding is held in check by the [Bank](coin-and-the-bank.md#the-bank) — you can withdraw **up to 5 Consumables** for a game (up to 8 with a [Satchel](../06-vocations/outfitter.md#satchels)), not counting Meals — and by prices: a good that piles up gets cheaper (see [Cover](the-treasury.md#2-cover-one-good-at-a-time)).

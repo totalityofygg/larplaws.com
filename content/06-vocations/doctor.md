@@ -43,11 +43,11 @@ Most treatments are a **Remedy**: they end the effect for good (see Remedies). A
 
 | Good | From | Strengths | What it does |
 |---|---|---|---|
-| **Bandage** | Cloth | — | Remedy Bleeding: back up to 1 Grit |
-| **Splint** | Lumber, Cloth | — | Remedy Maim |
+| **Bandage** | Fiber | — | Remedy Bleeding: back up to 1 Grit |
+| **Splint** | Lumber, Fiber | — | Remedy Maim |
 | **Antitoxin** | Uncommon Reagent (Plant) | — | Remedy Blight |
 | **Smelling Salts** | Uncommon Reagent (Mineral) | — | Remedy Daze |
-| **Healing Salve** | Reagent (Plant) ¹, Cloth | 1–9 | Vocation Heal 1–9. The strength is the Actions it takes to make |
+| **Healing Salve** | Reagent (Plant) ¹, Fiber | 1–9 | Vocation Heal 1–9. The strength is the Actions it takes to make |
 
 ¹ **Healing[1-3]:** Mundane. **4–6:** Uncommon. **7–9:** Scarce.
 

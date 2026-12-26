@@ -77,10 +77,10 @@
 <li><a href="/vocations/entertainer/">Entertainer</a></li>
 <li><a href="/vocations/gathering/">Farmer, Hunter and Miner</a></li>
 <li><a href="/vocations/merchant/">Merchant</a></li>
+<li><a href="/vocations/outfitter/">Outfitter</a></li>
 <li><a href="/vocations/scholar/">Scholar</a></li>
 <li><a href="/vocations/smith/">Smith</a></li>
 <li><a href="/vocations/spy/">Spy</a></li>
-<li><a href="/vocations/tailor/">Tailor</a></li>
 </ul></details>
 <details class="toc-section"><summary><a href="/economy/">Economy</a></summary><ul>
 <li><a href="/economy/the-treasury/">The Treasury</a></li>
@@ -131,7 +131,7 @@
 <p><strong>Assess Bank</strong> — a Spy's 1-Action look at how much coin is in the Bank's vault, and how much is out in the wild.</p>
 <p><strong>Authority, The</strong> — the central figure of religion, and the creator of Mortals. No one can worship it: to try is the worst of sins.</p>
 <p><strong>Avert</strong> — an Effect: ignore one attack of any kind ("Boon Avert").</p>
-<p><strong>Bank</strong> — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, plus any Meals — and up to 5 coins) at check-in, and takes your deposits back into your Ledger at checkout. Its vault holds the physical coins.</p>
+<p><strong>Bank</strong> — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, or more with a Satchel, plus any Meals — and up to 5 coins) at check-in, and takes your deposits back into your Ledger at checkout. Its vault holds the physical coins.</p>
 <p><strong>Beckon</strong> — an Effect: take 10 steps toward the attacker.</p>
 <p><strong>Bind</strong> — move a whole scroll's spell into your character between games, in the app. Erases the scroll; then print the spell into your spellbook.</p>
 <p><strong>Birthright</strong> — what you are. Playable: Mortal, Fae, Daemon, Murk. Each gives four Marks, including Hallowed and a linking Mark that opens one free Discipline. Formerly <em>Lifeforce</em>.</p>
@@ -152,7 +152,7 @@
 <p><strong>Collect Tip</strong> — Entertainer: each Action earns 2 coins plus the Culture tier (tier 1 at 10 Culture, 2 at 30, 3 at 60, 4 at 100), until the tip pot runs out.</p>
 <p><strong>Combat</strong> — the Discipline of fighters: armor, shields and strikes. Formerly <em>War</em>.</p>
 <p><strong>Commission</strong> — an Artist's big work of art: many Actions and materials; the Treasury pays Value plus 25%.</p>
-<p><strong>Consumable</strong> — a good made by a profession and used up when used: Meals, Potions, Bandages. Only Meals expire. You can withdraw up to 5 for a game, not counting Meals.</p>
+<p><strong>Consumable</strong> — a good made by a profession and used up when used: Meals, Potions, Bandages. Only Meals expire. You can withdraw up to 5 for a game (up to 8 with a Satchel), not counting Meals.</p>
 <p><strong>Contract</strong> — a Merchant's posted request for goods, at a set price.</p>
 <p><strong>Count</strong> — counting in your head at a normal pace. A count of 100 is about a minute; it's the count that matters, not the clock.</p>
 <p><strong>Cover profession</strong> — the profession a Spy appears to be. It gives them nothing; only another Spy can see through it.</p>
@@ -180,7 +180,7 @@
 <p><strong>Fence</strong> — opened by a Spy for 1 Action, with a random name. A Seller retains it for 5 coin to run one Drop. Also a Spy-only persona (not a Mule): the Spy can wear it to buy from Storefronts or trade in Exchanges unseen; while worn it's busy and can't be retained. Up to 3 at once, fewer after arrests.</p>
 <p><strong>Fetish</strong> — a worn charm made by an Artist. With Mark: Eldritch, it lets you throw Bolt without a spellbook in hand.</p>
 <p><strong>Fine</strong> — a debt to the State on your Ledger (including petty fines, 25% for everyone each lockdown during a Crackdown). It takes your coin now and every coin that comes in, until it's paid.</p>
-<p><strong>Fine Leather / Cloth</strong> — dyed Tailor goods for Artists.</p>
+<p><strong>Fine Leather / Cloth</strong> — dyed Outfitter goods for Artists.</p>
 <p><strong>Fleet of Foot</strong> — Guile: Resist Slow. Stackable.</p>
 <p><strong>Gambit</strong> — a Spy's trick on a Drop, fired when the State lands on it: Muddy the Waters (Novice), Name Names (Adept), Clean Hands (Expert).</p>
 <p><strong>Gift of the Fae</strong> — a Referee-only Mark: weapon hits do nothing unless the weapon is magic.</p>
@@ -219,6 +219,7 @@
 <p><strong>Mundane</strong> — the lowest rarity.</p>
 <p><strong>Murk</strong> — a playable Birthright: Dwarves, Halflings, Gnomes. Free Marks: Hallowed, Mechanical. Formerly <em>Subterra</em>.</p>
 <p><strong>Novice</strong> — the tier for levels 1–3, and the Mark you have then.</p>
+<p><strong>Outfitter</strong> — the profession that makes Light Armor, Satchels, and the leather and cloth other crafters need.</p>
 <p><strong>Paralyze</strong> — an Effect: you fall down, conscious but unable to move or speak. Paralyzed always lasts only a Short Count.</p>
 <p><strong>Patron</strong> — a wealthy NPC on the Patron board, with a cost in Actions. Win one with Find Patron (chance from your Regalia, +1% per real player in your address book, up to +25%), and they give you goods worth about 8 coins per Action.</p>
 <p><strong>Poison Bolt</strong> — Sorcery, Novice: cast your spells and Bolt by Blight as well as Magic. Formerly <em>Blightbolt</em>.</p>
@@ -226,19 +227,20 @@
 <p><strong>Poker Face</strong> — Novice Spy: lie about the answer to Sense Illegal.</p>
 <p><strong>Potion</strong> — an Alchemist's preparation you drink yourself; a resistance potion's number is how many times it Resists, until it's used up or you take a Breather. Name it whatever you like.</p>
 <p><strong>Precious material</strong> — a raw material with grades: Gems, Bullion, Reagents.</p>
-<p><strong>Product</strong> — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Armor Kits, Regalia, Costumes and Instruments wear out.</p>
+<p><strong>Product</strong> — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Armor Kits, Costumes, Instruments, Regalia and Satchels wear out.</p>
 <p><strong>Profane</strong> — a Referee-only Mark for monsters: Corruption heals you; Purity harms you.</p>
 <p><strong>Protection</strong> — points lost before Grit, from one source at a time: Armor, Ward, or a boost someone gives you. Repaired, never healed. 6 at most.</p>
 <p><strong>Psionics</strong> — Sorcery, Legend: you can never be Silenced. Formerly <em>Silent Casting</em> / <em>Telepath</em>.</p>
 <p><strong>Quality</strong> — a building block on a character or item. Everything in LAWS is made of them.</p>
 <p><strong>Read the Mark</strong> — Expert Spy: see what a contact withdrew at check-in.</p>
-<p><strong>Reinforced Leather / Cloth</strong> — Tailor goods made from 2 Leather or 2 Cloth, needed for better armor and shields.</p>
+<p><strong>Reinforced Leather / Cloth</strong> — Outfitter goods made from 2 Leather or 2 Cloth, needed for better armor and shields.</p>
 <p><strong>Remedy</strong> — ends an effect you're already under. (A Resist stops one before it lands.) Remedy Bleeding puts you on 1 Grit. Dead can't be Remedied.</p>
 <p><strong>Requires</strong> — what a Quality needs before you can buy it: its Discipline, its tier, and anything in its Requires column.</p>
 <p><strong>Research</strong> — Actions a Scholar spends to identify an item or answer a question set by the Referees.</p>
 <p><strong>Research Project</strong> — a question sent to the Referees, with a Difficulty to reach in Actions.</p>
 <p><strong>Runesteel</strong> — a Smith's metal for Magic Weapons and Magic Shields, made from a Fabled Gem and Steel.</p>
 <p><strong>Salve</strong> — a Doctor's preparation, applied by someone else, never yourself. Always instant.</p>
+<p><strong>Satchel</strong> — an Outfitter's bag: Satchel[1-3] lets you take 1, 2 or 3 more Consumables into a game. Only one counts. Wears out after 8 events.</p>
 <p><strong>Scarce</strong> — the third rarity grade.</p>
 <p><strong>Scarred</strong> — a Mark you gain when you spin the Wheel and survive. Wear a visible scar.</p>
 <p><strong>Self</strong> — a Delivery: you use a Cast or Touch ability on yourself. Say "Self", then the call. No packet, and it works in a fight. A Resist still fills your Resist circle.</p>

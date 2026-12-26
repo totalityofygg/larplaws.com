@@ -23,7 +23,7 @@ Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each ne
 | **Arms** | Any weapon that isn't a club, knife or staff — swords, axes, bows. Combat Talents need it | Smith |
 | **Silver Weapon** | Arms with Mark: Silver (blue tape) | Smith |
 | **Magic Weapon** | Arms with Mark: Enchanted, hitting by Magic (white tape) | Smith |
-| **Light Armor[1-3]** | Hides, Leather, Hardened Leather. Needs an Armor Talent | Tailor |
+| **Light Armor[1-3]** | Hides, Leather, Hardened Leather. Needs an Armor Talent | Outfitter |
 | **Heavy Armor[4-6]** | Chain, Half Plate, Full Plate. Needs Combat's Armor Talents | Smith |
 | **Armor Kit[1-3]** | During a Breather, repairs Heavy Armor up to 4 / 5 / 6 Protection. Lasts 4 events. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) | Smith |
 | **Shield** | Blocks Melee and Bolts. Needs the Shield Talent | Smith |
@@ -88,7 +88,7 @@ Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
 | **Oil of Maiming** | Your next hit calls Maim | Alchemist |
 | **Oil of Death** | Your next hit calls Death | Alchemist |
 | **Skeleton Key** (Novice, Adept, Expert) | Shows you the combination of any lock. Works 1 / 2 / 3 times | Smith |
-| **Smuggler's Coat** | Keep 3 ILLEGAL tags when looted | Tailor |
+| **Smuggler's Coat** | Keep 3 ILLEGAL tags when looted | Outfitter |
 | **Forbidden Scroll** | A banned spell | Scholar |
 
 ## With Vocations only
@@ -96,6 +96,7 @@ Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
 These only do anything inside the Vocation system, so a game without it doesn't need them:
 
 - **Meals** and **Tainted Meals** (Cook)
+- **Satchels** (Outfitter)
 - **Jewelry**, **Regalia**, **Costumes** and **Instruments** (Artist, for Spies and Entertainers)
 - Every **raw material** and **crafting good** — Ore, Lumber, Gems, Reagents, Ink, Vellum, Cloth, Leather, Steel and the rest
 
