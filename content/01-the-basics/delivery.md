@@ -28,7 +28,7 @@ An Aura fires **when someone hits you with a Melee weapon** -- and only then: no
 
 ## Bolt
 
-Bolts are arrows and Magic Bolts: ordinary hits thrown as packets. A Bolt must hit a legal target (usually anywhere on the body except the head, hand, or foot) depending on the rules of the game.  Bolts can be blocked with shields.
+Bolts are arrows and Magic Bolts: ordinary hits thrown as packets. A Bolt must hit a [legal target](../00-playing-the-game/player-safety.md#legal-targets): anywhere except the head, neck, groin, hands or feet.  Bolts can be blocked with shields.
 
 ## Cast
 
@@ -36,7 +36,7 @@ A spell or a Small God's gift, thrown as a packet. **Call it, then throw.** It's
 
 ## Melee
 
-Melee weapons encompass attacks from boffer weapons. A weapon swing must hit a legal target (usually anywhere on the body except the head, hand, or foot) depending on the rules of the game.  Melee weapons can be blocked with shields. You have to touch your weapon to your shoulder between swings: see [Swinging a weapon](../00-playing-the-game/player-safety.md#swinging-a-weapon).
+Melee weapons encompass attacks from boffer weapons. A weapon swing must hit a [legal target](../00-playing-the-game/player-safety.md#legal-targets): anywhere except the head, neck, groin, hands or feet.  Melee weapons can be blocked with shields. You have to touch your weapon to your shoulder between swings: see [Swinging a weapon](../00-playing-the-game/player-safety.md#swinging-a-weapon).
 
 ## Self
 

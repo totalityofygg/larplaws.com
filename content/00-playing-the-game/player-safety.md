@@ -15,6 +15,8 @@ status: draft
 
 **Consent can be withdrawn at any time.**   It should always be clear, voluntary, and communicated without pressure, manipulation, or fear.
 
+**No wrestling, grappling, charging or shield bashing, ever**, even with someone you know who's agreed to it. Never push or hit anyone with your body or your shield. If you bump into someone by accident, back off and give them room.
+
 ## What "touch" means
 
 **Anywhere the rules say something is delivered by touch, they mean a packet.** Hold a spell packet in your hand and touch the packet to the target — never your bare hand.
@@ -49,6 +51,12 @@ That last one stops **machine-gunning**: hitting someone over and over as fast a
 - **Never trap, hold or pin** someone else's weapon.
 
 **If someone's swinging too hard or too fast, don't argue about it mid-fight.** Tell a Referee afterward. If someone could get hurt, tell a Referee right away.
+
+## Legal targets
+
+**Never aim for the head, neck, groin, hands or feet.** A hit there doesn't count. Your wrists are fair game, and so is everywhere else.
+
+Accidents happen. If you hit someone in one of those places, **apologize, and make sure they're all right before you attack again**. If anyone's really hurt, call "**Medical!**" and everyone nearby stops fighting. It's up to the injured player whether to call it, unless they can't speak.
 
 ## Moving someone
 

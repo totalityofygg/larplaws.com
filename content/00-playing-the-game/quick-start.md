@@ -11,7 +11,7 @@ Two pages, and you're ready to play. Everything here has a longer version elsewh
 
 ## The one rule that matters most
 
-**Never touch another player.** Weapons and thrown packets do the touching, and words do the rest. Don't aim for the head, hands or feet. See [Player Safety](player-safety.md).
+**Never touch another player.** Weapons and thrown packets do the touching, and words do the rest. Never aim for the head, neck, groin, hands or feet, and never wrestle, charge or shield bash. See [Player Safety](player-safety.md).
 
 ## Before you arrive
 
