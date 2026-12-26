@@ -76,19 +76,21 @@ It comes in two lists. Print each one, cut up the tags, and put them in an envel
 | **To find** | **Reagents**, and nothing else: things that grow, crawl or crystallize in the wild | Get there early, and hide the tags around the site |
 | **To win** | Everything else: coins, scrolls, potions, Meals, gear, and other raw materials like Gems and Bullion | Hand it out during the event: on monsters, in chests, as rewards |
 
-**Change anything before you print.** Add things or take things out. What you print is what gets released.
+**You don't know what the Reagents are.** Their tags have only a code on them, and the list just tells you how many there are. Whoever finds one learns what it is by scanning it.
+
+**Change anything before you print.** Add treasure or take it out, or change how many Reagents you hide. What you print is what gets released.
 
 **Fabled** materials can't be gathered, so these envelopes are the only way they get into the game. Fabled Reagents are hidden with the rest, and Fabled Gems and Bullion are treasure.
 
 - **Released treasure counts as out in the world** straight away: coin leaves the Treasury, and goods count toward [cover](../07-economy/the-treasury.md), so prices already reflect it.
-- **Leftover treasure comes back.** Collect whatever nobody won, and any hidden tags you can find again. After the event, scan them in with the [checkout envelopes](#checkout-envelopes): coin returns to the Treasury and goods to the warehouse.
+- **Leftover treasure comes back.** Collect whatever nobody won, and any hidden tags you can find again. After the event, enter them along with the [checkout envelopes](#checkout-envelopes): coin returns to the Treasury and goods to the warehouse.
 - **It's how you steer the economy.** Prices too high because the Treasury is low? Release less coin and more goods, so characters without a vocation can still eat: see [Put out enough treasure](setting-up-a-game.md#put-out-enough-treasure). A good running short? Put some in the chests.
 
 ## Checkout envelopes
 
 Players drop their tags and coin in a box at [checkout](../02-characters/check-in-and-checkout.md#checkout), sealed in envelopes. After the event:
 
-1. **Open each envelope** and scan its tags into that character's Ledger.
+1. **Open each envelope** and add its tags to that character's Ledger. Type in the [shortcode](../00-playing-the-game/tags.md#whats-on-a-tag) under each QR code, or scan it, whichever's quicker.
 2. **Count the coins** and add them, then put them back in the vault.
 3. **Open the Guildhall** for the new Session once every envelope is done.
 

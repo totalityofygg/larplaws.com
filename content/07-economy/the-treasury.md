@@ -66,7 +66,7 @@ Work it out once for the Buy price and once for the Sell price, starting from ea
 
 ### Tracking tags
 
-To count tags out in the world, **every tag carries a serial number** (or QR code). The Guildhall logs each one when it's issued at check-in, and when the Referees add it back to a Ledger after checkout. Used and expired goods are thrown away, never turned in, so a tag that's withdrawn and doesn't come back is counted as **used up** until someone deposits it.
+To count tags out in the world, **every tag has its own QR code**, with a [shortcode](../00-playing-the-game/tags.md#whats-on-a-tag) under it. The Guildhall logs each one when it's issued at check-in, and when the Referees add it back to a Ledger after checkout. Used and expired goods are thrown away, never turned in, so a tag that's withdrawn and doesn't come back is counted as **used up** until someone deposits it.
 
 ### When the Treasury runs dry
 

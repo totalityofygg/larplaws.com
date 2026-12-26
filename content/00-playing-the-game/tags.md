@@ -14,6 +14,18 @@ These are the tags a game needs, **with or without [Vocations](../06-vocations/i
 > [!note] Proposed
 > A first list, pulled from every tag the rules mention. Raw materials and crafting goods (Ore, Lumber, Ink, Cloth and so on) are left out: they only matter with Vocations.
 
+## What's on a tag
+
+| Tag | What's printed on it |
+|---|---|
+| **Reagents** | A QR code and a shortcode. **Nothing else** |
+| **Everything else** | Its name, in plain words -- *Arms*, *Healing Potion[4]*, *Gem* -- plus a QR code and a shortcode |
+
+- **Reagents are a mystery until someone scans them.** Even the Referees who hide them don't know which is which.
+- **Everything else has to be obvious.** If you're carrying a sword, anyone who looks at its tag should see that it says **Arms**.
+- **The shortcode** is a few letters and numbers under the QR code, like *K7R-4MX*. Referees type it in to add a tag to your Ledger after the event, so they don't have to scan every one. It never gives away what the tag is.
+- **A Tainted Meal's tag just says *Meal*.** Scanning it says the same.
+
 ## Gear
 
 Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each needs a **prop** with the tag attached.

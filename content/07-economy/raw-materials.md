@@ -7,7 +7,7 @@ status: draft
 
 # Raw Materials
 
-Raw materials are kept generic so each game can add its own flavor: "Ore" rather than "Copper Ore". In play they're small paper tags (1 × 1.5 inches), so each has a short **tag label**.
+Raw materials are kept generic so each game can add its own flavor: "Ore" rather than "Copper Ore". In play they're small paper tags (1 × 1.5 inches), so each has a short **tag label**. Reagents are the exception: their tags have [only a code](../00-playing-the-game/tags.md#whats-on-a-tag), and you scan one to find out what it is.
 
 Raw materials come in two groups.
 
@@ -27,7 +27,7 @@ Foodstuff has two producers, which makes it the hardest raw material to corner.
 
 ## Precious materials
 
-Gems, Bullion and Reagents come in **four grades**, shown on the tag as pips:
+Gems, Bullion and Reagents come in **four grades**, shown as pips, on the tag or (for a Reagent) in the app:
 
 | Grade | Pips | Actions to gather | Value | Treasury Buy | Treasury Sell |
 |---|---|---|---|---|---|
@@ -42,9 +42,9 @@ The examples are flavor only; each game names its own.
 |---|---|---|---|---|---|---|
 | Bullion | Bullion | Miner | Silver | Gold | Platinum | Orichalcum |
 | Gem | Gem | Miner | Quartz | Malachite | Zircon | Tourmaline |
-| Reagent (Animal) | Reagent (A) | Hunter | Fish Scales | Rabbit Foot | Turtle Shell | Unicorn Horn |
-| Reagent (Mineral) | Reagent (M) | Miner | Salt | Sulfur | Mercury | Crystallized Mana |
-| Reagent (Plant) | Reagent (P) | Farmer | Silverweed | Goldweed | White Lotus | Bloodroot |
+| Reagent (Animal) | *none* | Hunter | Fish Scales | Rabbit Foot | Turtle Shell | Unicorn Horn |
+| Reagent (Mineral) | *none* | Miner | Salt | Sulfur | Mercury | Crystallized Mana |
+| Reagent (Plant) | *none* | Farmer | Silverweed | Goldweed | White Lotus | Bloodroot |
 
 Every producer gathers at least one precious material, so every producer has a reason to chase the rare stuff.
 
