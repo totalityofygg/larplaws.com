@@ -31,7 +31,7 @@ Merchants move goods. They don't gather or make anything; they run the **[Exchan
 
 **Merchants always know the game's current [Culture](artist.md#culture) and [Heat](../07-economy/black-market.md#heat).**
 
-**New Merchants start with 5 extra coins**, so they can start buying and selling straight away. **Mules can't be Merchants** in games that allow Mules.
+**New Merchants start with 5 extra coins**, so they can start buying and selling straight away. **Mules can't be Merchants.**
 
 **Every game opens with an NPC Merchant**, known to everyone, so Exchanges work from the first Session. It only stays for the first five Sessions (see [Starting NPCs](../08-running-a-game/setting-up-a-game.md#starting-npcs)); after that, without a player Merchant there are no Exchanges, and trade happens only through [Storefronts](../07-economy/storefronts.md) and the [Black Market](../07-economy/black-market.md).
 

@@ -12,7 +12,7 @@ status: draft
 LAWS assumes three things about your world, whatever else it's like:
 
 > [!note] Without Vocations
-> Only the Laws and law enforcement matter. The State and its Treasury, the money supply, Mules, Patrons and the starting NPCs are all part of the Vocation economy: skip them. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md) for tags and treasure instead.
+> Only the Laws and law enforcement matter. The State and its Treasury, the money supply, Mules, Patrons and the starting NPCs are all part of the Vocation economy: skip them. See [Playing without Vocations](playing-without-vocations.md) for tags and treasure instead.
 
 
 - **A State**, with a [Treasury](../07-economy/the-treasury.md). It's the economy outside the game, and it's who fines, seizes and raids.
@@ -33,10 +33,12 @@ From these, LarpLaws can set up the rest for you:
 
 ## Other settings
 
+The **[Host](index.md#host-and-referees)** chooses these when they create the game, and can change them later.
+
 - **Dormant Ledgers:** how many missed Sessions before a character's coin is recovered by the State.
 - **Scripting fee:** the cut-price fee for coming to an event to play NPCs. See [Scripting](scripting.md).
 - **Starting Favor:** extra Favor every Hero starts with — 0 by default. Raise it for a less deadly game. See [The GM Screen](the-gm-screen.md#settings).
-- **Mules:** whether Mules are allowed, and the **Mule fee** per event (for example, half the event price).
+- **Mules:** every player gets a free level 1 [Mule](../06-vocations/mules.md). You choose whether players can level it, and the **Mule fee** per event if they can (for example, half the event price). Be careful making that free: a town full of high-level Mules leaves nothing for players who want to be a Farmer, Hunter or Miner.
 - **How many Patrons and Commissions** go up each Session, before Culture adds more.
 - **Flavor names:** goods work under their generic names (*Reagent (Animal)*), or rename them for your setting (*Rabbit Foot — Reagent (A)*), including the ILLEGAL ones (*Nightshade — ILLEGAL Reagent (P)*). Your Fabled Bullion might be orichalcum or unobtanium.
 - **Starting NPCs:** every new game opens with three NPCs to get the economy off the ground: a **Cook**, a **Merchant** and an **Alchemist**. See [Starting NPCs](#starting-npcs).

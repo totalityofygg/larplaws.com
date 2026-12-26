@@ -7,7 +7,7 @@ status: draft
 
 # Check-in and Checkout
 
-> *n.b.  if you're not using the Vocation system, check-in and check-out are less significant.  Feel free to skip this section if you're not using Vocations, though check-in (for payment and to pick up your character card) is probably still necessary* 
+> *n.b.  if you're not using the Vocation system, check-in and check-out are less significant.  Feel free to skip this section if you're not using Vocations, though check-in (for payment, and to pick up your tags) is probably still necessary* 
 
 Every event starts with **check-in** and ends with **checkout**.
 
@@ -19,7 +19,7 @@ Your **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** is your charac
 
 ## Check-in
 
-At check-in you pick up your character card (or it will be in your app), and the [Bank](../07-economy/coin-and-the-bank.md#the-bank) will hand you anything you've **withdrawn** from your Ledger.
+Your character is already on your phone. At check-in, the [Bank](../07-economy/coin-and-the-bank.md#the-bank) will hand you anything you've **withdrawn** from your Ledger.
 
 - **Goods must be requested before the game.** Want to carry a Silverwash or three potions? Put in a withdrawal in the app ahead of time, and the tags are waiting for you at check-in. You can take **up to 5 Consumables** per game (1 to 3 more with a [Satchel](../06-vocations/outfitter.md#satchels)), plus as many Meals as you like.
 - **Coin is the only thing you can withdraw on the spot.** No request needed — but only up to what the Bank's vault has on hand, first come, first served, and **up to 5 coins**. See [Coin and the Bank](../07-economy/coin-and-the-bank.md).

@@ -25,7 +25,7 @@ Referees can also set a **Starting Favor** for their game (0 by default), which 
 **If you have any Favor left, you can spend one to survive.** Turns out the blow only knocked you out -- it missed anything vital.  If you use a Favor:
 
 - **You gain the Trait Asleep for a [Long Count](../01-the-basics/durations.md).** Whether you go on playing dead after you wake is up to you.
-- **Report it to a Referee**, who scans your QR code; the app takes the Favor. Without Vocations there's no app: mark it off your character sheet. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
+- **Report it to a Referee**, who scans your QR code; the app takes the Favor.
 
 Your card shows how much Favor you have left: *Favor[2]*, then *Favor[1]*, then none.
 

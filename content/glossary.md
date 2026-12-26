@@ -69,7 +69,7 @@ status: draft
 
 **Cast** — a Delivery: a spell or a Small God's gift, thrown as a packet. Call it, then throw. It's spent hit or miss, and shields don't block it.
 
-**Checkout** — the end of an event: turn in your character card and one Meal.
+**Checkout** — the end of an event: turn in your Meals, and any tags and coin you want kept safe in your Ledger.
 
 **Collect Tip** — Entertainer: each Action earns 2 coins plus the Culture tier (tier 1 at 10 Culture, 2 at 30, 3 at 60, 4 at 100), until the tip pot runs out.
 
@@ -97,7 +97,7 @@ status: draft
 
 **Delivery** — how an ability reaches you: Aura, Bolt, Cast, Melee, Self, Special, Touch, Voice.
 
-**Destiny** — your power tier. Players are Heroes; Mules (if allowed) are Commoners; Referees can use all four.
+**Destiny** — your power tier. Players are Heroes; Mules are Commoners; Referees can use all four.
 
 **Diagnose** — Doctor, in game: "Vocation Sense Status". Learn if someone's Alive, Dazed, Bleeding, Dead or Other; pauses their bleed count while you touch them.
 
@@ -157,6 +157,8 @@ status: draft
 
 **Hidden Pocket** — Adept Spy: keep back up to 3 ILLEGAL tags when looted.
 
+**Host** — the person who creates a game in the LAWS Companion, pays for it, chooses its settings and invites the players. Can also be a Referee.
+
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
 **Identify** — a Scholar scans a QR-coded item to learn what it does; until then it's mundane.
@@ -203,7 +205,7 @@ status: draft
 
 **Monster Creation** — the Referee rules for building creatures and NPCs, including the Referee-only Birthrights.
 
-**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. One per player; levelled by paying the Mule fee. Only if your game uses Vocations and the Referees allow them.
+**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. Every player gets one free, at level 1, and it arrives with 1 Staple. Some games let you level it by paying the Mule fee. Only if your game uses Vocations.
 
 **Mundane** — the lowest rarity.
 

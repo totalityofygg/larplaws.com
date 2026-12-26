@@ -13,6 +13,11 @@ Two pages, and you're ready to play. Everything here has a longer version elsewh
 
 **Never touch another player.** Weapons and thrown packets do the touching, and words do the rest. Don't aim for the head, hands or feet. See [Player Safety](player-safety.md).
 
+## Before you arrive
+
+- **Open the invite link** from your game's Host, the person who set it up. It sets you up with the LAWS Companion app, which is free for players and holds your character. See [Your Phone](your-phone.md#joining-a-game).
+- **Bring a costume**, a safe weapon, and a handful of [packets](index.md#packets) to throw.
+
 ## Make a character
 
 1. **Pick what you are.** It comes with some free [Marks](../02-characters/marks.md).
@@ -87,4 +92,4 @@ If you hear "**Short Count**" in the call, it only lasts for a count of 10. The 
 ## Between games
 
 - **You gain levels by coming to events**, and spend 3 more Lots each time you gain one.
-- **If your game uses [Vocations](../06-vocations/index.md)**, you'll use the app to gather, craft and trade, and you'll need a **Meal** before you next play.
+- **If your game uses [Vocations](../06-vocations/index.md)**, you'll also gather, craft and trade in the app, and you'll need a **Meal** before you next play.

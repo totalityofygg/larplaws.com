@@ -44,7 +44,7 @@ You shape your character by spending **Lots**.
 - **Lots can be banked**, so you can save up for a later Mark.
 - Some Talents need another first: you can't buy **Might[3]** without **Might[2]**.
 
-If you're using [Vocations](../06-vocations/index.md), your Vocation level **stops at 9**. See [Sessions and Actions](../06-vocations/sessions-and-actions.md). [Mules](../06-vocations/mules.md), if your game uses them, get no Lots.
+If you're using [Vocations](../06-vocations/index.md), your Vocation level **stops at 9**. See [Sessions and Actions](../06-vocations/sessions-and-actions.md). [Mules](../06-vocations/mules.md) get no Lots.
 
 ## Catching up
 

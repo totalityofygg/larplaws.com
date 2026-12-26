@@ -7,9 +7,19 @@ status: draft
 
 # Running a Game
 
-For the people running a LAWS campaign — the Referees. Players don't need anything here, but nothing here is secret either.
+For the people running a LAWS campaign: the Host and the Referees. Players don't need anything here, but nothing here is secret either.
+
+## Host and Referees
+
+- **The Host** creates the game in the LAWS Companion, pays for it, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
+- **Referees** run the event: they make rules calls, play out deaths, hand out treasure and look after the Bank. The Host chooses them.
+
+In a small game, one person can be both. The Host can do anything a Referee can.
+
+## In this section
 
 - **[Setting Up a Game](setting-up-a-game.md)** — the decisions you make before the first event.
+- **[Playing without Vocations](playing-without-vocations.md)** — running a game with no crafters and no market, and how much treasure to put out.
 - **[Monster Creation](monster-creation.md)** — every Birthright, playable and Referee-only.
 - **[Destinies](destinies.md)** — Commoner, Hero and Superhero.
 - **[Superheroes](superheroes.md)** — Mark: Legend and everything past level 10: Marks, Talents and spells.

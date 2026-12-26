@@ -6,7 +6,7 @@ status: draft
 ---
 # Character Creation
 
-You have **one main character at a time** (retire them to start a new one), whom you play at events, and up to one **[Mule](../06-vocations/mules.md)**, who gathers raw materials off screen.  Mules only come into play if your game uses Vocations and the Referees allow them. This page is for characters; Mules are always Mortal Commoners.
+You have **one main character at a time** (retire them to start a new one), whom you play at events, and one free **[Mule](../06-vocations/mules.md)**, who gathers raw materials off screen.  Mules only come into play if your game uses Vocations. This page is for characters; Mules are always Mortal Commoners.
 
 1. **Choose your [Birthright](birthright.md).**
    Mortal, Fae, Daemon or Murk. It grants you some [Marks](marks.md) for free.
@@ -27,5 +27,6 @@ In a new game's first event, everyone starts with:
 
 - **Your starting equipment** (step 6): one item and 5 coins, or two items. Merchants get 5 coins more.
 - **One Meal**, to keep for later. For the first three Sessions, the [NPC Cook](../08-running-a-game/setting-up-a-game.md#the-cook) feeds everyone for free. After that, Meals come from Cooks.
+- **One Staple**, from your Mule: anything its profession can gather.
 
 A brand-new gatherer gets **no gathering picks** at their first event: your first goods come from what you find.

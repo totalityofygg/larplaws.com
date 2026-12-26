@@ -86,7 +86,7 @@ Every spell you've bound is recorded on your character in the app, so your spell
 Losing your book at an event still hurts: you're without your spells until you can print and make a new one.
 
 > [!note] Without Vocations
-> Write each spell on its own page of your spellbook; a Referee can check it against your character sheet. A new Spellbook or Fetish comes from treasure, not a Scholar or Artist. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
+> A new Spellbook or Fetish comes from treasure, not a Scholar or Artist. See [Playing without Vocations](../08-running-a-game/playing-without-vocations.md).
 
 
 ## Learning spells

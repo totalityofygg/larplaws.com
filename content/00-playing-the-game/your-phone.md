@@ -11,8 +11,13 @@ status: draft
 
 No phone, or a dead one? A Referee can do anything the app does, with a printed card.
 
-> [!note] Without Vocations
-> The app only exists in games that use Vocations. Without them, everything here is done on paper. See [Playing without Vocations](playing-without-vocations.md#without-the-app).
+## Joining a game
+
+1. **Open the invite link** from your game's **Host**, the person who set it up.
+2. **Create an account**, if you don't have one.
+3. **Create a character** for that game. See [Character Creation](../02-characters/character-creation.md). If your game uses Vocations, you'll choose what your free [Mule](../06-vocations/mules.md) gathers, too.
+
+Each game has its own characters, coin and goods, and nothing carries over from one game to another. The app is free for players. What an event costs, and how you pay for it, is up to the Host.
 
 ## The app
 
@@ -28,7 +33,7 @@ No phone, or a dead one? A Referee can do anything the app does, with a printed 
 **Scan someone's code, and they're in your address book.** It's one-way: scanning them doesn't put you in theirs.
 
 - Each entry shows their **name and picture**, with space underneath for your **notes**. You can add notes in the app, or on the website between games.
-- **Players' characters** go in it when you scan them. Some **NPCs** are already there: the Referees can make an NPC known to everyone. **Mules** (if your game allows them) never appear in anyone's.
+- **Players' characters** go in it when you scan them. Some **NPCs** are already there: the Referees can make an NPC known to everyone. **Mules** never appear in anyone's.
 - **A Referee who scans you** sees your character sheet instead.
 
 Your address book decides who you can deal with in the app:

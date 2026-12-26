@@ -7,31 +7,40 @@ status: draft
 
 # Playing the Game
 
-What you actually need to play LAWS, or to run it. **New to the game? Start with the [Quick Start](quick-start.md).**
+The Live Action World System (L.A.W.S.) is a set of generic rules to enable you to run your own LARP with a fantasy bent, including a robust economy.
 
-## Players
+The rules are free. To run a game, you'll use the **LAWS Companion**: a paid app that keeps track of the characters, the goods and the economy for you. It's free for players.
 
-- **Your phone, with the LAWS Companion app installed** (free), if your game uses Vocations. See [Your Phone](your-phone.md). Without Vocations, you'll get a **paper character sheet** instead.
+**New to the game? Start with the [Quick Start](quick-start.md).**
+
+## Stuff You Need
+### Players
+
+- **Your phone, with the LAWS Companion app installed** (free). See [Your Phone](your-phone.md).
 - **A costume.**
-- **[Packets](#packets)** — a handful to throw as spells, arrows and other calls.
+- **[Packets](#packets)** -- a handful to throw as spells, arrows and other calls.
 - **Props for the character you want to play:** a boffer weapon, a set of "lockpicks", a journal to use as a [spellbook](../04-magic/spellcasting.md#spellbooks), a holy symbol. Tags attach to props, so the prop should look the part.
 
-## Referees
+### Host and Referees
 
-If you run a game, you'll also need:
+The **Host** creates the game in the LAWS Companion, pays for it and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
 
-- **Packets** for your NPCs and monsters.
-- **5 coins per player** — fantasy coins, easy to find on Etsy.
+- A place with electricity (and internet access, ideally)
+- **Packets and Props** for your NPCs and monsters (masks, boffers, etc.)
+- **Fake Money** for your players. Every player starts with 5 "coins".  As of right now, Etsy sells some nice coins for not a lot of money, but you could also use "monopoly money" or what-have-you
+- **Duct Tape** in **white, blue, green and red**, to show what a weapon is (see [Weapon colors](../01-the-basics/weapons-and-shields.md#weapon-colors)), and **brown** for wrapping homemade clubs
+- **4-number combination locks**, if you want chests and doors for thieves to pick (see [Locks](../03-talents/guile.md#locks))
+- **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up))
 - **A printer and some scissors**, for tags.
-- **Paper for tags** — *the right kind of paper is still to be decided.*
+- **White cardstock for tags**, about 65 lb: most home printers can handle it. If you have the money, get **a laminating machine** too, so your tags survive bad weather. Only laminate the tags people keep, like gear: Consumables and scrolls have to tear
 
 ## Packets
 
-A **packet** is a small, soft bundle you throw or touch to someone to deliver a call: a spell, an arrow, a god's gift.
-
-Bring plenty: **no packets, no spells** — and no arrows either.
+A **packet** is a small, soft bundle you throw or touch to someone to deliver a call: a spell, an arrow, a god's gift. 
 
 **To make one:** put a handful of birdseed in the middle of a square of cloth, gather the corners, and seal it with a rubber band. It should be soft enough that it never hurts, and heavy enough to throw.
+
+Bring plenty: **no packets, no spells** -- and no arrows either.
 
 ## Also in this section
 
@@ -39,4 +48,3 @@ Bring plenty: **no packets, no spells** — and no arrows either.
 - **[Your Phone](your-phone.md)** — the app, your address book, tags, and phones in a fight.
 - **[Player Safety](player-safety.md)** — the no-touching rule, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.
-- **[Playing without Vocations](playing-without-vocations.md)** — running the game with no crafters and no market, and how much treasure to put out.

@@ -37,7 +37,7 @@ A Spy can **Create Fence** for **1 Action**.
 
 ### Wearing a Fence
 
-A Fence is also a **persona**: an off-screen identity that only Spies have. Fences aren't Mules — Spies get them whether or not the game allows Mules. A Spy can **wear** any waiting Fence they own, and act as it — so they can buy what they need without being outed.
+A Fence is also a **persona**: an off-screen identity that only Spies have. Fences aren't Mules — a Spy has their Mule as well. A Spy can **wear** any waiting Fence they own, and act as it — so they can buy what they need without being outed.
 
 **A Fence you're wearing can't be retained for a Drop.** It shows on the Black Market screen as *busy*. When you take it off, it goes back on the board, free to be retained.
 

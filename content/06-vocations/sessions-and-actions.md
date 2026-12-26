@@ -34,4 +34,4 @@ So if you're a Cook with a Farmer [Mule](mules.md), its Foodstuff is ready in ti
 
 ## Mules
 
-A Mule is an off-screen character whose only job is gathering. Mules only come into play if your game uses Vocations and the Referees allow them. See [Mules](mules.md).
+A Mule is an off-screen character whose only job is gathering. Every player gets one free. See [Mules](mules.md).

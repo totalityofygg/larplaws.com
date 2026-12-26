@@ -10,7 +10,7 @@ status: draft
 What Referees can do in the app that players can't.
 
 > [!note] Without Vocations
-> There's no app, so none of this page applies. Referees keep characters on paper and hand out printed tags. See [Playing without Vocations](../00-playing-the-game/playing-without-vocations.md#without-the-app).
+> Skip the parts about Ledgers, Research, the State and the economy. Characters, deaths, tags and treasure all work the same. See [Playing without Vocations](playing-without-vocations.md).
 
 
 ## Characters and NPCs
@@ -55,10 +55,12 @@ When a character dies for good or stops coming, the Referee carries out their **
 
 ## Settings
 
+Only the **[Host](index.md#host-and-referees)** can change these.
+
 | Setting | What it does |
 |---|---|
 | **Dormant Ledgers** | After this many missed Sessions, a character's coin is recovered by **the State** and returned to the Treasury |
 | **Commission board** | How many Treasury Commissions go up each Session, before Culture adds more |
 | **Patron board** | How many Patrons go up each Session, before Culture adds more. Referees can add Patrons at any time |
 | **Starting Favor** | Extra [Favor](../05-fate/favor.md) every Hero starts with, on top of what their tier Marks give. **Defaults to 0.** Raise it to make the game less deadly from the start. Raising it mid-game adds the difference to the Favor of every player character in the game. Lowering it only affects new characters: nobody loses Favor |
-| **Mules** | Allowed or not, and the Mule fee — see [Setting Up a Game](setting-up-a-game.md) |
+| **Mules** | Whether they can level, and the Mule fee — see [Setting Up a Game](setting-up-a-game.md) |

@@ -1,7 +1,7 @@
 ---
 title: Playing without Vocations
-section: Playing the Game
-order: 4
+section: Running a Game
+order: 1.5
 status: draft
 ---
 
@@ -9,9 +9,9 @@ status: draft
 
 While the rules were built around Vocations (rather than the other way around), **[Vocations](../06-vocations/index.md) are optional.** Without them there are no crafters and **no market**: nobody makes potions, forges swords or copies scrolls. Everything else in the rules works the same.
 
-**There's no app without Vocations.** Characters, tags and spells all live on paper.
+**You still use the [app](../00-playing-the-game/your-phone.md).** It holds your characters, reads your tags, opens locks and spins the Wheel, just as it does in any other game. You simply never touch the crafting and trading parts.
 
-The [tags](tags.md) still matter. Players still need Arms to swing a sword, a Spellbook to cast and a Holy Symbol to pray. **The Referees make them instead**, and hand them out as starting equipment and as **treasure**.
+The [tags](../00-playing-the-game/tags.md) still matter. Players still need Arms to swing a sword, a Spellbook to cast and a Holy Symbol to pray. **The Referees make them instead**, and hand them out as starting equipment and as **treasure**.
 
 ## What changes
 
@@ -22,7 +22,8 @@ The [tags](tags.md) still matter. Players still need Arms to swing a sword, a Sp
 | **Mark: Industrious** | A Mortal swaps it for any other Mark that doesn't open a Talent tree — see [Birthright](../02-characters/birthright.md) |
 | **Meals and Hungry** | Skip them entirely |
 | **Mules and Fences** | Don't exist |
-| **Check-in and checkout** | Just picking up and turning in your character card and tags — no Bank, no withdrawals |
+| **Check-in and checkout** | Just picking up and turning in your tags — no Bank, no withdrawals |
+| **Arcane Locks and Keys** | Don't exist: they're made by Scholars, and only open in the Ledger |
 | **Coins** | Optional. Without a market they're only good for trading between players |
 | **Healing** | Comes from Purity, and from potions, salves and bandages found as treasure |
 | **Identifying items** | There are no Scholars to identify a find, so **treasure comes identified**: the Referee says what it does when they hand it out |
@@ -64,20 +65,3 @@ A starting point **per 10 players, per event**. Watch how fast it gets used, an
 - **On monsters and NPCs**, to be looted. Scrolls especially: monsters carry them, and may cast them at the players first.
 - **Hidden around the site**, as rewards for exploring.
 - **As quest rewards**, handed out by the Referees.
-
-## Without the app
-
-Everything the app normally does, the Referees and players do on paper:
-
-| The app normally… | Without it |
-|---|---|
-| Holds your character | A **paper character sheet**. A free sheet generator will be on the website |
-| Tells you what a tag is when you scan it | **Tags are printed in plain words**: "Healing Potion[3]", not just a QR code |
-| Tracks your Favor | Mark it on your sheet. Report a death to a Referee as usual |
-| Spins the Wheel | The Referee rolls **d100** against the [Wheel](../05-fate/the-wheel.md) table, adjusted for Fortunate, Broken and Doomed |
-| Prints your spells | Write each spell on its own page of your spellbook. A Referee can check it against your sheet |
-| Binds a scroll | Hand the whole scroll to a Referee between games; they add the spell to your sheet |
-| Shows a thief a lock's combination | Each lock comes with **sealed cards** marked "first 1", "first 2", "first 3" and "all 4". A thief opens the cards up to their Locks level: Locks[2] opens "first 1" and "first 2" |
-| Counts a Skeleton Key's uses | A Skeleton Key opens the "all 4" card. Mark off one use on the key's tag each time; when the last is gone, throw the tag away |
-
-**Arcane Locks and Keys** only open in the Ledger, so they don't exist without Vocations. They're Scholar products anyway.

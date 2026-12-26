@@ -7,7 +7,7 @@ status: draft
 
 # Destinies
 
-Every player character is a **Hero**, and every [Mule](../06-vocations/mules.md) is a **Commoner** (if your game uses Vocations and allows Mules). All three Destinies are available to you when you make NPCs and monsters on the Referee's NPC screen.
+Every player character is a **Hero**, and every [Mule](../06-vocations/mules.md) is a **Commoner** (if your game uses Vocations). All three Destinies are available to you when you make NPCs and monsters on the Referee's NPC screen.
 
 | Destiny | Who | Favor | Free Marks |
 |---|---|---|---|
