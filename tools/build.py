@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the static LAWS rules site.
+"""Build the static L.A.W.S. rules site.
 
 Reads the Markdown rules (Obsidian vault layout) and writes plain HTML into
 webroot/. Python 3 standard library only — nothing to install.
@@ -18,10 +18,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 WEBROOT = ROOT / "webroot"
 TOOLS = ROOT / "tools"
-SITE_NAME = "LAWS"
+SITE_NAME = "L.A.W.S."
 IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif")
 HERO = ('<div class="hero"><img src="/assets/logo.png" width="720" height="1005" '
-        'alt="LAWS: a deer skull with antlers, a sword running down through it, and the letters L, A, W and S around it"></div>')
+        'alt="L.A.W.S.: a deer skull with antlers, a sword running down through it, and the letters L, A, W and S around it"></div>')
 
 # ----------------------------------------------------------------- helpers
 

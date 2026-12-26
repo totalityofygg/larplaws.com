@@ -9,11 +9,11 @@ status: draft
 
 The Live Action World System (L.A.W.S.) is a set of generic rules to enable you to run your own LARP with a fantasy bent, including a robust economy.
 
-LAWS comes in three parts:
+L.A.W.S. comes in three parts:
 
 - **The rules**, which you're reading. They're free.
-- **The LAWS Companion**, the app on your phone, for use at the event.
-- **The LAWS Guildhall**, the website where your character crafts, trades and schemes between games.
+- **The L.A.W.S. Companion**, the app on your phone, for use at the event.
+- **The L.A.W.S. Guildhall**, the website where your character crafts, trades and schemes between games.
 
 The Host pays for the Companion and the Guildhall. Both are free for players. See [Your Phone](your-phone.md).
 
@@ -22,14 +22,14 @@ The Host pays for the Companion and the Guildhall. Both are free for players. Se
 ## Stuff You Need
 ### Players
 
-- **Your phone, with the LAWS Companion app installed** (free). See [Your Phone](your-phone.md).
+- **Your phone, with the L.A.W.S. Companion app installed** (free). See [Your Phone](your-phone.md).
 - **A costume.**
 - **[Packets](#packets)** -- a handful to throw as spells, arrows and other calls.
 - **Props for the character you want to play:** a boffer weapon, a set of "lockpicks", a journal to use as a [spellbook](../04-magic/spellcasting.md#spellbooks), a holy symbol. Tags attach to props, so the prop should look the part.
 
 ### Host and Referees
 
-The **Host** creates the game in the LAWS Guildhall, pays for it and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
+The **Host** creates the game in the L.A.W.S. Guildhall, pays for it and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
 
 - A place with electricity (and internet access, ideally)
 - **Packets and Props** for your NPCs and monsters (masks, boffers, etc.)

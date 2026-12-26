@@ -7,11 +7,11 @@ status: draft
 
 # Running a Game
 
-For the people running a LAWS campaign: the Host and the Referees. Players don't need anything here, but nothing here is secret either.
+For the people running a L.A.W.S. campaign: the Host and the Referees. Players don't need anything here, but nothing here is secret either.
 
 ## Host and Referees
 
-- **The Host** creates the game in the LAWS Guildhall, pays for it, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
+- **The Host** creates the game in the L.A.W.S. Guildhall, pays for it, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
 - **Referees** run the event: they make rules calls, play out deaths, hand out treasure and look after the Bank. The Host chooses them.
 
 In a small game, one person can be both. The Host can do anything a Referee can.

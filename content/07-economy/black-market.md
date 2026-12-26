@@ -7,7 +7,7 @@ status: draft
 
 # The Black Market
 
-The **Black Market** is a page in the LAWS Guildhall, and like Storefronts it's **open to everyone**. Nobody needs anyone in their address book. **Sellers and Buyers are anonymous**, to each other and to the Spy running the Fence. Only the Referees see who's who.
+The **Black Market** is a page in the L.A.W.S. Guildhall, and like Storefronts it's **open to everyone**. Nobody needs anyone in their address book. **Sellers and Buyers are anonymous**, to each other and to the Spy running the Fence. Only the Referees see who's who.
 
 Legal and ILLEGAL goods can both go through it.
 

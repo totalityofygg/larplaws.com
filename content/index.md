@@ -1,23 +1,23 @@
 ---
-title: LAWS — Live Action World System
+title: L.A.W.S. — Live Action World System
 section: Home
 order: 0
 status: draft
 ---
 
-# LAWS — Live Action World System
+# L.A.W.S. — Live Action World System
 
-LAWS is a generic fantasy LARP system that anyone can pick up quickly. These pages are the complete rules, split into short pages you can read in order or jump between.
+L.A.W.S. is a generic fantasy LARP system that anyone can pick up quickly. These pages are the complete rules, split into short pages you can read in order or jump between.
 
 > [!note] Draft
 > These rules are a work in progress. Anything marked **Proposed** is a suggestion that hasn't been confirmed yet, and anything marked **Open** still needs a decision. See [Open questions](_design-notes/open-questions.md) for the full list.
 
 > [!info] Bring your phone
-> At an event, the **LAWS Companion** app holds your character, the people you've met, locks and loot. Between games, you craft, trade and scheme on a website, the **LAWS Guildhall**. See [Playing the Game](00-playing-the-game/index.md) for everything you need.
+> At an event, the **L.A.W.S. Companion** app holds your character, the people you've met, locks and loot. Between games, you craft, trade and scheme on a website, the **L.A.W.S. Guildhall**. See [Playing the Game](00-playing-the-game/index.md) for everything you need.
 
 ## The rules
 
-0. **[Playing the Game](00-playing-the-game/index.md)** — what you need to play or run LAWS, your phone, and player safety.
+0. **[Playing the Game](00-playing-the-game/index.md)** — what you need to play or run L.A.W.S., your phone, and player safety.
 1. **[The Basics](01-the-basics/index.md)** — the eight basic concepts, and how combat calls work: Sources, Delivery, Effects, health and fights.
 2. **[Characters](02-characters/index.md)** — Birthright, Destiny, Marks, Curses, levels and Lots.
 3. **[Talents](03-talents/index.md)** — the Talents you can buy under Combat, Guile, Sorcery and Faith.

@@ -9,9 +9,11 @@ status: draft
 
 ## No touching
 
-**LAWS is a no-touching game.** You never put your hands on another player — not to search them, not to restrain them, not to deliver an effect. Weapons and packets do the touching; everything else is done with words.
+**L.A.W.S. is a no-touching game.** You never put your hands on another player — not to search them, not to restrain them, not to deliver an effect. Weapons and packets do the touching; everything else is done with words.
 
-**The exception is people who know each other** and have already said it's OK. If you haven't asked, or you aren't sure, the answer is no.
+**The exception is people who know each other** and have already given consent. If you haven't asked, or you aren't sure, the answer is no.
+
+**Consent can be withdrawn at any time.**   It should always be clear, voluntary, and communicated without pressure, manipulation, or fear.
 
 ## What "touch" means
 

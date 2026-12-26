@@ -13,7 +13,7 @@ A **Session** runs from the start of one game to the start of the next. It has t
 
 1. **Check-in** -- the game starts; anything you asked to withdraw from your Ledger is handed out. The game ends at **checkout**, where you turn in your tags and coin. See [Check-in and Checkout](../02-characters/check-in-and-checkout.md).
 2. **In game** -- live play.
-3. **Between games** -- you play on the website, the [LAWS Guildhall](../00-playing-the-game/your-phone.md#the-guildhall).
+3. **Between games** -- you play on the website, the [L.A.W.S. Guildhall](../00-playing-the-game/your-phone.md#the-guildhall).
 
 ## Actions
 

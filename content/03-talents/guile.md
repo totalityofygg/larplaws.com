@@ -55,7 +55,7 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 
 ## Locks
 
-Locks in LAWS are real **4-number combination locks** with a QR code on the back. To pick one you need **Tools** -- a real set of picks with the tag attached. Scan the lock in the app, and your **Locks** Talent decides how many numbers you're shown, from the left:
+Locks in L.A.W.S. are real **4-number combination locks** with a QR code on the back. To pick one you need **Tools** -- a real set of picks with the tag attached. Scan the lock in the app, and your **Locks** Talent decides how many numbers you're shown, from the left:
 
 | Talent                                                        | You're shown   | Left to try                        |
 | ------------------------------------------------------------- | -------------- | ---------------------------------- |

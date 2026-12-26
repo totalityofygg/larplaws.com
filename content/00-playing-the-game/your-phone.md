@@ -7,14 +7,14 @@ status: draft
 
 # Your Phone
 
-**LAWS is played partly on your phone.** The **LAWS Companion** app holds your character and the people you've met, and it's how you pick locks, read tags, find clues and identify strange items. It works offline, so no signal is needed once you've checked in.
+**L.A.W.S. is played partly on your phone.** The **L.A.W.S. Companion** app holds your character and the people you've met, and it's how you pick locks, read tags, find clues and identify strange items. It works offline, so no signal is needed once you've checked in.
 
 No phone, or a dead one? A Referee can do anything the app does, with a printed card.
 
 ## Joining a game
 
 1. **Open the invite link** from your game's **Host**, the person who set it up.
-2. **Create an account** on the LAWS Guildhall, if you don't have one. The same login works in the app.
+2. **Create an account** on the L.A.W.S. Guildhall, if you don't have one. The same login works in the app.
 3. **Create a character** for that game. See [Character Creation](../02-characters/character-creation.md). If your game uses Vocations, you'll choose what your free [Mule](../06-vocations/mules.md) gathers, too.
 
 Each game has its own characters, coin and goods, and nothing carries over from one game to another. The app and the Guildhall are free for players. What an event costs, and how you pay for it, is up to the Host.
@@ -30,7 +30,7 @@ Each game has its own characters, coin and goods, and nothing carries over from 
 
 ## The Guildhall
 
-**Vocations aren't played on your phone.** Everything your character does between games happens on a website, the **LAWS Guildhall**:
+**Vocations aren't played on your phone.** Everything your character does between games happens on a website, the **L.A.W.S. Guildhall**:
 
 | At the event: the Companion | Between games: the Guildhall |
 |---|---|

@@ -7,7 +7,7 @@ status: draft
 
 # Prices
 
-Every price in LAWS is built from one number: **an Action is worth about 2 coins.**
+Every price in L.A.W.S. is built from one number: **an Action is worth about 2 coins.**
 
 ## The formula
 

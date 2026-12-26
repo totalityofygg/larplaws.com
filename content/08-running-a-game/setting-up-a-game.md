@@ -9,7 +9,7 @@ status: draft
 
 ## What every game assumes
 
-LAWS assumes three things about your world, whatever else it's like:
+L.A.W.S. assumes three things about your world, whatever else it's like:
 
 > [!note] Without Vocations
 > Only the Laws and law enforcement matter. The State and its Treasury, the money supply, Mules, Patrons and the starting NPCs are all part of the Vocation economy: skip them. See [Playing without Vocations](playing-without-vocations.md) for tags and treasure instead.
@@ -25,7 +25,7 @@ A few answers shape the whole campaign:
 - **How many events a year?**
 - **How many players do you expect?**
 
-From these, LarpLaws can set up the rest for you:
+From these, the Guildhall can set up the rest for you:
 
 - **The level curve.** The standard curve reaches level 10 in about 29 events. A shorter or busier campaign gets a curve that reaches level 10 at about 90% of the campaign.
 - **The money supply.** 100 coins per player per year: each player adds 100 to the economy, and the game tops up by 100 per active player each year.
@@ -43,7 +43,7 @@ The **[Host](index.md#host-and-referees)** chooses these when they create the ga
 - **Flavor names:** goods work under their generic names (*Reagent (Animal)*), or rename them for your setting (*Rabbit Foot — Reagent (A)*), including the ILLEGAL ones (*Nightshade — ILLEGAL Reagent (P)*). Your Fabled Bullion might be orichalcum or unobtanium.
 - **Starting NPCs:** every new game opens with three NPCs to get the economy off the ground: a **Cook**, a **Merchant** and an **Alchemist**. See [Starting NPCs](#starting-npcs).
 - **Known to everyone:** mark any NPC to appear in **every character's address book** by default. Everyone in town knows the Mayor — or the town's Merchant, so Exchanges work from the first Session.
-- **Petty fines:** the list of made-up reasons the State gives for fines during a Crackdown. LarpLaws comes with a starter list (*eating fish without a license*, *littering*, *vagrancy*, *loitering with intent to loiter*, *an unlicensed hat*…); add your own.
+- **Petty fines:** the list of made-up reasons the State gives for fines during a Crackdown. The Guildhall comes with a starter list (*eating fish without a license*, *littering*, *vagrancy*, *loitering with intent to loiter*, *an unlicensed hat*…); add your own.
 - **New products:** add goods of your own for your game — a cursed idol, a regional dish, a guild seal. You can't add raw materials; every recipe has to be built from the ones that exist.
 - **ILLEGAL goods:** you don't mark anything ILLEGAL. Anything made with an [ILLEGAL material](../07-economy/raw-materials.md#illegal-materials) is ILLEGAL, so to make a new product ILLEGAL, put one in its recipe.
 

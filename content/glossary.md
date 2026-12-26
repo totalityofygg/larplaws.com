@@ -161,7 +161,7 @@ status: draft
 
 **Hidden Pocket** — Adept Spy: keep back up to 3 ILLEGAL tags when looted.
 
-**Host** — the person who creates a game in the LAWS Guildhall, pays for it, chooses its settings and invites the players. Can also be a Referee.
+**Host** — the person who creates a game in the L.A.W.S. Guildhall, pays for it, chooses its settings and invites the players. Can also be a Referee.
 
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
@@ -245,7 +245,7 @@ status: draft
 
 **Psionics** — Sorcery, Legend: you can never be Silenced. Formerly *Silent Casting* / *Telepath*.
 
-**Quality** — a building block on a character or item. Everything in LAWS is made of them.
+**Quality** — a building block on a character or item. Everything in L.A.W.S. is made of them.
 
 **Read the Mark** — Expert Spy: see what a contact withdrew at check-in.
 

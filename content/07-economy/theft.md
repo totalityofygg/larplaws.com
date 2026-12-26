@@ -11,7 +11,7 @@ status: draft
 
 Real people are playing these characters, so there are three limits:
 
-- **Never touch the person.** LAWS is a [no-touching game](../00-playing-the-game/player-safety.md#no-touching), and that includes reaching into their clothes.
+- **Never touch the person.** L.A.W.S. is a [no-touching game](../00-playing-the-game/player-safety.md#no-touching), and that includes reaching into their clothes.
 - **Only take things that belong to the game:** tags and coins. Never go through someone's real belongings. If you pick up something real by mistake, give it straight back.
 - **The tag is yours, but the prop isn't.** If you steal something with a prop, like a sword or a spellbook, make sure its owner has the prop back by the end of the event.
 
