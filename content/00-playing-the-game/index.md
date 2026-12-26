@@ -53,5 +53,5 @@ Bring plenty: **no packets, no spells** -- and no arrows either.
 
 - **[Quick Start](quick-start.md)** — new here? Two pages, and you're ready to play.
 - **[Your Phone](your-phone.md)** — the app, the Guildhall, your address book, tags, clues, and phones in a fight.
-- **[Player Safety](player-safety.md)** — the no-touching rule, what "touch" means in the rules, and when you can use a Touch ability.
+- **[Player Safety](player-safety.md)** — the no-touching rule, how to swing a weapon, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.

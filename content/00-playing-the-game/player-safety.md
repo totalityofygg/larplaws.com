@@ -35,6 +35,21 @@ Outside combat:
 
 If a friend goes down in a fight, throw a healing packet, [drag them clear](#moving-someone), or end the fight first. **If you aren't sure whether it's safe, it isn't.**
 
+## Swinging a weapon
+
+1. **Swing in a controlled arc**, a quarter to half a circle. Never wind up behind your back.
+2. **Hit just hard enough to be felt**, and no harder.
+3. **Touch your weapon to your shoulder before you swing again.** Any part of the weapon will do. You can still block, move and talk, but you can't attack until you've done it.
+
+That last one stops **machine-gunning**: hitting someone over and over as fast as you can. A swing without it doesn't count.
+
+**With a weapon in each hand, you still get one swing at a time.** After you swing either one, touch that weapon to your shoulder before you attack again with *either* hand. You can block with both the whole time.
+
+- **Thrust gently**, and only with a weapon that has a padded tip.
+- **Never trap, hold or pin** someone else's weapon.
+
+**If someone's swinging too hard or too fast, don't argue about it mid-fight.** Tell a Referee afterward. If someone could get hurt, tell a Referee right away.
+
 ## Moving someone
 
 Some rules let you move another character: someone Incapacitated, or someone Rooted. **You don't have to touch them to do it.**

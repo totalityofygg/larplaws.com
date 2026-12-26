@@ -44,6 +44,7 @@ When you hit someone, say **where the power comes from**, then **what it does**:
 > "**Might 2**" -- "**Magic Root**" -- "**Purity 2**"
 
 - **An ordinary weapon hit is silent.** It does 1 point.
+- **Swing lightly, then touch your weapon to your shoulder** before you swing again. See [Swinging a weapon](player-safety.md#swinging-a-weapon).
 - **Weapons:** hit first, then call. **Spells and gods' gifts:** call, then throw. Shields don't block them.
 - **"Purity 2" heals you.** Everyone you can play has a soul, and Purity heals souls. So does "Vocation Heal 2". Most other numbers hurt.
 - **"Voice, to all..."** hits everyone who can hear it.

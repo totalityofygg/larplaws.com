@@ -39,7 +39,8 @@ So nobody has to call out every swing, a **strip of colored tape around the midd
 | **Unarmed[1-3]** <br>(Guile Talents)    | Two very short boffers; each rank allows longer ones                                                                             |
 
 - **Unarmed weapons can't be Disarmed**, but they can be Maimed.
-- **Fighting with a weapon in each hand** needs no special Mark or Talent.
+- **Fighting with a weapon in each hand** needs no special Mark or Talent. You still only get one swing at a time.
+- **After every swing, touch that weapon to your shoulder** before you attack again with either hand. See [Swinging a weapon](../00-playing-the-game/player-safety.md#swinging-a-weapon).
 
 ## Free Melee Weapons
 
