@@ -15,7 +15,7 @@ Two pages, and you're ready to play. Everything here has a longer version elsewh
 
 ## Before you arrive
 
-- **Open the invite link** from your game's Host, the person who set it up. It sets you up with the LAWS Companion app, which is free for players and holds your character. See [Your Phone](your-phone.md#joining-a-game).
+- **Open the invite link** from your game's Host, the person who set it up. It takes you to the LAWS Guildhall website to make your character. Then put the LAWS Companion app on your phone. Both are free for players. See [Your Phone](your-phone.md#joining-a-game).
 - **Bring a costume**, a safe weapon, and a handful of [packets](index.md#packets) to throw.
 
 ## Make a character
@@ -92,4 +92,4 @@ If you hear "**Short Count**" in the call, it only lasts for a count of 10. The 
 ## Between games
 
 - **You gain levels by coming to events**, and spend 3 more Lots each time you gain one.
-- **If your game uses [Vocations](../06-vocations/index.md)**, you'll also gather, craft and trade in the app, and you'll need a **Meal** before you next play.
+- **If your game uses [Vocations](../06-vocations/index.md)**, you'll also gather, craft and trade on the LAWS Guildhall website, and you'll need a **Meal** before you next play.

@@ -49,11 +49,11 @@ The **[Host](index.md#host-and-referees)** chooses these when they create the ga
 
 ## Starting NPCs
 
-A new game has no Cooks, no Merchants and no potions on day one. Three NPCs cover the gap. They're **dummies**: they spend no Actions and need no materials — the app simply stocks them. They're known to everyone, so they're in every character's address book, and they leave once their job is done.
+A new game has no Cooks, no Merchants and no potions on day one. Three NPCs cover the gap. They're **dummies**: they spend no Actions and need no materials — the Guildhall simply stocks them. They're known to everyone, so they're in every character's address book, and they leave once their job is done.
 
 ### The Cook
 
-**For the first three Sessions, the NPC Cook feeds everyone for free.** After the event, the app counts every character who played as having eaten. Nothing leaves their Ledger, so any Meal they already have is saved for later.
+**For the first three Sessions, the NPC Cook feeds everyone for free.** After the event, the Guildhall counts every character who played as having eaten. Nothing leaves their Ledger, so any Meal they already have is saved for later.
 
 **It buys from player Cooks first.** At the end of each of those Sessions, the NPC Cook buys Meals from player Cooks' [Storefronts](../07-economy/storefronts.md), up to one for each character who played, and makes only what's still missing.
 
@@ -113,16 +113,21 @@ Not everyone has a vocation. A fighter or a priest may have no way to earn betwe
 
 **A starting point: 3 coins' worth of treasure per player, every event.** That's the value of everything you put out, not a pile of physical coins. A Meal is usually worth about 2 coins, so it feeds everyone with a little left over.
 
-*Example:* for 30 players, that's 90 coins' worth. Early on, most of it can be food:
+*Example:* for 30 players, that's 90 coins' worth. Reagents are hidden around the site for people to find. Everything else is treasure, won from monsters and chests:
 
-| Treasure | How many | Worth |
-|---|---|---|
-| Coins | 20 | 20 |
-| Foodstuff | 20 | 40 |
-| Meals | 15 | 30 |
+| Treasure | Where | How many | Worth |
+|---|---|---|---|
+| Mundane Reagents | To find | 8 | 16 |
+| Scarce Reagent | To find | 1 | 10 |
+| Uncommon Reagents | To find | 2 | 10 |
+| Bandage | To win | 1 | 4 |
+| Coins | To win | 14 | 14 |
+| Foodstuff | To win | 4 | 8 |
+| Meals | To win | 8 | 16 |
+| Novice scroll | To win | 1 | 12 |
 
 - **Foodstuff helps your Cooks.** Nobody can eat it raw, so whoever finds it has a reason to go and deal with a Cook.
-- **Spread it around.** One big chest feeds one group. Put treasure on monsters, hide it around the site, and pay it out for quests.
+- **Spread it around.** One big chest feeds one group. Put treasure on plenty of monsters, and pay some out for quests.
 - **Watch who's Hungry.** If characters without a vocation keep turning up Hungry, put out more.
 
-You set the amount each Session with [Treasure release](the-gm-screen.md#treasure-release).
+The Guildhall works this out for you before each event, and you can change it: see [Treasure release](the-gm-screen.md#treasure-release).

@@ -7,7 +7,7 @@ status: draft
 
 # The Black Market
 
-The **Black Market** is a screen on the LAWS Companion, and like Storefronts it's **open to everyone**. Nobody needs anyone in their address book. **Sellers and Buyers are anonymous**, to each other and to the Spy running the Fence. Only the Referees see who's who.
+The **Black Market** is a page in the LAWS Guildhall, and like Storefronts it's **open to everyone**. Nobody needs anyone in their address book. **Sellers and Buyers are anonymous**, to each other and to the Spy running the Fence. Only the Referees see who's who.
 
 Legal and ILLEGAL goods can both go through it.
 
@@ -24,7 +24,7 @@ The Cook's [Tainted Meal](../06-vocations/cook.md#sumbits) gets Mark: Illegal fr
 That leaves two ways to deal in them:
 
 - **Hand to hand**, in game.
-- **Through a Fence**, on the Black Market screen of the LAWS Companion — this page.
+- **Through a Fence**, on the Black Market page of the Guildhall, described here.
 
 ## Fences
 
@@ -32,7 +32,7 @@ A Spy can **Create Fence** for **1 Action**.
 
 - Each Fence gets a **random name**, and waits on the Black Market screen for someone to retain it.
 - A Spy can have up to **3 Fences** waiting or in use at once.
-- Nobody can trace a Fence back to its Spy: the app never shows a Fence's owner, not in a screen, a link or a code.
+- Nobody can trace a Fence back to its Spy: the Guildhall never shows a Fence's owner, not in a screen, a link or a code.
 - **Every time one of your Fences is arrested, you can run one fewer Fence next Session** (minimum 0). It resets after that, so an arrest costs you an event's worth of time. Keep your Fences safe.
 
 ### Wearing a Fence
@@ -58,7 +58,7 @@ A deal on the Black Market is a **Drop**.
 2. **Make your offer.** Put the goods you want to trade into the Drop, and if you like, a note saying what price or trade you'll take. Anyone can now see what's in the Drop.
 3. **Take bids.** Anyone can **bid**: coin, goods, whatever they like, as long as they have it. What they bid is locked in until they withdraw it. Bidders can't see each other's bids, but they can send the Seller a message, which arrives in the Seller's **inbox** from "Bidder 1", "Bidder 2" and so on. **The Seller can reply**, under the Fence's name, and the two can go back and forth until they settle on a price. Neither side ever learns who the other is.
 4. **Pick a bid.** The Seller picks one. Every other bid goes back to its Bidder, and the Drop is **in flight**.
-5. **Lockdown.** The Station locks down a few days before each event. Drops in flight face the State first (see Heat), then the survivors **land**: each side gets what the other put in, and the Fence is spent.
+5. **Lockdown.** The Guildhall locks down a few days before each event. Drops in flight face the State first (see Heat), then the survivors **land**: each side gets what the other put in, and the Fence is spent.
 
 If the Seller hasn't picked a bid by lockdown, the Drop goes home: the Seller gets their goods back, every Bidder gets their bid back, and **the 5 coin is gone**. The Fence goes back on the board. If someone retains it again, its Spy is paid again. So sell early, and give your Spy time to protect the cargo.
 

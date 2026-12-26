@@ -14,7 +14,7 @@ L.A.W.S. uses a single currency, **coins**, and a finite money supply that grows
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **[The Treasury](the-treasury.md)**     | The economy outside the game — the whole LARP world's. It holds **100 coins × the number of players**, and how full it is sets every price. [Merchants](../06-vocations/merchant.md) can buy from it and sell to it.                                                                                |
 | **The Bank**                            | Where your [Ledger](coin-and-the-bank.md#your-ledger) meets the game: at check-in it hands out the goods you've withdrawn (up to 5 Consumables, or more with a [Satchel](../06-vocations/outfitter.md#satchels), plus any Meals) and up to 5 coins; at checkout it puts everything you turn in back into your Ledger. See [The Bank](coin-and-the-bank.md#the-bank). |
-| **The Marketplace**                     | Player-facing trade in the app. Everyone's [Storefront](storefronts.md) is part of it; an [Exchange](merchants-and-trade.md#exchange) makes sure a trade between two particular people goes through, and Merchants run Exchanges.                                                                   |
+| **The Marketplace**                     | Player-facing trade in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall). Everyone's [Storefront](storefronts.md) is part of it; an [Exchange](merchants-and-trade.md#exchange) makes sure a trade between two particular people goes through, and Merchants run Exchanges.                                                                   |
 | **[The Black Market](black-market.md)** | Anonymous trade, legal and ILLEGAL: hand to hand in game, or through [Spies'](../06-vocations/spy.md) **Fences** on the Black Market screen. ILLEGAL goods never go through the Marketplace.                                                                                                        |
 
 ## Pages
@@ -36,5 +36,5 @@ L.A.W.S. uses a single currency, **coins**, and a finite money supply that grows
 ### Tips, theft and prices
 
 - **[Tips and Patrons](wages-and-patrons.md)**    How Entertainers earn.
-- **[Theft](theft.md)**    Pickpocketing coin, and looting the fallen.
+- **[Theft](theft.md)**    Picking pockets, and looting the fallen.
 - **[Prices](prices.md)**   What everything is worth, built from the value of an Action.

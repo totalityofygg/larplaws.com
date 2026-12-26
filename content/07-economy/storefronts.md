@@ -14,7 +14,7 @@ status: draft
 - **It costs no Actions.**
 - **Coin only**.  No swaps.
 - **Open to everyone.** You don't need to know a seller to buy from their Storefront.
-- **No ILLEGAL goods, knowingly.** The app won't let you list anything you can see is Illegal; those can only be sold hand to hand, or through a [Fence](black-market.md#fences). The one that slips through is the one nobody can see: a [Tainted Meal](../06-vocations/cook.md#sumbits).
+- **No ILLEGAL goods, knowingly.** The Guildhall won't let you list anything you can see is Illegal; those can only be sold hand to hand, or through a [Fence](black-market.md#fences). The one that slips through is the one nobody can see: a [Tainted Meal](../06-vocations/cook.md#sumbits).
 - **No Bribes or Gambits.** A Storefront can't be protected.
 
 You can't choose who buys from your Storefront. To sell to one particular person, or to swap goods for goods, use an [Exchange](merchants-and-trade.md#exchange).

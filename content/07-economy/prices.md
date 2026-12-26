@@ -134,7 +134,7 @@ The Treasury never buys or sells these (though a Tainted Meal can slip through, 
 | Oil of Death | Alchemist | Fabled Reagent (Mineral), Fabled Gem, Scarce ILLEGAL material | 7 | 76 |
 | Oil of Maiming | Alchemist | Uncommon Reagent (Mineral), ILLEGAL material | 4 | 17 |
 | Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | 2 / 3 / 5 | 10 / 12 / 16 |
-| Poisoned Chalice | Entertainer | ILLEGAL material (a Station action, not a good) | The Patron's cost | — |
+| Poisoned Chalice | Entertainer | ILLEGAL material (a Guildhall action, not a good) | The Patron's cost | — |
 | Poisoner's Ring | Artist | Jewelry, ILLEGAL material | 3 | 24 |
 | Poppy Tincture[2/3/5] | Doctor | ILLEGAL Reagent (Plant): Mundane / Mundane / Uncommon | 1 / 2 / 4 | 6 / 8 / 15 |
 | Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | 7 | 43 |

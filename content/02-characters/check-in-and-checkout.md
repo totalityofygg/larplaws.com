@@ -13,25 +13,39 @@ Every event starts with **check-in** and ends with **checkout**.
 
 ## Your Ledger
 
-Your **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** is your character's personal inventory in the app: all your coin and goods. Goods you make or buy between games go straight into your Ledger.
+Your **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** is your character's personal inventory in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall): all your coin and goods. Goods you make or buy between games go straight into your Ledger.
 
 **Your Ledger is safe; your pockets aren't.** Tags and coin you carry during a game can be lost, stolen, or [looted](../07-economy/theft.md#looting) if you're cut down. Turning them in puts them somewhere nobody can touch.
+
+## Are you coming?
+
+About a week before lockdown, you get **one reminder**, by email or in the app: **"Are you coming to the next event?"** Follow the **I'm coming** link to say yes. You can also say so in the Guildhall at any time before then.
+
+It tells the Referees how much treasure to bring. If your plans change, you can change your answer until lockdown. If you forget to answer, you can still come and play.
 
 ## Check-in
 
 Your character is already on your phone. At check-in, the [Bank](../07-economy/coin-and-the-bank.md#the-bank) will hand you anything you've **withdrawn** from your Ledger.
 
-- **Goods must be requested before the game.** Want to carry a Silverwash or three potions? Put in a withdrawal in the app ahead of time, and the tags are waiting for you at check-in. You can take **up to 5 Consumables** per game (1 to 3 more with a [Satchel](../06-vocations/outfitter.md#satchels)), plus as many Meals as you like.
+- **Goods must be requested before the game.** Want to carry a Silverwash or three potions? Put in a withdrawal in the Guildhall ahead of time, and the tags are waiting for you at check-in. You can take **up to 5 Consumables** per game (1 to 3 more with a [Satchel](../06-vocations/outfitter.md#satchels)), plus as many Meals as you like.
 - **Coin is the only thing you can withdraw on the spot.** No request needed — but only up to what the Bank's vault has on hand, first come, first served, and **up to 5 coins**. See [Coin and the Bank](../07-economy/coin-and-the-bank.md).
 
 See also [Sessions and Actions](../06-vocations/sessions-and-actions.md) and [Farmer, Hunter and Miner](../06-vocations/gathering.md).
 
 ## Checkout
 
-At the end of the game, turn in:
+At the end of the game, put what you want to keep safe in an envelope:
 
-1. **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games -- see [Going hungry](#going-hungry).
-2. **Any tags and coin you want to keep safe.** They go into your Ledger, just like depositing coin. Anything you hold on to stays at risk.
+1. **Take an envelope** and write your character's name on it.
+2. **Put your tags and coin inside**, and seal it.
+3. **Drop it in the box.**
+
+After the event, the Referees open the envelopes and add everything to your Ledger. The Guildhall opens for the new Session once they're done.
+
+What to put in:
+
+- **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games -- see [Going hungry](#going-hungry).
+- **Any tags and coin you want to keep safe.** Anything you hold on to stays at risk at the next event.
 
 **Never turn in used, expired or useless items.** Throw them away. A torn scroll, a crushed vial or a dead tag is junk, not something for the Referees to sort.
 
@@ -43,7 +57,7 @@ At the end of the game, turn in:
 
 **Every time you play, your character needs one Meal before you play again.** Only events you *play* count: if you miss a few, you don't get any hungrier.
 
-After an event you've played, the app takes one Meal from your Ledger as soon as there's one to take: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). You have until check-in at the next event you play. If there's still no Meal by then, you start that event **Hungry**, and it gets worse each time you play without eating:
+After an event you've played, the Guildhall takes one Meal from your Ledger as soon as there's one to take: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). You have until check-in at the next event you play. If there's still no Meal by then, you start that event **Hungry**, and it gets worse each time you play without eating:
 
 | Times you've played without eating since | You start the event | Effect |
 |---|---|---|

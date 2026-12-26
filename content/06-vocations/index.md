@@ -8,7 +8,7 @@ status: draft
 # Vocations
 
 > [!note]
-> Vocations are optional, though several Talents make use of them. If your game uses them, they run in the [LAWS Companion](../00-playing-the-game/your-phone.md).
+> Vocations are optional, though several Talents make use of them. If your game uses them, you play them between games on a website, the [LAWS Guildhall](../00-playing-the-game/your-phone.md#the-guildhall).
 
 >**Vocations are your character's other pursuits:**  gathering raw materials, turning them into goods, or putting goods to use. 
 

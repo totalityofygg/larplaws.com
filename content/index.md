@@ -13,7 +13,7 @@ LAWS is a generic fantasy LARP system that anyone can pick up quickly. These pag
 > These rules are a work in progress. Anything marked **Proposed** is a suggestion that hasn't been confirmed yet, and anything marked **Open** still needs a decision. See [Open questions](_design-notes/open-questions.md) for the full list.
 
 > [!info] Bring your phone
-> LAWS is played partly on your phone, through the LAWS Companion app: your character, your goods, the people you've met, locks and loot. See [Playing the Game](00-playing-the-game/index.md) for everything you need.
+> At an event, the **LAWS Companion** app holds your character, the people you've met, locks and loot. Between games, you craft, trade and scheme on a website, the **LAWS Guildhall**. See [Playing the Game](00-playing-the-game/index.md) for everything you need.
 
 ## The rules
 

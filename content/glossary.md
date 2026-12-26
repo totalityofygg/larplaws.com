@@ -35,15 +35,15 @@ status: draft
 
 **Avert** — an Effect: ignore one attack of any kind ("Boon Avert").
 
-**Bank** — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, or more with a Satchel, plus any Meals — and up to 5 coins) at check-in, and takes your deposits back into your Ledger at checkout. Its vault holds the physical coins.
+**Bank** — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, or more with a Satchel, plus any Meals — and up to 5 coins) at check-in, and what you turn in at checkout goes back into your Ledger. Its vault holds the physical coins.
 
 **Beckon** — an Effect: take 10 steps toward the attacker.
 
-**Bind** — move a whole scroll's spell into your character between games, in the app. Erases the scroll; then print the spell into your spellbook.
+**Bind** — move a whole scroll's spell into your character between games, in the Guildhall. Erases the scroll; then print the spell into your spellbook.
 
 **Birthright** — what you are. Playable: Mortal, Fae, Daemon, Murk. Each gives four Marks, including Hallowed and a linking Mark that opens one free Discipline. Formerly *Lifeforce*.
 
-**Black Market** — the Station's anonymous trading screen, open to everyone, where legal and ILLEGAL goods change hands through Fences in Drops.
+**Black Market** — the Guildhall's anonymous trading page, open to everyone, where legal and ILLEGAL goods change hands through Fences in Drops.
 
 **Bleed Count** — while Bleeding, a count of 100; reach it without aid and you die.
 
@@ -69,7 +69,9 @@ status: draft
 
 **Cast** — a Delivery: a spell or a Small God's gift, thrown as a packet. Call it, then throw. It's spent hit or miss, and shields don't block it.
 
-**Checkout** — the end of an event: turn in your Meals, and any tags and coin you want kept safe in your Ledger.
+**Checkout** — the end of an event: seal your Meals, tags and coin in an envelope with your character's name on it. The Referees add them to your Ledger after the event.
+
+**Clue** — a QR code on something in the game. Scan it to learn about it; your vocation, Marks or Talents may show you more than others see.
 
 **Collect Tip** — Entertainer: each Action earns 2 coins plus the Culture tier (tier 1 at 10 Culture, 2 at 30, 3 at 60, 4 at 100), until the tip pot runs out.
 
@@ -147,6 +149,8 @@ status: draft
 
 **Grit** — your own toughness. 2 to start, +1 per level, plus Hardy, Mighty and Indefatigable (17 at most), plus one boost of up to +7 from a Potion of Fortitude, a Nature gift or a Poppy Tincture. Lost after Protection; healed by Purity or Vocation Heal.
 
+**Guildhall** — the website where you create your character, and gather, craft and trade between games. (The Companion is the app you use at the event.)
+
 **Hallowed** — has a soul. Purity heals you, Corruption harms you.
 
 **Hard Headed** — Combat: Resist Knockout.
@@ -157,7 +161,7 @@ status: draft
 
 **Hidden Pocket** — Adept Spy: keep back up to 3 ILLEGAL tags when looted.
 
-**Host** — the person who creates a game in the LAWS Companion, pays for it, chooses its settings and invites the players. Can also be a Referee.
+**Host** — the person who creates a game in the LAWS Guildhall, pays for it, chooses its settings and invites the players. Can also be a Referee.
 
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
@@ -177,11 +181,13 @@ status: draft
 
 **Knockout** — an Effect: you fall down Incapacitated for a Long Count, insensate to the world. Someone can move you at a slow walk, or at a run with Mark: Strong.
 
-**Ledger** — your character's personal inventory in the app: all your coin and goods. Safe from theft.
+**Ledger** — your character's personal inventory in the Guildhall: all your coin and goods. Safe from theft.
 
 **Legend** — the tier Mark for level 10. Buying it makes a Hero a [Superhero](08-running-a-game/superheroes.md).
 
-**Lockdown** — the days before each event when the Station is closed and Drops, raids and lapses are worked out.
+**Literate** — a Mark: you can read and write, so you can read notices and cast from scrolls. Free with Mark: Sorcerer, and for Scholars.
+
+**Lockdown** — the days before each event when the Guildhall is closed to players, the Referees get their treasure for the event, and Drops, raids and lapses are worked out.
 
 **Locks[1-4]** — how many numbers of a lock's combination you see when you scan it. Locks[4] opens anything.
 
@@ -193,7 +199,7 @@ status: draft
 
 **Mark** — a Quality that's part of who or what you are: a Birthright, a tier, a curse, Sacred, Illegal. Eternal: can't be Remedied or Suppressed, survives death, and only a Referee can change or remove it. Every character starts with their Birthright and its four Marks, their free Discipline's Mark, and Hero. Formerly *Essence Quality*.
 
-**Marketplace** — player-facing trade in the app: Storefronts and Exchanges.
+**Marketplace** — player-facing trade in the Guildhall: Storefronts and Exchanges.
 
 **Martial** — a Mark: use any weapon. Every Hero has it free; Commoners use only clubs, knives and staves.
 
@@ -210,6 +216,8 @@ status: draft
 **Mundane** — the lowest rarity.
 
 **Murk** — a playable Birthright: Dwarves, Halflings, Gnomes. Free Marks: Hallowed, Mechanical. Formerly *Subterra*.
+
+**Notice** — a clue pinned to a notice board: a job, a rumor or a warning. You need Mark: Literate to read it.
 
 **Novice** — the tier for levels 1–3, and the Mark you have then.
 
@@ -297,7 +305,7 @@ status: draft
 
 **Stickiness** — a Curse on an item: you can't put it down, drop it, give it away or sell it.
 
-**Storefront** — everyone's shop window in the app: set a price, and anyone can buy for coin. No Actions.
+**Storefront** — everyone's shop window in the Guildhall: set a price, and anyone can buy for coin. No Actions.
 
 **Strike** — a Combat or Guile ability called on a hit. It goes off only if it hits the body; each purchase is one per Breather, up to 3.
 

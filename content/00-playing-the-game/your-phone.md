@@ -7,17 +7,17 @@ status: draft
 
 # Your Phone
 
-**LAWS is played partly on your phone.** The **LAWS Companion** app holds your character, your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger) and the people you've met, and it's how you pick locks, read tags and identify strange items. It works offline, so no signal is needed once you've checked in.
+**LAWS is played partly on your phone.** The **LAWS Companion** app holds your character and the people you've met, and it's how you pick locks, read tags, find clues and identify strange items. It works offline, so no signal is needed once you've checked in.
 
 No phone, or a dead one? A Referee can do anything the app does, with a printed card.
 
 ## Joining a game
 
 1. **Open the invite link** from your game's **Host**, the person who set it up.
-2. **Create an account**, if you don't have one.
+2. **Create an account** on the LAWS Guildhall, if you don't have one. The same login works in the app.
 3. **Create a character** for that game. See [Character Creation](../02-characters/character-creation.md). If your game uses Vocations, you'll choose what your free [Mule](../06-vocations/mules.md) gathers, too.
 
-Each game has its own characters, coin and goods, and nothing carries over from one game to another. The app is free for players. What an event costs, and how you pay for it, is up to the Host.
+Each game has its own characters, coin and goods, and nothing carries over from one game to another. The app and the Guildhall are free for players. What an event costs, and how you pay for it, is up to the Host.
 
 ## The app
 
@@ -28,15 +28,28 @@ Each game has its own characters, coin and goods, and nothing carries over from 
 | **Swipe down** | Your **character sheet** |
 | **Swipe right** on your picture | What you can *do*: **Scan a tag** (everyone), **Pick a lock** (if you have [Locks](../03-talents/guile.md#locks)), **Identify** (if you're a [Scholar](../06-vocations/scholar.md#identify)) |
 
+## The Guildhall
+
+**Vocations aren't played on your phone.** Everything your character does between games happens on a website, the **LAWS Guildhall**:
+
+| At the event: the Companion | Between games: the Guildhall |
+|---|---|
+| See your character sheet and show your QR code | Create a character and spend [Lots](../02-characters/levels-and-lots.md#lots) |
+| Add people to your address book | Gather, craft, and give your [Mule](../06-vocations/mules.md) its orders |
+| Scan tags, locks, clues and strange items | Buy and sell in [Storefronts](../07-economy/storefronts.md), [Exchanges](../07-economy/merchants-and-trade.md#exchange) and the [Black Market](../07-economy/black-market.md) |
+| Report a death, and spin the [Wheel](../05-fate/the-wheel.md) | Work on Research, Patrons and Commissions |
+| Look at your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger) | Ask for goods from your Ledger, bind scrolls and print spells |
+| Get your reminder for the next event | Say [you're coming](../02-characters/check-in-and-checkout.md#are-you-coming) |
+
 ## Your address book
 
 **Scan someone's code, and they're in your address book.** It's one-way: scanning them doesn't put you in theirs.
 
-- Each entry shows their **name and picture**, with space underneath for your **notes**. You can add notes in the app, or on the website between games.
+- Each entry shows their **name and picture**, with space underneath for your **notes**. You can add notes in the app, or in the Guildhall between games.
 - **Players' characters** go in it when you scan them. Some **NPCs** are already there: the Referees can make an NPC known to everyone. **Mules** never appear in anyone's.
 - **A Referee who scans you** sees your character sheet instead.
 
-Your address book decides who you can deal with in the app:
+Your address book decides who you can deal with in the Guildhall:
 
 - Buy an [Exchange](../07-economy/merchants-and-trade.md#exchange) — you need both the Merchant and the other trader in yours.
 - Send a [Care Package](../07-economy/coin-and-the-bank.md#care-packages) of coin.
@@ -51,6 +64,16 @@ Anyone can buy from a [Storefront](../07-economy/storefronts.md) or trade on the
 **Tags carry nothing but a QR code.** To find out what you're holding, scan it: anyone can, and the app tells you what it is — *Healing Potion[4]*, *Scarce Reagent (Plant)*.
 
 Some finds are **real items** with a QR code — a necklace, a dagger, an idol. Those are a mystery until a Scholar [identifies](../06-vocations/scholar.md#identify) them.
+
+## Clues and notices
+
+**See a QR code on something in the game? Scan it.** It might be on a tapestry, a gravestone or a letter, and you may only find it when you search. The app tells you what you notice.
+
+**What you learn depends on who you are.** Everyone sees the basics. Your vocation, Marks or Talents might show you more, so it's worth calling a friend over to look.
+
+*Example:* a tapestry hangs in the great hall. I scan it: *"A wizard puts a band of goblins to flight."* A Scholar scans it and sees that, plus: *"The wizard is clearly Vorrun the Pale, a century before he was said to be born."*
+
+**Notices** are pinned to the notice board: jobs, rumors, warnings. You need **[Mark: Literate](../02-characters/marks.md)** to read one: sorcerers and Scholars have it free, and anyone else can buy it. If you can't read, find someone who can, and decide whether you trust what they tell you.
 
 ## Phones in a fight
 

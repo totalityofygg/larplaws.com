@@ -25,6 +25,8 @@ Scholars make the things of learning -- and they're the only ones who can **find
 | Forbidden Scroll (ILLEGAL): Novice / Adept / Expert | 1 / 4 / 7 |
 | Care Package (send coin) | 1 |
 
+**Every Scholar can read.** You get [Mark: Literate](../02-characters/marks.md) free when you choose this vocation.
+
 ## Products and Consumables
 
 | Good                                  | From                                                   | Type       | What it's for                  |
@@ -103,10 +105,10 @@ Some things in the game are **real items with a QR code:** a necklace, a dagger,
 
 Want to know something else, like how to kill the thing in the old mine, or who forged the black sword? Start a **Research Project**:
 
-1. Send your question to the Referees through the app.
+1. Send your question to the Referees in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall).
 2. The Referees either **reject** it ("there's no way you could know that") or set a **Difficulty** and write the answer.
 3. Spend as many **Actions** on it as you like, over as many Sessions as it takes. Progress carries over from one Session to the next.
-4. When your Actions reach the Difficulty, the answer is revealed, and stays in your app for good.
+4. When your Actions reach the Difficulty, the answer is revealed, and stays on your character for good.
 
 *Example:* I research how to kill the big bad. The Referees know it has a weakness; they set a Difficulty of 15 and write it down. Over the next few Sessions I spend 15 Actions, and the answer appears.
 

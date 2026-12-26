@@ -9,7 +9,7 @@ status: draft
 
 >The **Treasury** is the economy outside the game -- the whole LARP world's coin and goods. Merchants buy from it and sell to it, and its prices react to what players do.
 
->Your **[Ledger](coin-and-the-bank.md#your-ledger)** is your character's inventory in the app, containing every coin and every good you own.
+>Your **[Ledger](coin-and-the-bank.md#your-ledger)** is your character's inventory in the Guildhall, containing every coin and every good you own.
 
 ## Buy and Sell prices
 
@@ -43,7 +43,7 @@ Player count alone barely moves prices: each new player brings both their 100 co
 
 ### 2. Cover: one good at a time
 
-The app knows what's in every Ledger and in the Treasury's warehouse. It **doesn't** know what happens to a tag once it's out in the game, so it counts the difference: **anything withdrawn at check-in that isn't deposited at checkout is counted as used up**. Some of it is really in someone's pocket, or was traded or looted, and it simply reappears when someone deposits it. Over a few Sessions that evens out.
+The Guildhall knows what's in every Ledger and in the Treasury's warehouse. It **doesn't** know what happens to a tag once it's out in the game, so it counts the difference: **anything withdrawn at check-in that isn't deposited at checkout is counted as used up**. Some of it is really in someone's pocket, or was traded or looted, and it simply reappears when someone deposits it. Over a few Sessions that evens out.
 
 What matters isn't how much of a good there is, but how long it would **last**:
 
@@ -66,7 +66,7 @@ Work it out once for the Buy price and once for the Sell price, starting from ea
 
 ### Tracking tags
 
-To count tags out in the world, **every tag carries a serial number** (or QR code). The app logs each one when it's issued at check-in and when it's deposited at checkout. Used and expired goods are thrown away, never turned in, so a tag that's withdrawn and doesn't come back is counted as **used up** until someone deposits it.
+To count tags out in the world, **every tag carries a serial number** (or QR code). The Guildhall logs each one when it's issued at check-in, and when the Referees add it back to a Ledger after checkout. Used and expired goods are thrown away, never turned in, so a tag that's withdrawn and doesn't come back is counted as **used up** until someone deposits it.
 
 ### When the Treasury runs dry
 

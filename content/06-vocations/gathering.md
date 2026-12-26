@@ -48,7 +48,7 @@ Each Session, a gatherer picks raw materials from their profession's list:
 | A **precious material**, Mundane                   | 1 Action                                             |
 | A precious material, Uncommon                      | 2 Actions                                            |
 | A precious material, Scarce                        | 3 Actions                                            |
-| A precious material, Fabled                        | Can't be picked -- field tags and quests only        |
+| A precious material, Fabled                        | Can't be picked -- found or won only                 |
 | An **ILLEGAL** precious material                   | One Action more than the legal one of the same grade |
 
 Any mix is allowed: a level 6 Farmer could take two Scarce Reagents (Plant), or six Lumber. See [Raw Materials](../07-economy/raw-materials.md).
@@ -59,11 +59,13 @@ Any mix is allowed: a level 6 Farmer could take two Scarce Reagents (Plant), or 
 - **Picks made at the check-in table** get one fewer. (A new level 1 character gets none -- your first goods come from what you find.)
 - **Standing orders:** save a default set of picks that repeats every Session. It counts as picking early.
 
-The app sends a **reminder** to anyone who hasn't picked a few days before the game.
+If you haven't picked yet, the [reminder](../02-characters/check-in-and-checkout.md#are-you-coming) you get before each event will tell you.
 
 ## Finding things
 
-Raw materials also turn up as **tags** around the site, rewarding people who go out and explore. That's the only way to find **Fabled** materials.
+**Reagents** also turn up as **tags** hidden around the site, rewarding people who go out and explore. Find one, and it's yours, whatever your vocation. Other raw materials turn up as treasure, on monsters and in chests.
+
+**Fabled** materials can't be gathered, so those are the only ways to get one: a Fabled Reagent has to be found, and a Fabled Gem or Bullion has to be won.
 
 ## ILLEGAL materials
 

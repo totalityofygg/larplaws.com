@@ -18,11 +18,11 @@ So a goblin might throw a Fireball from a scroll at you (provided it's Literate)
 
 ## Binding a scroll
 
-A **mage** can **bind** a whole scroll into their spellbook -- **between games only**, in the app, never during a game. During a game you can only cast from it, and then it's torn.
+A **mage** can **bind** a whole scroll into their spellbook -- **between games only**, in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall), never during a game. During a game you can only cast from it, and then it's torn.
 
 - **You need the scroll's tier Mark to bind it:** Mark: Adept for an Adept scroll, Mark: Expert for an Expert one. See [Spell tiers](spellcasting.md#spell-tiers).
 - Binding **erases the scroll** from your Ledger. The spell is added to your character instead.
-- You can then [print it](spellcasting.md#your-spells-in-the-app) and add it to your spellbook.
+- You can then [print it](spellcasting.md#your-spells-in-the-guildhall) and add it to your spellbook.
 
 > [!note] Without Vocations
 > Nobody copies scrolls: they come only as treasure. See [Playing without Vocations](../08-running-a-game/playing-without-vocations.md).

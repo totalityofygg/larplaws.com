@@ -9,7 +9,7 @@ status: draft
 
 While the rules were built around Vocations (rather than the other way around), **[Vocations](../06-vocations/index.md) are optional.** Without them there are no crafters and **no market**: nobody makes potions, forges swords or copies scrolls. Everything else in the rules works the same.
 
-**You still use the [app](../00-playing-the-game/your-phone.md).** It holds your characters, reads your tags, opens locks and spins the Wheel, just as it does in any other game. You simply never touch the crafting and trading parts.
+**You still use the [app](../00-playing-the-game/your-phone.md).** It holds your characters, reads your tags, opens locks and spins the Wheel, just as it does in any other game. In the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall), you only create characters and spend Lots: you never touch the crafting and trading parts.
 
 The [tags](../00-playing-the-game/tags.md) still matter. Players still need Arms to swing a sword, a Spellbook to cast and a Holy Symbol to pray. **The Referees make them instead**, and hand them out as starting equipment and as **treasure**.
 

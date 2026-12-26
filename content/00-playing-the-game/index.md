@@ -9,7 +9,13 @@ status: draft
 
 The Live Action World System (L.A.W.S.) is a set of generic rules to enable you to run your own LARP with a fantasy bent, including a robust economy.
 
-The rules are free. To run a game, you'll use the **LAWS Companion**: a paid app that keeps track of the characters, the goods and the economy for you. It's free for players.
+LAWS comes in three parts:
+
+- **The rules**, which you're reading. They're free.
+- **The LAWS Companion**, the app on your phone, for use at the event.
+- **The LAWS Guildhall**, the website where your character crafts, trades and schemes between games.
+
+The Host pays for the Companion and the Guildhall. Both are free for players. See [Your Phone](your-phone.md).
 
 **New to the game? Start with the [Quick Start](quick-start.md).**
 
@@ -23,7 +29,7 @@ The rules are free. To run a game, you'll use the **LAWS Companion**: a paid app
 
 ### Host and Referees
 
-The **Host** creates the game in the LAWS Companion, pays for it and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
+The **Host** creates the game in the LAWS Guildhall, pays for it and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
 
 - A place with electricity (and internet access, ideally)
 - **Packets and Props** for your NPCs and monsters (masks, boffers, etc.)
@@ -31,6 +37,7 @@ The **Host** creates the game in the LAWS Companion, pays for it and invites the
 - **Duct Tape** in **white, blue, green and red**, to show what a weapon is (see [Weapon colors](../01-the-basics/weapons-and-shields.md#weapon-colors)), and **brown** for wrapping homemade clubs
 - **4-number combination locks**, if you want chests and doors for thieves to pick (see [Locks](../03-talents/guile.md#locks))
 - **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up))
+- **Envelopes, and a box to drop them in**, for [checkout](../02-characters/check-in-and-checkout.md#checkout)
 - **A printer and some scissors**, for tags.
 - **White cardstock for tags**, about 65 lb: most home printers can handle it. If you have the money, get **a laminating machine** too, so your tags survive bad weather. Only laminate the tags people keep, like gear: Consumables and scrolls have to tear
 
@@ -45,6 +52,6 @@ Bring plenty: **no packets, no spells** -- and no arrows either.
 ## Also in this section
 
 - **[Quick Start](quick-start.md)** — new here? Two pages, and you're ready to play.
-- **[Your Phone](your-phone.md)** — the app, your address book, tags, and phones in a fight.
+- **[Your Phone](your-phone.md)** — the app, the Guildhall, your address book, tags, clues, and phones in a fight.
 - **[Player Safety](player-safety.md)** — the no-touching rule, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.

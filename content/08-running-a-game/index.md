@@ -11,7 +11,7 @@ For the people running a LAWS campaign: the Host and the Referees. Players don't
 
 ## Host and Referees
 
-- **The Host** creates the game in the LAWS Companion, pays for it, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
+- **The Host** creates the game in the LAWS Guildhall, pays for it, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
 - **Referees** run the event: they make rules calls, play out deaths, hand out treasure and look after the Bank. The Host chooses them.
 
 In a small game, one person can be both. The Host can do anything a Referee can.
@@ -28,4 +28,4 @@ In a small game, one person can be both. The Host can do anything a Referee can.
 - **[Scripting](scripting.md)** — playing NPCs, and why it's worth it.
 - **[Item Ideas](item-ideas.md)** — magic items that aren't for sale.
 - **[Curse Ideas](curse-ideas.md)** — Curses to hand out, including ones that need Vocations.
-- **[The GM Screen](the-gm-screen.md)** — retiring characters, moving goods, Wills, and the Referee log.
+- **[The GM Screen](the-gm-screen.md)** — clues and notices, deaths, moving goods, Wills, and the Referee log.

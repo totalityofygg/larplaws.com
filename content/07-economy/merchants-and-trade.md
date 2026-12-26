@@ -41,7 +41,7 @@ An Exchange can hold a **work order** as well as goods, which is how you get som
 
 - A crafter puts a work order on their side of the Exchange, for **something they know how to make**, along with any goods they're providing themselves.
 - **Creating the work order costs as many Actions as the item takes to make.** You spend them up front, so there's no worrying later about whether you have enough.
-- When both sides accept, the app checks the Exchange. If the goods in it **can fulfill the work order**, the materials are used up, the item is made, and everything changes hands.
+- When both sides accept, the Guildhall checks the Exchange. If the goods in it **can fulfill the work order**, the materials are used up, the item is made, and everything changes hands.
 - If they **can't**, the deal fails: everything goes back to whoever put it in. The coin paid for the Exchange is lost, and so are the Actions spent on the work order.
 
 *Example:* a Smith puts a work order for a Magic Weapon (4 Actions) into the Exchange, plus the Lumber they have spare. You put in the Runesteel and the Smith's price. You both accept, the Exchange has everything the recipe needs, and the sword lands in your Ledger.

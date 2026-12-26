@@ -71,13 +71,13 @@ A spellbook is a real book with its tag attached.  The book:
 
 Your Wizard's Seal makes a spellbook **yours**: nobody can read or cast from it except the person whose Seal is on the front page.
 
-- Someone can **steal** your spellbook -- not by pickpocketing, but by picking it up if you're not paying attention -- to stop you casting. It's no use to them: they can't read it, cast from it or sell it.
+- Someone can **steal** your spellbook -- by picking it up while you're not paying attention -- to stop you casting. It's no use to them: they can't read it, cast from it or sell it.
 - **Dropped or Disarmed?** Just pick it back up. It costs you time finding the right page again, but that's all.
 - Without a book in hand you can't cast spells until you get it back or make a new one. Bolt still works if you're wearing a [Fetish](../06-vocations/artist.md#fine-goods).
 
-## Your spells in the app
+## Your spells in the Guildhall
 
-Every spell you've bound is recorded on your character in the app, so your spells are never lost -- only the book is.
+Every spell you've bound is recorded on your character in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall), so your spells are never lost -- only the book is.
 
 - **Print your spells at any time** from your character page, one spell per page. Each printout carries a **QR code** naming the character it's bound to, and a Referee can scan your book at any time.
 - **Making a new spellbook** means buying a **Spellbook** tag from a [Scholar](../06-vocations/scholar.md), putting your Wizard's Seal on its front page, and pasting or stapling your printed spells in.

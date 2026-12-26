@@ -14,7 +14,7 @@ Merchants move goods. They don't gather or make anything; they run the **[Exchan
 > - **[The Treasury](../07-economy/the-treasury.md)** -- the economy outside the game. It buys and sells goods, and its prices move.
 > - **[Exchange](../07-economy/merchants-and-trade.md#exchange)** -- a safe deal between two players, bought from a Merchant.
 > - **[Storefront](../07-economy/storefronts.md)** -- everyone's shop window: set a price, sell for coin.
-> - **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** -- your inventory in the app: all your coin and goods.
+> - **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** -- your inventory in the Guildhall: all your coin and goods.
 
 ## At a glance
 
