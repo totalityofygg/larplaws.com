@@ -23,7 +23,7 @@ Monsters are statted **flat**: a monster's **level equals its Grit**, from 1 to 
 | **Gift of the Fae** *(Referee-only Mark, high level)* | Weapon hits do nothing unless the weapon is magic. Spells and other calls still work | Ghost, elemental |
 | Hallowed / Unhallowed | Purity and Corruption flip as for characters | Skeleton: Unhallowed |
 | Clawed *(proposed)* | Natural weapons: can't be Disarmed, can be Maimed | Wolf, ghoul |
-| Fearsome *(proposed)* | Can call Voice Fear once per Breather | Dragon |
+| Fearsome *(proposed)* | Can call "Voice, to all: Short Count Fear" once per Breather | Dragon |
 | Regenerating *(proposed)* | Gets back up unless finished with a named Source | Troll: only Nature keeps it down |
 | Enduring[2-3] *(proposed)* | Must be brought down that many times | Boss: level 10, Armored[6], Enduring[3] |
 

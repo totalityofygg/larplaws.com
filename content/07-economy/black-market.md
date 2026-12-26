@@ -68,18 +68,18 @@ The State watches the Black Market. How closely depends on the **Heat**:
 
 - Heat starts at **1**.
 - **Every Drop that lands** adds **1**.
-- **Every Session with no Drops landing**, it drops by **2** (never below 1).
+- **Every Session, it cools**, whatever happened: by **1 for every 10 players** in the game, and always by at least **2** (never below 1).
 
 At each lockdown, the State rolls **twice**: once to **raid the Black Market**, and once to [raid Storefronts](storefronts.md#raids). On the Black Market, it searches **only the Drops in flight**, one at a time, and keeps going until it's made its catches.
 
 | Heat | Level | Chance of a raid (each market) | Catches (each market) |
 |---|---|---|---|
-| 1–2 | **Open Season** | — | 0: no raids |
-| 3–5 | **The Heat Turns Up** | 30% | 1 |
-| 6–9 | **The Net Tightens** | 60% | 2 |
-| 10+ | **Crackdown** | 100% | 3 |
+| 1–4 | **Open Season** | — | 0: no raids |
+| 5–9 | **The Heat Turns Up** | 30% | 1 |
+| 10–14 | **The Net Tightens** | 60% | 2 |
+| 15+ | **Crackdown** | 100% | 3 |
 
-When things are quiet, nobody raids.
+When things are quiet, nobody raids. In a 30-player game the Heat cools by 3 a Session, so three Drops landing a Session is quiet business; five or more will bring the State down on everyone.
 
 When the State catches a Drop, it **seizes** everything in it — both sides — and **arrests the Fence**, which disappears. The Referees are told.
 

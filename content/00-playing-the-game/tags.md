@@ -47,7 +47,7 @@ Used up once used: crush the vial or tear the tag, then throw it away.
 | **Healing Salve[1-9]** | Applied by someone else: Vocation Heal 1–9. Works on the Incapacitated | Doctor |
 | **Bandage** | Remedy Bleeding: back up to 1 Grit | Doctor |
 | **Splint** | Remedy Maim | Doctor |
-| **Smelling Salts** | Remedy Stun | Doctor |
+| **Smelling Salts** | Remedy Daze | Doctor |
 | **Antitoxin** | Remedy Blight | Doctor |
 
 ### Protection and resists
@@ -81,7 +81,7 @@ Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
 
 | Tag | What it does | Made by |
 |---|---|---|
-| **Poison[2/3/5]** | Coat your Arms: every hit calls Blight 2 / 3 / 5 until a Breather | Spy |
+| **Poison[2/3/5]** | Coat your Arms: your next 3 hits call Blight 2 / 3 / 5, or until a Breather | Spy |
 | **Assassin's Poison** | Skip the Death Blow count once: "Blight Death" on someone Incapacitated | Spy |
 | **Poppy Tincture[2/3/5]** | Given by someone else: Grit 2 / 3 / 5 until a Breather | Doctor |
 | **Potion of Resist Death** | Drink it: Resist Death once, until used or a Breather | Alchemist |

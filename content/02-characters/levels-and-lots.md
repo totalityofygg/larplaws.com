@@ -30,9 +30,10 @@ Only characters that are played gain levels.
 | **Novice** | 1 |
 | **Adept** | 4 |
 | **Expert** | 7 |
-| **Legend** | 10 |
 
->Your tier is a [Mark](marks.md). Every Hero gets **Mark: Novice** free, and gains **1 [Favor](../05-fate/favor.md)** with each tier Mark, Novice included -- 4 at most from tier Marks; **Adept**, **Expert** and **Legend** are Marks you buy once you reach their level, each requiring the one before. A Talent in a tier's list requires that tier's Mark.
+>Your tier is a [Mark](marks.md). Every Hero gets **Mark: Novice** free, and gains **1 [Favor](../05-fate/favor.md)** with each tier Mark, Novice included -- 3 at most; **Adept** and **Expert** are Marks you buy once you reach their level, each requiring the one before. A Talent in a tier's list requires that tier's Mark.
+
+There's one more tier waiting at **level 10**: see [Superheroes](../08-running-a-game/superheroes.md).
 
 ## Lots
 

@@ -48,10 +48,3 @@ Talents that grant Resists can be used once per Breather for every time you've p
 | Stoneskin        | —        | Yes       | Resist Might, Melee or Bolt                           |
 | Studied (Expert) | —        | Yes       | Add one Expert spell of your choice to your spellbook |
 | Ward[3]          | Ward[2]  | —         | +3 Protection in total                                |
-
-## Legend
-
-| Talent                 | Stackable | What it does                                                                                                                         |
-| ---------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Cataclysm *(proposed)* | —         | Once per event: Magic 10                                                                                                             |
-| Psionics               | —         | You can never be Silenced: you can always speak and cast. Lower-tier mages make do with [Mark: Talkative](../02-characters/marks.md) |

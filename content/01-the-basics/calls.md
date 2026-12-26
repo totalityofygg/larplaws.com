@@ -44,6 +44,7 @@ A **[Duration](durations.md)** is the amount of time a Trait is applied to your 
 
 For example, if you were to say:
 - "**Voice, to Hallowed: Purity 2**" -- everyone who hears this and has Mark: Hallowed is healed 2.
+- "**Voice, to all: Harmony Short Count Pacify**" -- everyone who hears this is Pacified for a count of 10. A Trait from a Voice call always lasts a Short Count.
 - "**Magic Root**" --  You can't move from where you're standing until you take a [Breather](fights-and-breathers.md).
 - "**Chaos Fear**" --  You must flee until whatever created the fear is no longer in sight.  The effect ends when you take a [Breather](fights-and-breathers.md).
 
@@ -53,11 +54,11 @@ Most calls stay two words. The extra parts only appear when they're needed.
 
 - **The Source always goes first**, after any delivery: "Nature Root", never "Root Nature". 
 - **The number always goes last.** It's the part people are most likely to hear: "Magic 5", never "5 Magic".
-- **Call after you hit with a weapon.** If you are using a melee or missile weapon, you only make a call once your strike has landed, so a miss or a blocked blow never wastes an ability. 
-- **Call before you cast a spell**.  If you are casting a spell at someone, you call and then throw. The spell is used whether it hits or misses.
+- **Call after you hit with a weapon.** If you are using a melee weapon or a bow, you only make a call once your strike has landed, so a miss or a blocked blow never wastes an ability. 
+- **Call before you cast**.  If you are casting a spell or a god's gift at someone, you call and then throw. It's used whether it hits or misses.
 - **Call within a breath or two** of the hit. This keeps it fair: you can't wait and see whether a hit mattered before deciding what to spend.
 - **Every weapon hit does 1 by default.** An ordinary weapon says nothing. A weapon of another Source shows it by its **color** rather than a call (see [Weapons and Shields](weapons-and-shields.md)), so a magic sword doesn't have to shout "Magic!" on every swing.
 
 ## Protected words
 
-No word is ever used for two different things. A Source is never also an Effect, a Delivery, a Mark or a Trait. That's why the Source is called **Corruption** (Death is an Effect), and why **Missile** is a Delivery, not a Source -- an ordinary arrow is silent, like any other Might 1 hit.
+No word is ever used for two different things. A Source is never also an Effect, a Delivery, a Mark or a Trait. That's why the Source is called **Corruption** (Death is an Effect), and why **Bolt** is a Delivery, not a Source -- an ordinary arrow is silent, like any other Might 1 hit.

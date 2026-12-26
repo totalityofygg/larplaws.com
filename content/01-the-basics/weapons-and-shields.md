@@ -49,7 +49,7 @@ Other weapons (swords, axes, bows, etc) need both a physical representation (a _
 
 ## Bolts
 
-A **Bolt** is an ordinary hit **thrown as a packet** -- the missile version of a sword swing. There are two kinds, and they work the same way:
+A **Bolt** is an ordinary hit **thrown as a packet** -- the ranged version of a sword swing. There are two kinds, and they work the same way:
 
 | Bolt                      | Call                                               | Who can throw it                                                                                                           |
 | ------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -57,13 +57,13 @@ A **Bolt** is an ordinary hit **thrown as a packet** -- the missile version of a
 | **Magic Bolt**            | "**Magic**"                                        | [Mark: Eldritch](../02-characters/marks.md), with a spellbook in the other hand or a Fetish worn                           |
 
 * **A Bolt isn't a spell**, so you can throw one in Armor.
-* **Bolts can be blocked by shields**, no matter if its Source is Might or Magic. A spell is *not* a Bolt, even if  it's delivered by a thrown packet.
+* **Bolts can be blocked by shields**, no matter if its Source is Might or Magic. A spell or a god's gift is *not* a Bolt, even though it's a thrown packet: it's [Cast](delivery.md#cast).
 * **A mage with Elemental or Poison Bolt calls "Nature" or "Blight" instead.**
 * **A Bow is an Arms tag**, like any other weapon -- but **only the Archer Talent lets you shoot one**. Mark: Martial alone isn't enough.
 * **No packets, no Bolts.** You can only throw the packets you're carrying, and mages need theirs for spells too. **You can't pick up a thrown packet until you take a [Breather](fights-and-breathers.md)** -- archers and spellcasters alike. 
 
 ## Shields
 
-To use a shield you need the **Shield** Talent ([Combat](../03-talents/combat.md)). A shield blocks **Melee** and **Bolts** -- Might or Magic. It doesn't block spells.
+To use a shield you need the **Shield** Talent ([Combat](../03-talents/combat.md)). A shield blocks **Melee** and **Bolts** -- Might or Magic. It doesn't block anything [Cast](delivery.md#cast): spells and gifts go straight past.
 
 Smiths make three kinds: a plain **Shield**; a **Steel Shield**, which also gives you **Resist Magic** once per Breather; and a **Magic Shield**, which also gives you **Resist Magic** once per Breather and, being Magic, **can't be Shattered**. If you are using Vocations, see [Smith](../06-vocations/smith.md).

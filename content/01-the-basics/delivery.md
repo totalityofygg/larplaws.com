@@ -8,29 +8,41 @@ status: draft
 
 Every attack has a **Delivery**: *how* it reaches you. You almost never say it out loud -- the physical act shows it.
 
-| Delivery    | How it reaches you                                                                                                |
-| ----------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Aura**    | When someone hits you with a melee weapon, you call an effect back at them (like thorns)                          |
-| **Bolt**    | A thrown packet that doesn't contain a [Spell](../04-magic/spells.md)                                                |
-| **Melee**   | A weapon swing                                                                                                    |
-| **Special** | Anything else, described on its card                                                                              |
-| **Touch**   | A packet held against the target -- see [Player Safety](../00-playing-the-game/player-safety.md#what-touch-means) |
-| **Voice**   | Spoken; reaches everyone who hears it and meets any [Qualifier](calls.md#the-full-call)                           |
+| Delivery | How it reaches you |
+|---|---|
+| **Aura** | When someone hits you with a melee weapon, you call an effect back at them (like thorns) |
+| **Bolt** | An arrow or a [Magic Bolt](weapons-and-shields.md#bolts): an ordinary hit, thrown as a packet |
+| **Cast** | A [spell](../04-magic/spells.md) or a [Small God's gift](../03-talents/faith.md), thrown as a packet |
+| **Melee** | A weapon swing |
+| **Self** | You use it on yourself |
+| **Special** | Anything else, described on its card |
+| **Touch** | A packet held against the target -- see [Player Safety](../00-playing-the-game/player-safety.md#what-touch-means) |
+| **Voice** | Spoken; reaches everyone who hears it and meets any [Qualifier](calls.md#the-full-call) |
 
-> Missile weapons and spells use **Packets.** [A Packet](../00-playing-the-game/index.md#packets) is a prop, not a Delivery: **thrown** it's Missile, **held against someone** it's [Touch](../00-playing-the-game/player-safety.md#what-touch-means).
+> Bows and spells use **Packets.** [A Packet](../00-playing-the-game/index.md#packets) is a prop, not a Delivery: **thrown** it's a Bolt or it's Cast, **held against someone** it's [Touch](../00-playing-the-game/player-safety.md#what-touch-means).
 ## Aura
 
-An Aura fires **when someone hits you with a Melee weapon** -- and only then: not a Bolt, Touch, or Voice. As soon as the blow lands, call the Aura's effect back at them: "Aura: Magic Repel". The card says what it does.
+An Aura fires **when someone hits you with a Melee weapon** -- and only then: not a Bolt, Cast, Touch, or Voice. As soon as the blow lands, call the Aura's effect back at them: "Aura: Magic Repel". The card says what it does.
 
 **An Aura isn't one and done.** A Resist is spent the first time it works; an Aura **keeps firing on every melee hit** until your next Breather. It never reaches out on its own, though: it only fires when **you** are hit by a Melee weapon.
 
 ## Bolt
 
-Bolts encompass attacks with packets that don't contain a magic spell. Bolts weapons must hit a legal target (usually anywhere on the body except the head, hand, or foot) depending on the rules of the game.  Bolts can be blocked with shields.
+Bolts are arrows and Magic Bolts: ordinary hits thrown as packets. A Bolt must hit a legal target (usually anywhere on the body except the head, hand, or foot) depending on the rules of the game.  Bolts can be blocked with shields.
+
+## Cast
+
+A spell or a Small God's gift, thrown as a packet. **Call it, then throw.** It's spent the moment you throw it, whether it hits or misses. **Shields don't block it.**
 
 ## Melee
 
 Melee weapons encompass attacks from boffer weapons. A weapon swing must hit a legal target (usually anywhere on the body except the head, hand, or foot) depending on the rules of the game.  Melee weapons can be blocked with shields.
+
+## Self
+
+Say "**Self**", then the call: "**Self: Magic Protection 1**", "**Self: War Resist Maim**". There's no packet to throw, so you can do it in a fight.
+
+**You can use any Cast or Touch ability on yourself this way**, as long as you're able to speak and act. A Resist still fills your [Resist circle](effects.md#one-at-a-time).
 
 ## Touch
 
@@ -39,6 +51,8 @@ A Touch is made with a packet held against the target, never with the hand. **Yo
 ## Voice
 
 Voice calls start with "Voice" so everyone knows they're affected without being hit. A Voice effect **never affects the caller** unless the call says so -- "Voice, to all, including Self". 
+
+**A Voice call that gives people a Trait lasts only a [Short Count](durations.md)**, and you have to say so: "Voice, to all: Magic **Short Count** Daze". It hits everyone at once, so it buys you a moment, not the whole fight. Damage, healing, Protection and Remedies work as usual.
 
 ### Qualifiers
 

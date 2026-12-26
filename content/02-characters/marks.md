@@ -38,15 +38,11 @@ These are the basic Marks in the system, though the Referee can (and should!) ad
 | **Expert**      | Mark: Adept; level 7 or higher        | —               | You may choose Expert Talents, and gain 1 Favor                                                                                                                                               |
 | **Focused**     | —                                     | —               | Daze lasts for a Short Count                                                                                                                                                                  |
 | **Fortunate**   | —                                     | —               | The [Wheel](../05-fate/the-wheel.md#tilting-the-wheel) is kinder to you: Lucky Break +10, Cursed −5, Broken −5                                                                                |
-| **Glorybound**  | Destiny: Superhero                    | —               | *To be decided*. Not for sale                                                                                                                                                                 |
 | **Hallowed**    | Birthright: Mortal, Fae, Daemon, Murk | —               | You possess a soul. Purity heals you; Corruption harms you                                                                                                                                    |
 | **Hard-headed** | —                                     | —               | Knockout lasts for a Short Count                                                                                                                                                              |
-| **Indomitable** | Destiny: Superhero                    | —               | +20 Grit. Not for sale                                                                                                                                                                        |
 | **Industrious** | —                                     | —               | Choose a Vocation                                                                                                                                                                             |
 | **Initiate**    | —                                     | —               | You may choose Talents under the Faith tree. Choose your Small God when you take it                                                                                                           |
-| **Legend**      | Mark: Expert; level 10                | —               | You may choose Legend Talents, and gain 1 Favor. Your Destiny becomes [Superhero](destiny.md#superhero)                                                                                       |
 | **Literate**    | —                                     | —               | You are able to read and write                                                                                                                                                                |
-| **Lucky**       | Destiny: Superhero                    | —               | One free respin of the Wheel per event. Not for sale                                                                                                                                          |
 | **Martial**     | —                                     | —               | You may use any weapon. Free for Heroes                                                                                                                                                       |
 | **Mechanical**  | —                                     | —               | Gain the Talent Locks[1]                                                                                                                                                                      |
 | **Meditative**  | —                                     | —               | Your Breather is shortened to a count of 50 instead of a Long Count                                                                                                                           |
@@ -61,6 +57,8 @@ These are the basic Marks in the system, though the Referee can (and should!) ad
 | **Trickster**   | —                                     | —               | You may choose Talents under the Guile tree                                                                                                                                                   |
 | **Twitchy**     | —                                     | —               | Sleep lasts for a Short Count                                                                                                                                                                 |
 | **Unafraid**    | —                                     | —               | Fear lasts for a Short Count                                                                                                                                                                  |
+
+The Marks of a **level 10** character -- Legend, and what comes with it -- are in [Superheroes](../08-running-a-game/superheroes.md).
 
 ## Marked Items
 
@@ -82,13 +80,13 @@ Two kinds of things can be **Illegal**: **forbidden worship**, and **goods**.
 
 ## Marks vs. Effects
 
-**Effects** grant **Traits**:  The Root Effect gives you the Trait: Rooted, the Stun Effect gives you the Trait: Stunned. 
+**Effects** grant **Traits**:  The Root Effect gives you the Trait: Rooted, the Daze Effect gives you the Trait: Dazed. 
 
 Marks won't stop a Trait, but they can shorten its duration.  Depending on your Marks, if you're hit with an Effect, you will only have the Trait for a **Short Count** (a count of 10)  instead of until you take a **Breather**
 
 **When your Short Count ends**, say the Mark's name out loud.  If you had the Mark: Strong and you received the Trait: Rooted, you would count to 10, call **"Strong!"**, and walk away. It tells everyone around you why you're free.
 
-Not every Effect has a Mark against it. **Disarm** and **Shock** are over in an instant, **Beckon** lasts only as long as the caster crooks a finger at you, and some Traits - **Slowed, Stunned, Bleeding** - have no shortcut.
+Not every Effect has a Mark against it. **Disarm** and **Shock** are over in an instant, **Beckon** lasts only as long as the caster crooks a finger at you, and some Traits - **Slowed** and **Bleeding** - have no shortcut.
 
 | The Trait       | Lasts only a Short Count with ... |
 | --------------- | --------------------------------- |

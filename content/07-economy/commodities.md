@@ -81,7 +81,7 @@ Every thing in the economy, on one page. A **commodity** is anything that can be
 | **Silver Weapon** | Product — to keep | — | [Smith](../06-vocations/smith.md) | — | 22 | Must be a real prop |
 | **Silverwash** | Consumable | — | [Alchemist](../06-vocations/alchemist.md) | — | 8 |  |
 | **Skeleton Key** | Consumable | Novice · Adept · Expert | [Smith](../06-vocations/smith.md) | — | 10–22 | **ILLEGAL**. Opens any lock, 1 / 2 / 3 times |
-| **Smelling Salts** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 9 | Remedy Stun |
+| **Smelling Salts** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 9 | Remedy Daze |
 | **Smuggler's Coat** | Product — to keep | — | [Tailor](../06-vocations/tailor.md) | — | 30 | **ILLEGAL**. Must be a real prop; keep 3 ILLEGAL tags when looted |
 | **Spellbook** | Product — to keep | Novice · Adept · Expert | [Scholar](../06-vocations/scholar.md) | — | 14–24 | Must be a real prop |
 | **Splint** | Consumable | — | [Doctor](../06-vocations/doctor.md) | — | 8 | Remedy Maim |

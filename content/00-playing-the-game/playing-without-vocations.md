@@ -31,7 +31,7 @@ The [tags](tags.md) still matter. Players still need Arms to swing a sword, a Sp
 
 ## Starting gear
 
-In addition to the starting equipment of their **Birthright**, hand each new character the basic tag for any Talent they start with that needs one: **Light Armor** for an Armor Talent, a **Shield** for the Shield Talent, **Arms** (a bow) for Archer, **Tools** for Locks. Otherwise a starting fighter can't wear the armor they paid for until the first treasure turns up.
+In addition to their [starting equipment](../02-characters/birthright.md#starting-equipment), hand each new character the basic tag for any Talent they start with that needs one: **Light Armor** for an Armor Talent, a **Shield** for the Shield Talent, **Arms** (a bow) for Archer, **Tools** for Locks. Otherwise a starting fighter can't wear the armor they paid for until the first treasure turns up.
 
 ## Treasure: how much to put out
 

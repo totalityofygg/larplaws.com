@@ -17,7 +17,7 @@ A **Session** runs from the start of one game to the start of the next. It has t
 
 ## Actions
 
-Each Session you can take **Actions equal to your level**, up to **9**. Your Vocation stops at level 9: a level 10 Legend still has 9 Actions, and draws their extra power from their Talents instead. Every product costs a number of Actions, and you always need the materials.
+Each Session you can take **Actions equal to your level**, up to **9**. Your Vocation stops at level 9, so a level 10 character still has 9 Actions. Every product costs a number of Actions, and you always need the materials.
 
 - Forging a shield might cost 1 Action; a suit of Full Plate, 6.
 - Because you only get your level in Actions, the cost is also a **level gate**: Full Plate needs level 6 because it costs 6.
@@ -30,8 +30,8 @@ At the end of a Session, the app works through everyone's Actions in order, so t
 1. **Producers** -- Miners, Farmers, Hunters -- gather first.
 2. **Everyone else** makes things, using what's now in their Ledger.
 
-So a Farmer Mule's Foodstuff is ready in time for a Cook Mule to turn into Meals in the same Session.
+So if you're a Cook with a Farmer [Mule](mules.md), its Foodstuff is ready in time for you to turn into Meals in the same Session.
 
 ## Mules
 
-A Mule is an off-screen character whose only job is a vocation. Mules only come into play if your game uses Vocations and the Referees allow them. See [Mules](mules.md).
+A Mule is an off-screen character whose only job is gathering. Mules only come into play if your game uses Vocations and the Referees allow them. See [Mules](mules.md).

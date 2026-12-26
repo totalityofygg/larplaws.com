@@ -14,7 +14,7 @@ Every Birthright, for statting the creatures and characters players meet. Player
 A Birthright grants a few **free [Marks](../02-characters/marks.md)** — usually one to three. Playable ones get two, or three for Mortals.
 
 - Most get **Hallowed**, or for Referee-only Birthrights, **Profane**: Corruption heals you; Purity harms you. Don't confuse Profane with the player Curse of Unhallowed, which only suppresses Hallowed.
-- Demonkind also get **Infernal**: children of Chaos, as the undead are of Corruption. **Chaos heals you; Law harms you.** Give Infernal monsters Chaos damage: it hurts players and heals other Infernal monsters. Spells like *Circle of Banishment* ("Voice, to Infernal: Magic Repel") target it.
+- Demonkind also get **Infernal**: children of Chaos, as the undead are of Corruption. **Chaos heals you; Law harms you.** Give Infernal monsters Chaos damage: it hurts players and heals other Infernal monsters. Spells like *Circle of Banishment* ("Voice, to Infernal: Magic Short Count Repel") target it.
 - Then one or two Marks that make it distinct.
 
 Everything else a monster has, it buys with Lots like anyone else — see [Destinies](destinies.md#building-referee-characters).

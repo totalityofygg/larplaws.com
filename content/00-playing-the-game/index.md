@@ -7,7 +7,7 @@ status: draft
 
 # Playing the Game
 
-What you actually need to play LAWS, or to run it.
+What you actually need to play LAWS, or to run it. **New to the game? Start with the [Quick Start](quick-start.md).**
 
 ## Players
 
@@ -35,6 +35,7 @@ Bring plenty: **no packets, no spells** — and no arrows either.
 
 ## Also in this section
 
+- **[Quick Start](quick-start.md)** — new here? Two pages, and you're ready to play.
 - **[Your Phone](your-phone.md)** — the app, your address book, tags, and phones in a fight.
 - **[Player Safety](player-safety.md)** — the no-touching rule, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.

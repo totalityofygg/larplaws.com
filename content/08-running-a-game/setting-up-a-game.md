@@ -37,7 +37,6 @@ From these, LarpLaws can set up the rest for you:
 - **Scripting fee:** the cut-price fee for coming to an event to play NPCs. See [Scripting](scripting.md).
 - **Starting Favor:** extra Favor every Hero starts with — 0 by default. Raise it for a less deadly game. See [The GM Screen](the-gm-screen.md#settings).
 - **Mules:** whether Mules are allowed, and the **Mule fee** per event (for example, half the event price).
-- **The day boundary** for "once a day" abilities. Default: 6 pm.
 - **How many Patrons and Commissions** go up each Session, before Culture adds more.
 - **Flavor names:** goods work under their generic names (*Reagent (Animal)*), or rename them for your setting (*Rabbit Foot — Reagent (A)*), including the ILLEGAL ones (*Nightshade — ILLEGAL Reagent (P)*). Your Fabled Bullion might be orichalcum or unobtanium.
 - **Starting NPCs:** every new game opens with three NPCs to get the economy off the ground: a **Cook**, a **Merchant** and an **Alchemist**. See [Starting NPCs](#starting-npcs).
@@ -52,21 +51,40 @@ A new game has no Cooks, no Merchants and no potions on day one. Three NPCs cove
 
 ### The Cook
 
-The NPC Cook's [Storefront](../07-economy/storefronts.md) is restocked with Meals at the start of each Session, tapering off as players' Cooks catch up:
+**For the first three Sessions, the NPC Cook feeds everyone for free.** After the event, the app counts every character who played as having eaten. Nothing leaves their Ledger, so any Meal they already have is saved for later.
 
-| Session | Meals in stock |
+**It buys from player Cooks first.** At the end of each of those Sessions, the NPC Cook buys Meals from player Cooks' [Storefronts](../07-economy/storefronts.md), up to one for each character who played, and makes only what's still missing.
+
+- It pays **2 coins a Meal**, out of the [Treasury](../07-economy/the-treasury.md). It skips any Meal priced higher.
+- If player Cooks have more Meals than it needs, it buys as evenly as it can from each of them.
+- It can't spot a [Tainted Meal](../06-vocations/cook.md#sumbits) any better than a player can. Whoever gets fed one takes the usual risk.
+
+*Example:* 30 characters played, and player Cooks have 12 Meals for sale. The NPC Cook buys all 12 for 24 coins and makes the other 18.
+
+After that, the Cook's [Storefront](../07-economy/storefronts.md) sells a few Meals each Session, tapering off as players' Cooks catch up:
+
+| Session | Meals |
+|---|---|
+| 1–3 | Free for everyone who plays |
+| 4 | ½ per player, for sale |
+| 5 | ¼ per player, for sale |
+| 6 | Gone |
+
+**Every Meal in a player Cook's Storefront at the start of the Session means one fewer in the NPC Cook's.** With 30 players, Session 4's stock is 15. If player Cooks already have 10 for sale, the NPC Cook stocks 5.
+
+Meals sell at the Treasury price. First come, first served: someone could buy up the lot, and then everyone else has to buy from them.
+
+### The Merchant
+
+The NPC Merchant sells [Exchanges](../07-economy/merchants-and-trade.md#exchange) at the default price of 2 coin, fewer each Session. It leaves when the Cook does.
+
+| Session | Exchanges for sale |
 |---|---|
 | 1–2 | One per player |
 | 3 | ¾ per player |
 | 4 | ½ per player |
 | 5 | ¼ per player |
 | 6 | Gone |
-
-Meals sell at the Treasury price. First come, first served: someone could buy up the lot, and then everyone else has to buy from them.
-
-### The Merchant
-
-The NPC Merchant has as many [Exchanges](../07-economy/merchants-and-trade.md#exchange) for sale each Session as the NPC Cook has Meals, at the default price of 2 coin. It leaves when the Cook does.
 
 ### The Alchemist
 
@@ -86,3 +104,23 @@ Its stock, **per 10 players**:
 That's roughly 15 coins a player at Treasury prices.
 
 All the coin these NPCs take goes to the [Treasury](../07-economy/the-treasury.md).
+
+## Put out enough treasure
+
+Not everyone has a vocation. A fighter or a priest may have no way to earn between games, and they still have to eat once the free Meals stop. **Treasure is their income**, so make sure enough of it goes out.
+
+**A starting point: 3 coins' worth of treasure per player, every event.** That's the value of everything you put out, not a pile of physical coins. A Meal is usually worth about 2 coins, so it feeds everyone with a little left over.
+
+*Example:* for 30 players, that's 90 coins' worth. Early on, most of it can be food:
+
+| Treasure | How many | Worth |
+|---|---|---|
+| Coins | 20 | 20 |
+| Foodstuff | 20 | 40 |
+| Meals | 15 | 30 |
+
+- **Foodstuff helps your Cooks.** Nobody can eat it raw, so whoever finds it has a reason to go and deal with a Cook.
+- **Spread it around.** One big chest feeds one group. Put treasure on monsters, hide it around the site, and pay it out for quests.
+- **Watch who's Hungry.** If characters without a vocation keep turning up Hungry, put out more.
+
+You set the amount each Session with [Treasure release](the-gm-screen.md#treasure-release).

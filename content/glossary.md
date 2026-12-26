@@ -67,9 +67,11 @@ status: draft
 
 **Care Package** — any profession, 1 Action: send coin to someone in your address book.
 
+**Cast** — a Delivery: a spell or a Small God's gift, thrown as a packet. Call it, then throw. It's spent hit or miss, and shields don't block it.
+
 **Checkout** — the end of an event: turn in your character card and one Meal.
 
-**Collect Tip** — Entertainer: each Action earns 2 coins plus the Culture tier (tier 1 at 10 Culture, 2 at 30, 3 at 60, 4 at 100).
+**Collect Tip** — Entertainer: each Action earns 2 coins plus the Culture tier (tier 1 at 10 Culture, 2 at 30, 3 at 60, 4 at 100), until the tip pot runs out.
 
 **Combat** — the Discipline of fighters: armor, shields and strikes. Formerly *War*.
 
@@ -89,17 +91,15 @@ status: draft
 
 **Cursed** — a Trait: you're under a Curse (or the item is cursed). Sense Cursed finds it.
 
-**Days** — a duration: until the end of the event.
-
-**Daze** — an Effect: no strikes or spells, only ordinary hits.
+**Daze** — an Effect: only ordinary hits with your weapon, no Talents. It doesn't stop you casting.
 
 **Death Blow** — touch a Bleeding or Incapacitated character with your weapon, count to five out loud, and say "Might Death". It can be Resisted. Formerly *Killing Blow*.
 
-**Delivery** — how an attack reaches you: Melee, Missile, Touch, Voice, Aura, Special.
+**Delivery** — how an ability reaches you: Aura, Bolt, Cast, Melee, Self, Special, Touch, Voice.
 
 **Destiny** — your power tier. Players are Heroes; Mules (if allowed) are Commoners; Referees can use all four.
 
-**Diagnose** — Doctor, in game: "Vocation Sense Status". Learn if someone's Alive, Stunned, Bleeding, Dead or Other; pauses their bleed count while you touch them.
+**Diagnose** — Doctor, in game: "Vocation Sense Status". Learn if someone's Alive, Dazed, Bleeding, Dead or Other; pauses their bleed count while you touch them.
 
 **Discipline** — a gate that opens a list of Qualities: the Disciplines of Combat, Guile, Sorcery and Industry.
 
@@ -107,7 +107,7 @@ status: draft
 
 **Drop** — a deal on the Black Market: a Seller retains a Fence for 5 coin, takes anonymous bids and picks one. Lands at lockdown, unless the State catches it.
 
-**Effect** — what an attack does to you: Maim, Stun, Root…
+**Effect** — what an attack does to you: Maim, Daze, Root…
 
 **Eldritch** — a Mark that gives Bolt. Free for Fae; Sorcery can buy it.
 
@@ -125,7 +125,7 @@ status: draft
 
 **Fabled** — the highest grade of a precious material. Never picked; only found.
 
-**Favor** — your free deaths: 1 with each tier Mark (Novice, Adept, Expert, Legend), 4 at most. Spend one when you die and you wake after a Long Count; with none left, you spin the Wheel.
+**Favor** — your free deaths: 1 with each tier Mark (Novice, Adept, Expert), 3 at most for a Hero. Spend one when you die and you wake after a Long Count; with none left, you spin the Wheel.
 
 **Fence** — opened by a Spy for 1 Action, with a random name. A Seller retains it for 5 coin to run one Drop. Also a Spy-only persona (not a Mule): the Spy can wear it to buy from Storefronts or trade in Exchanges unseen; while worn it's busy and can't be retained. Up to 3 at once, fewer after arrests.
 
@@ -153,11 +153,11 @@ status: draft
 
 **Heal** — an Effect: "Vocation Heal 2" restores 2 Grit whatever your Marks. Potions, salves and Doctors use it.
 
-**Heat** — how closely the State watches the Black Market: +1 per Drop that lands, −2 per quiet Session (minimum 1). Sets the chance of a raid, rolled separately for the Black Market and for Storefronts.
+**Heat** — how closely the State watches the Black Market: +1 per Drop that lands; cools every Session by 1 per 10 players, at least 2 (minimum 1). Sets the chance of a raid, rolled separately for the Black Market and for Storefronts.
 
 **Hidden Pocket** — Adept Spy: keep back up to 3 ILLEGAL tags when looted.
 
-**Hungry** — missed Meals between games: Hungry[1-3] gives −1 to −3 Grit; a fourth miss and you starve, and spin the Wheel at the start of the next game. One Meal resets it.
+**Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
 **Identify** — a Scholar scans a QR-coded item to learn what it does; until then it's mundane.
 
@@ -177,7 +177,7 @@ status: draft
 
 **Ledger** — your character's personal inventory in the app: all your coin and goods. Safe from theft.
 
-**Legend** — level 10. Grants traits automatically.
+**Legend** — the tier Mark for level 10. Buying it makes a Hero a [Superhero](08-running-a-game/superheroes.md).
 
 **Lockdown** — the days before each event when the Station is closed and Drops, raids and lapses are worked out.
 
@@ -203,7 +203,7 @@ status: draft
 
 **Monster Creation** — the Referee rules for building creatures and NPCs, including the Referee-only Birthrights.
 
-**Mule** — an off-screen Mortal Commoner who works a vocation for you and shares your inventory. Up to 3, from a limited list of professions; levelled by paying the Mule fee. Only if your game uses Vocations and the Referees allow them.
+**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. One per player; levelled by paying the Mule fee. Only if your game uses Vocations and the Referees allow them.
 
 **Mundane** — the lowest rarity.
 
@@ -255,6 +255,8 @@ status: draft
 
 **Scarred** — a Mark you gain when you spin the Wheel and survive. Wear a visible scar.
 
+**Self** — a Delivery: you use a Cast or Touch ability on yourself. Say "Self", then the call. No packet, and it works in a fight. A Resist still fills your Resist circle.
+
 **Sense Illegal** — a gift of the Small God of Law, whose initiates include every lawman: anyone carrying something Illegal must answer. Only a Spy's Poker Face can lie to it, as often as they like.
 
 **Session** — Vocations only: from one game's start to the next game's start. Outside Vocations, the rules count in **events**.
@@ -297,9 +299,11 @@ status: draft
 
 **Stubborn** — Combat: Resist Pain.
 
-**Superhero** — the Destiny a Hero gains on buying Mark: Legend. Grants Mark: Indomitable, Lucky and Glorybound. Also used by Referees.
+**Superhero** — the Destiny a Hero gains on buying Mark: Legend. Grants Mark: Indomitable, Lucky and Glorybound. Also used by Referees. See [Superheroes](08-running-a-game/superheroes.md).
 
 **Tainted Meal** — a Meal a Cook makes from nothing (Sum'bits). Nobody can tell; it's eaten first between games, and has a 25% chance of costing the eater 2 Actions. ILLEGAL: seized in Storefront raids, and its Cook fined.
+
+**Tip pot** — what Entertainers' tips are paid from each Session: 1 coin for every player who came to the event. If it runs short, it's split by Actions spent.
 
 **Title** — an Artist's in-game title, by level: Novizio (1–3), Artigiano (4–6), Maestro (7–8), Gran Maestro (9).
 
@@ -329,10 +333,8 @@ status: draft
 
 **Waylay** — Expert Guile: strike from behind, "Might Knockout".
 
-**Weeks** — a duration: until the start of the next event.
-
 **Wheel** — what you spin when you die with no Favor left.
 
 **Will** — written by a Scholar; when a character dies for good or stops coming, the Referee hands their coin and goods to whoever it names.
 
-**Wizard Mark** — the design on a spellbook's front page, including the owner's character name. Only the owner can read or cast from that book.
+**Wizard's Seal** — the design on a spellbook's front page, including the owner's character name. Only the owner can read or cast from that book.

@@ -50,14 +50,21 @@ Creatures born of the earth and dwellers of the underworld.  Includes dwarves, h
 
 ## Starting Equipment
 
-Your Birthright also decides what equipment you'll start the game with.  These equipment tags are provided by the Referees -- the physical props (called "phys reps") are up to you.
+Whatever your Birthright, you start with **5 coins** and **one item of your choice**:
 
-| Birthright | You start with                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------- |
-| **Mortal** | 5 coins, and your choice of Arms, Tools, a Holy Symbol or a Novice Spellbook with one spell |
-| **Fae**    | 5 coins, and your choice of a Novice Spellbook with one spell, a Holy Symbol or a Fetish    |
-| **Daemon** | 5 coins, and your choice of Arms or a Holy Symbol                                           |
-| **Murk**   | 5 coins, and your choice of Tools or a Holy Symbol                                          |
+| Item | What it's for |
+|---|---|
+| **Arms** | A sword, axe, bow or any other weapon that isn't a club, knife or staff. Combat Talents need one |
+| **Fetish** | Throwing a Magic Bolt without a spellbook in your hand. You need Mark: Eldritch |
+| **Holy Symbol** | Using your Small God's gifts |
+| **Light Armor[1]** | 1 Protection. You need an Armor Talent |
+| **Novice Spellbook**, with one spell | Casting spells |
+| **Shield** | Blocking Melee and Bolts. You need the Shield Talent |
+| **Tools** | Picking locks |
+
+**Want two?** Give up your 5 coins and choose a second item instead.
+
+The Referees provide these tags -- the physical props (called "phys reps") are up to you.
 
 If you decide to start with a Novice Spellbook, you can choose which spell is in it.  Casting spells from a Spellbook requires [Mark: Sorcerer](marks.md).
 

@@ -73,14 +73,14 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Meals | Cook | 1 Foodstuff → 2, 3 or 4 Meals (1, 2 or 3 Actions); or 1 Meal from 2 Ore, 2 Fiber, 2 Hide or 2 Lumber — see [Cook](../06-vocations/cook.md) | Everyone — one between every game |
 | Oil of Sharpness[2/3/5] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — one hit |
 | Oil of Strength / Stickiness[1-3] | Alchemist | Reagent (Mineral), Reagent (Animal) | On Arms — Resists that many times, or until a Breather |
-| Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | Anyone, on their Arms — highly illegal |
+| Poison[2/3/5] | Spy | ILLEGAL Reagent (Plant), Reagent (Animal) | Anyone, on their Arms — the next 3 hits. Highly illegal |
 | Potion of Fortitude[1-7] | Alchemist | Reagent (Animal), Reagent (Plant), graded by strength | Anyone, on themselves — +1–7 Grit until a Breather |
 | Potion of Resist…[1-3] | Alchemist | A key and a base, by effect — see [Alchemist](../06-vocations/alchemist.md#recipes) | Anyone, on themselves — Resists that many times, or until a Breather |
 | Potion of Resist Death | Alchemist | Fabled Reagent (Animal), ILLEGAL Reagent | Anyone, on themselves — Resists Death once, or until a Breather. ILLEGAL |
 | Scroll (Novice, Adept, Expert) | Scholar | Vellum, Ink (Adept: and an Uncommon Reagent; Expert: a Scarce one) — plus a scroll of that spell to copy from | Anyone Literate |
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | On Arms — until a Breather |
 | Skeleton Key (Novice, Adept, Expert) | Smith | Steel, ILLEGAL material | Anyone — shows the combination of any lock, 1 / 2 / 3 times. ILLEGAL |
-| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone — Remedy Stun |
+| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone — Remedy Daze |
 | Splint | Doctor | Lumber, Cloth | Anyone, on someone else — Remedy Maim |
 
 
@@ -127,7 +127,7 @@ Every profession but the Merchant has one thing it can make that the State won't
 | Forbidden Scroll | [Scholar](../06-vocations/scholar.md#illegal) | A banned spell |
 | ILLEGAL materials | [Farmer, Hunter, Miner](../06-vocations/gathering.md#illegal-materials) | The ILLEGAL version of every precious material, one Action dearer to gather |
 | Oil of Maiming, Oil of Death | [Alchemist](../06-vocations/alchemist.md#illegal) | Your next hit calls Maim or Death |
-| Poison | [Spy](../06-vocations/spy.md#making-poison) | Your hits call Blight until a Breather |
+| Poison | [Spy](../06-vocations/spy.md#making-poison) | Your next 3 hits call Blight |
 | Poisoned Chalice | [Entertainer](../06-vocations/entertainer.md#poisoned-chalice) | Poison a Patron and inherit their gift (an action, not a good) |
 | Poisoner's Ring | [Artist](../06-vocations/artist.md#poisoners-ring) | Better odds on a Poisoned Chalice |
 | Poppy Tincture | [Doctor](../06-vocations/doctor.md#poppy-tincture) | Grit 2 / 3 / 5 until a Breather — cheaper than a Potion of Fortitude |

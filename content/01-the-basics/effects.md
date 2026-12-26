@@ -30,14 +30,13 @@ The Traits from Effects last **until a [Breather](fights-and-breathers.md)** unl
 | **Maim**     | Maimed                      | You can't use the limb struck                                                                                                                                         | Breather                                               | Mark: Stonebones  |
 | **Pacify**   | Pacified                    | You won't attack or defend -- but you're free to run. If you're Frenzied, a Pacify just cancels it instead                                                            | Breather                                               | Mark: Berserker   |
 | **Paralyze** | Paralyzed (Incapacitated)   | Fall to the ground, conscious but unable to move or speak                                                                                                             | **Always a Short Count**                               | —                 |
-| **Repel**    | Repelled                    | You can't come within melee distance of the source. Missiles are fine                                                                                                 | Breather                                               | Mark: Dogged      |
+| **Repel**    | Repelled                    | You can't come within melee distance of the source. Bolts and spells are fine                                                                                                 | Breather                                               | Mark: Dogged      |
 | **Root**     | Rooted                      | You can't move from where you are. Two people can move you at a walk -- or one with Mark: Strong                                                                      | Breather                                               | Mark: Strong      |
 | **Shatter**  | Shattered (the item)        | The weapon or shield struck is broken. Only works on melee weapons and shields; a Magic Shield can't be Shattered.                                                    | Eternal                                                | —                 |
 | **Shock**    | —                           | Drop what's in both hands. You can pick them straight back up                                                                                                         | Instant                                                | —                 |
 | **Silence**  | Silenced                    | You can't speak or cast spells                                                                                                                                        | Breather                                               | Mark: Talkative   |
 | **Sleep**    | Asleep                      | Fall to the ground asleep. You wake if you're shaken or take any damage -- or the moment someone starts a [Death Blow](grit-and-protection.md#the-death-blow) on you. | Long Count                                             | Mark: Twitchy     |
 | **Slow**     | Slowed                      | You can only walk                                                                                                                                                     | Breather                                               | —                 |
-| **Stun**     | Stunned                     | You can only defend; you can't attack                                                                                                                                 | Breather                                               | —                 |
 
 **Moving someone** who's Knocked Out or Rooted doesn't mean touching them: say "I'm dragging you", and they go with you. You can't fight while you do it, and enemies can drag you too. See [Moving someone](../00-playing-the-game/player-safety.md#moving-someone).
 
@@ -62,14 +61,16 @@ Picture yourself at the center of a set of circles. **Each circle holds one thin
 ![[Protections 1.png]]
 
 - **Grit** -- you. Your own Grit, plus **one** boost: a Potion of Fortitude, a Nature gift or a Poppy Tincture (+7 at most).
-- **Protection** -- around you. **One source only**: your Armor, your Ward, *or* a boost someone gives you ("Boon Protection 1", Arcane Shield, Stone Hide). Never two at once.
-- **Resist** and **Aura** -- outside that. **One** of each that someone gives you.
+- **Protection** -- around you. **One source only**: your Armor, your Ward, *or* a boost that's cast on you ("Boon Protection 1", Arcane Shield, Stone Hide). Never two at once.
+- **Resist** and **Aura** -- outside that. **One** of each that's cast on you, or that you drink.
 
 **Get a second thing for a full circle and you choose which to keep**; the other is lost. A given boost, Resist or Protection lasts **until it's used, or until your next Breather**; an Aura lasts until your next Breather.
 
 **A Resist with a number still fills one circle.** The number is how many times it works before it's gone: a Potion of Resist Maim[3] lets you call "Resist Maim" three times, and nothing else fits in your Resist circle until it's used up or you take a Breather.
 
-**Your own Talents are part of you**, not things given to you: the Resists you've bought, and Hardy, Mighty and Indefatigable, work as their Talents say. Armor and Ward are the exception -- they sit in the Protection circle, so a granted Protection boost replaces them, not adds to them. See [Grit and Protection](grit-and-protection.md#protection).
+**If it's cast on you, it fills a circle, even if you cast it yourself.** "Self: War Resist Maim" takes your Resist circle just as it would if a friend had thrown it. So does a potion you drink.
+
+**If it's something your character can simply do, it doesn't.** Resists like Parry and Iron Grip are part of you, and so are Hardy, Mighty and Indefatigable. They work as their Talents say. Armor and Ward are the exception: they sit in the Protection circle, so a boost to your Protection replaces them instead of adding to them. See [Grit and Protection](grit-and-protection.md#protection).
 
 ## Senses
 

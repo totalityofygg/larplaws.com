@@ -16,13 +16,13 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | Talent          | Requires         | Stackable | What it does                                                                  |
 | --------------- | ---------------- | --------- | ----------------------------------------------------------------------------- |
 | Armor[1]        | —                | —         | Wear 1 point of Armor. Armor requires a tag.                                  |
-| Catching Hand   | —                | Yes       | Resist Might, against one Missile attack                                      |
+| Catching Hand   | —                | Yes       | Resist Might, against one Bolt                                      |
 | Disarm          | —                | Yes       | Strike: Might Disarm                                                          |
 | Fleet of Foot   | —                | Yes       | Resist Slow                                                                   |
 | Hardy           | —                | —         | +2 Grit                                                                       |
 | Locks[2]        | Mark: Mechanical | —         | Scanning a lock shows you the first 2 numbers of its combination              |
 | Archer          | —                | —         | Use a bow: hold it in one hand and throw Might Bolts (silent Might 1) at will |
-| Marksman[2]     | Archer           | Yes       | Missile strike: Might 2                                                       |
+| Marksman[2]     | Archer           | Yes       | Strike (Bolt): Might 2                                                       |
 | Parry           | —                | Yes       | Resist Might, against one Melee attack                                        |
 | Resist Artifice | —                | Yes       | Resist one Artifice attack: a trap, or the Small God of Artifice's lightning  |
 | Sense Cursed    | —                | —         | Touch: learn whether a person or item has the Trait Cursed                    |
@@ -33,13 +33,13 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | Talent         | Requires    | Stackable | What it does                                                                                                                 |
 | -------------- | ----------- | --------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | Armor[2]       | Armor[1]    | —         | Wear  up to 2 points of Armor. Armor requires a tag.                                                                         |
+| Daze           | —           | Yes       | Strike: Might Daze                                                                                                           |
 | Locks[3]       | Locks[2]    | —         | Scanning a lock shows you the first 3 numbers                                                                                |
-| Marksman[3]    | Marksman[2] | Yes       | Missile strike: Might 3                                                                                                      |
+| Marksman[3]    | Marksman[2] | Yes       | Strike (Bolt): Might 3                                                                                                      |
 | Mighty         | Hardy       | —         | +2 Grit                                                                                                                      |
 | Pressure Point | Unarmed[1]  | Yes       | Strike (unarmed): "Might Paralyze" (Paralyzed lasts only a Short Count)                                                      |
-| Second Wind    | —           | —         | Remedy Stun                                                                                                                  |
-| Stun           | —           | Yes       | Strike: Might Stun                                                                                                           |
-| Turning Palm   | —           | —         | When a missile Might hit lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather |
+| Second Wind    | —           | —         | Remedy Daze                                                                                                                  |
+| Turning Palm   | —           | —         | When a Might Bolt lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather |
 | Unarmed[2]     | Unarmed[1]  | —         | Longer unarmed weapons                                                                                                       |
 
 ## Expert
@@ -48,15 +48,10 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | ----------- | ----------- | --------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Armor[3]    | Armor[2]    | —         | Wear  up to 3 points of Armor. Armor requires a tag.                                                                       |
 | Locks[4]    | Locks[3]    | —         | Scanning a lock shows you the whole combination: open any lock in the game                                                 |
-| Marksman[5] | Marksman[3] | Yes       | Strike (missile): Might 5                                                                                                  |
+| Marksman[5] | Marksman[3] | Yes       | Strike (Bolt): Might 5                                                                                                  |
 | Riposte     | —           | —         | When a melee Might hit lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather |
 | Unarmed[3]  | Unarmed[2]  | —         | Longest unarmed weapons                                                                                                    |
 | Waylay      | —           | Yes       | Strike from behind: "Might Knockout"                                                                                       |
-
-## Legend
-
-> [!question] Open
-> Guile's Legend trait. It deserves something that fits self-reliance, not just a bigger number.
 
 ## Locks
 
@@ -81,4 +76,4 @@ A **Skeleton Key** fits any lock, and anyone can use one: scan the lock, then sc
 
 ## Poison
 
-Poison is generic: Spies make **Poison[2/3/5]** tags, and **anyone** can coat their Arms with one -- no Talent needed. **Every hit that lands** then calls "Blight 2", "Blight 3" or "Blight 5" until they take a Breather. Poison is highly illegal -- see [Spies](../07-economy/black-market.md#illegal-goods).
+Poison is generic: Spies make **Poison[2/3/5]** tags, and **anyone** can coat their Arms with one -- no Talent needed. The **next 3 hits that land** then call "Blight 2", "Blight 3" or "Blight 5"; after the third, or at a Breather, it wipes off. Poison is highly illegal -- see [Spies](../07-economy/black-market.md#illegal-goods).

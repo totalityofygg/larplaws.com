@@ -11,12 +11,12 @@ status: draft
 
 ## How much you get
 
-**You gain 1 Favor with each tier Mark**: Novice, Adept, Expert and Legend. That's **4 at most** from tier Marks.
+**You gain 1 Favor with each tier Mark**: Novice, Adept and Expert. That's **3 at most** from tier Marks.
 
 - Every Hero gets **Mark: Novice** free, so player characters **start with 1 Favor**.
-- You gain the next when you buy **Mark: Adept**, **Mark: Expert** and **Mark: Legend**.
+- You gain the next when you buy **Mark: Adept** and **Mark: Expert**.
 
-[Referee characters](../08-running-a-game/destinies.md) follow the same rule: a Commoner has no tier Marks and no Favor; a Superhero has all four.
+[Referee characters](../08-running-a-game/destinies.md) follow the same rule: a Commoner has no tier Marks and no Favor; a [Superhero](../08-running-a-game/superheroes.md) has a fourth.
 
 Referees can also set a **Starting Favor** for their game (0 by default), which every Hero gets on top of the above -- see [The GM Screen](../08-running-a-game/the-gm-screen.md#settings).
 

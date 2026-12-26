@@ -84,7 +84,7 @@ At level 10:
 | Rogue | 15 (11 + Hardy, Mighty) | Armor[3] | 18 |
 | Fighter | 17 (11 + Hardy, Mighty, Indefatigable) | Armor[6] | 23 |
 
-**The ceiling.** No Hero has more than **17 Grit** and **6 Protection** of their own. A Potion of Fortitude[7] (for example) could add **+7 Grit** on top, so **30 is the most any Hero can have**. A Superhero's **Mark: Indomitable** adds +20 more: **50**, which is where a Legend should be.
+**The ceiling.** No Hero has more than **17 Grit** and **6 Protection** of their own. A Potion of Fortitude[7] (for example) could add **+7 Grit** on top, so **30 is the most any Hero can have**.
 
 ## Damage scale
 

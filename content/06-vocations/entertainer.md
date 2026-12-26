@@ -15,7 +15,7 @@ Entertainers have two things they can do.
 
 | Action | Action Cost |
 |---|---|
-| Collect Tip | 1 or more: 2 coins each, plus the Culture tier |
+| Collect Tip | 1 or more: 2 coins each, plus the Culture tier, while the tip pot lasts |
 | Find Patron (once per Session) | The Patron's cost, at least 1 |
 | Poisoned Chalice (ILLEGAL) | The Patron's cost, plus an ILLEGAL material |
 | Care Package (send coin) | 1 |
@@ -45,6 +45,15 @@ Spend Actions on tips: **each Action earns 2 coins, plus the game's [Culture tie
 | 100+ | 4 | 6 |
 
 *Example:* Culture is 34, which is tier 2. A level 5 Entertainer spends 4 Actions on tips: 4 coins each, 16 coins. Performing with an Instrument, it's 20.
+
+### The tip pot
+
+A crowd only has so much to give. **Each Session, the tip pot holds 1 coin for every player who came to the event**, and every Entertainer's tips come out of it. Tips are paid at the end of the Session, once everyone's Actions are in:
+
+- **If the pot covers everyone,** you all get your full tips. Whatever's left stays in the Treasury.
+- **If it doesn't,** the whole pot is split according to how many Actions each of you spent on tips. Culture and Instruments don't change your share, so a crowded town is a good time to try for a Patron instead.
+
+*Example:* 30 players came, so the pot holds 30 coins. Two Entertainers spend 6 and 4 Actions on tips, at 4 coins an Action. That would be 40 coins, more than the pot. They split the 30 instead: **18** for the first and **12** for the second.
 
 ## Find Patron
 

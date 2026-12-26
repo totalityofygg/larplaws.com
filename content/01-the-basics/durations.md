@@ -8,6 +8,8 @@ status: draft
 
 **Most effects last until a [Breather](fights-and-breathers.md)**, though occasionally they last for a different duration.  If so, use a **duration word** right after the Source, e.g. "Magic Short Count Root".  
 
+**Voice** is the exception: a Trait from a [Voice](delivery.md#voice) call always lasts a **Short Count**.
+
 **Until Breather** is the most common case, and therefore goes unsaid.
 
 | Duration word                   | Lasts                                            | Example                                 |
@@ -17,8 +19,6 @@ status: draft
 | **Long Count**                  | A count of 100                                   | Knockout, Sleep                         |
 | **Bleed Count**                 | A Long Count while you're Bleeding               | See below                               |
 | **Breather** <br>*(never said)* | Until you take a Breather                        | "Magic Pacify"                          |
-| **Days**                        | Until the end of the event                       |                                         |
-| **Weeks**                       | Until the start of the next event                |                                         |
 | **Eternal**                     | Forever; survives death; only a Referee can remove it | Every [Mark](../02-characters/marks.md) |
 
 ## Counting, not clocks
@@ -49,6 +49,6 @@ Curses have no duration: **a Curse lasts until it's lifted by its own Remedy** -
 **A Remedy ends an effect you're already under.** A Resist stops one before it lands; a Remedy cleans up after.
 
 - **Bleeding:** a Remedy Bleeding ends it and puts you on 1 Grit. See [Aid](grit-and-protection.md#aid).
-- **Dead** can't be Remedied. Bringing someone back from Dead is Legend-level power, if it exists at all.
+- **Dead** can't be Remedied. Bringing someone back is beyond any Hero (but see [Superheroes](../08-running-a-game/superheroes.md)).
 - **Instant** effects (Disarm, Shock, damage) are over before there's anything to Remedy.
 - **[Marks](../02-characters/marks.md)** can't be remedied or removed; Curses can suppress them.

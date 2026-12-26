@@ -16,7 +16,7 @@ I used Claude to help me make the website and the app, but the rules themselves 
 - **[Calls](calls.md)** — how to say what your hit does.
 - **[Sources](sources.md)** — *what* a hit is: Might, Magic, Purity, Law and so on.
 - **[Delivery](delivery.md)** — *how* a hit reaches you: a weapon, an arrow, a packet, your voice.
-- **[Effects](effects.md)** — what happens to you: damage, Maim, Stun, Fear…
+- **[Effects](effects.md)** — what happens to you: damage, Maim, Daze, Fear…
 - **[Durations](durations.md)** — how long an effect lasts.
 - **[Grit and Protection](grit-and-protection.md)** — Grit, Protection (Armor and Ward) and going down.
 - **[Fights and Breathers](fights-and-breathers.md)** — how often you can use your abilities.

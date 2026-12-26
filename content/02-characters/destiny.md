@@ -12,17 +12,8 @@ status: draft
 **Destiny:  Hero**
 * Mark: Fortunate - tilts [the Wheel](../05-fate/the-wheel.md#tilting-the-wheel) your way: Lucky Break +10
 * Mark: Martial - allows you to use any weapon (provided you have the tag, of course)
-* Mark: Novice - permits you to choose [Novice Talents](../03-talents/index.md), and brings your first [Favor](../05-fate/favor.md). Adept, Expert and Legend are Marks you buy as you level.
-
-## Superhero
-
-**When you buy Mark: Legend, your Destiny becomes Superhero.** 
-
-Superhero grants new Marks:
-* Mark: Indomitable - +20 Grit
-* Mark: Lucky -- one free respin of [the Wheel](../05-fate/the-wheel.md) per event
-* Mark: Glorybound - *to be decided*
+* Mark: Novice - permits you to choose [Novice Talents](../03-talents/index.md), and brings your first [Favor](../05-fate/favor.md). Adept and Expert are Marks you buy as you level.
 
 ## Other Destinies
 
-*Commoners* and other Destinies are reserved for the Referees. See [Destinies](../08-running-a-game/destinies.md).
+*Commoners* and *Superheroes* belong to the Referees -- though a Hero who reaches **level 10** can rise to become a Superhero too. See [Destinies](../08-running-a-game/destinies.md) and [Superheroes](../08-running-a-game/superheroes.md).

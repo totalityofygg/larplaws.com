@@ -10,42 +10,35 @@ status: draft
 > [!info] Optional
 > Mules only come into play if your game uses Vocations and the Referees allow them.
 
-**Each player has one main character at a time, and up to three Mules.**
+**Each player has one main character at a time, and up to one Mule.**
 
 - Your **main character** is the one you play at events. You can **retire** them whenever you like and start a new one -- but you can't have two at once: when people get to know your character and you turn up as someone else, it breaks immersion.
 - A **Mule** is an off-screen character who exists only to work a vocation.
 
 ## What a Mule is
 
-- A Mule is always a **Mortal Commoner**, so it's Industrious and has a [vocation](index.md). Mules get no Lots, so they can never buy anything else.
+- A Mule is always a **Mortal Commoner**, so it's Industrious and has a [vocation](gathering.md). Mules get no Lots, so they can never buy anything else.
 - **You never play a Mule.** It never appears at an event; it works off screen.
-- You can have up to **3 Mules**. Spies also have **Fences**, off-screen personas that aren't Mules and don't count toward the 3 -- see [Spies](../07-economy/black-market.md#wearing-a-fence).
+- You can have **1 Mule**. Spies also have **Fences**, off-screen personas that aren't Mules and don't count toward that limit -- see [Spies](../07-economy/black-market.md#wearing-a-fence).
 - **A Mule is hooked to your character.** It has no home-screen code and never appears in anyone's address book.
-- **Mules share your inventory.** Whatever your Mule makes or gathers lands in your Ledger, and it works from what's there.
+- **Mules share your inventory.** Whatever your Mule gathers lands in your Ledger.
 - **Mules start with nothing.**
 
 ## Mule professions
 
-A Mule can only take one of these professions:
+**A Mule can only gather:** it's a **Farmer**, a **Hunter** or a **Miner**. See [Farmer, Hunter and Miner](gathering.md).
 
-|               |                              |
-| ------------- | ---------------------------- |
-| **Producers** | Miner, Farmer, Hunter        |
-| **Makers**    | Cook, Smith, Tailor, Scholar |
-
-The Consumers' in-game work -- and the Alchemist's and Artist's -- needs a character who's actually there. **A Mule can't be a Merchant**: nobody can have a Mule in their address book, so nobody could buy an Exchange from it.
+Everything else needs a character who's actually there. Mules can supply a crafter, but they can't replace one: somebody still has to cook the Meals and forge the swords.
 
 ## Standing orders
 
-Set a Mule to **do the same thing every Session until you tell it to stop**. A Farmer Mule could gather a Foodstuff every Session; a Cook Mule could turn it straight into 2 Meals.
-
-Careful what you leave running: a Cook Mule left on Meals will keep cooking while you have Foodstuff, and Meals expire.
+Set a Mule to **do the same thing every Session until you tell it to stop**. A Farmer Mule could gather a Foodstuff every Session, ready for you to use, sell or trade.
 
 Mules will have their own, smaller set of actions -- *to come*.
 
 ## Why you'd want one
 
-- **You don't want to spend Lots on Mark: Industrious.** A Mule crafts or gathers for you instead.
+- **You don't want to spend Lots on Mark: Industrious.** A Mule gathers for you instead.
 - **You play a Mortal and want a second vocation.** Your character is a Smith; your Mule is a Miner who supplies the ore.
 
 ## Leveling a Mule

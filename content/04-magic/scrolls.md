@@ -10,7 +10,7 @@ A scroll holds one spell. Scrolls are how spells move around the world.
 
 ## Using a scroll
 
-- **Anyone** with [Mark: Literate](../02-characters/marks.md) can cast the spell on a scroll **once**, at an event. When you're done, **tear the scroll in half**. It's now a **torn scroll**.
+- **Anyone** with [Mark: Literate](../02-characters/marks.md) can cast the spell on a scroll **once**, at an event, whatever its tier. When you're done, **tear the scroll in half**. It's now a **torn scroll**.
 - **A torn scroll is junk.** Throw it away -- never turn it in at [checkout](../02-characters/check-in-and-checkout.md). See [Using it up](../07-economy/goods.md#using-it-up).
 - **Whole scrolls don't expire.**
 
@@ -20,6 +20,7 @@ So a goblin might throw a Fireball from a scroll at you (provided it's Literate)
 
 A **mage** can **bind** a whole scroll into their spellbook -- **between games only**, in the app, never during a game. During a game you can only cast from it, and then it's torn.
 
+- **You need the scroll's tier Mark to bind it:** Mark: Adept for an Adept scroll, Mark: Expert for an Expert one. See [Spell tiers](spellcasting.md#spell-tiers).
 - Binding **erases the scroll** from your Ledger. The spell is added to your character instead.
 - You can then [print it](spellcasting.md#your-spells-in-the-app) and add it to your spellbook.
 

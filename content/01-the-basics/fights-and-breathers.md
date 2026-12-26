@@ -28,18 +28,18 @@ After a Breather:
 
 | Ability                                        | Uses                                                 |
 | ---------------------------------------------- | ---------------------------------------------------- |
-| **Strikes** (Might 2, Might Maim, Might Stun…) | Once per Breather, per purchase (Stackable: up to 3) |
+| **Strikes** (Might 2, Might Maim, Might Daze…) | Once per Breather, per purchase (Stackable: up to 3) |
 | **Resists**                                    | Once per Breather, per purchase (Stackable: up to 3) |
 | **Spells**                                     | Once each per Breather; more with Practiced, never more than 4 |
 | **Bolts**, ordinary weapon hits                 | Unlimited                                            |
 
 ## Strikes
 
-Call a strike -- "Might 5", "Might Stun" -- **within a few seconds, after it lands** (provided you have the appropriate Talent).
+Call a strike -- "Might 5", "Might Daze" -- **within a few seconds, after it lands** (provided you have the appropriate Talent).
 - It **goes off only if it hits the body.** Blocked by a shield or a weapon, or a miss, and it isn't spent: call it again.
 - **If it's Resisted, it's spent.**
 
-Spells are the opposite: a spell is spent the moment you throw it, hit or miss. 
+Anything [Cast](delivery.md#cast) is the opposite: a spell or a god's gift is spent the moment you throw it, hit or miss. 
 
 ## Recharge words
 
@@ -49,5 +49,4 @@ Abilities say when they come back:
 | -------------- | --------------------------------------------------- |
 | **Instant**    | Whenever you like                                   |
 | **Breather**   | After a Breather                                    |
-| **Sunrise**    | At sunrise the next day                             |
 | **Event**      | Once per event                                      |

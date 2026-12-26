@@ -27,7 +27,7 @@ Diagnose and Stabilize are both done by touch, with a packet, so **neither can b
 
 ### Diagnose -- "Vocation Sense Status"
 
-Touch a character and call it. They tell you what's afflicting them: **Alive**, **Stunned**, **Bleeding**, **Dead**, or **Other**.
+Touch a character and call it. They tell you what's afflicting them: **Alive**, **Dazed**, **Bleeding**, **Dead**, or **Other**.
 
 While you keep contact, a Bleeding character's **bleed count pauses**. Break contact and they carry on counting from where they stopped.
 
@@ -46,7 +46,7 @@ Most treatments are a **Remedy**: they end the effect for good (see Remedies). A
 | **Bandage** | Cloth | — | Remedy Bleeding: back up to 1 Grit |
 | **Splint** | Lumber, Cloth | — | Remedy Maim |
 | **Antitoxin** | Uncommon Reagent (Plant) | — | Remedy Blight |
-| **Smelling Salts** | Uncommon Reagent (Mineral) | — | Remedy Stun |
+| **Smelling Salts** | Uncommon Reagent (Mineral) | — | Remedy Daze |
 | **Healing Salve** | Reagent (Plant) ¹, Cloth | 1–9 | Vocation Heal 1–9. The strength is the Actions it takes to make |
 
 ¹ **Healing[1-3]:** Mundane. **4–6:** Uncommon. **7–9:** Scarce.

@@ -76,7 +76,7 @@ Spies run the Black Market: they create the **Fences** everyone else trades thro
 
 Poison is illegal, so no Alchemist will risk making it: **Spies make Poison[2/3/5]**, from an **ILLEGAL Reagent (Plant)** and a Reagent (Animal) -- see [ILLEGAL materials](../07-economy/raw-materials.md#illegal-materials). It can only be sold hand to hand or on the Black Market.
 
-Poison is **powerful**. Coat your Arms, and every hit that lands calls Blight 2, 3 or 5  **until you take a Breather**, making them exceptionally deadly.
+Poison is **powerful**. Coat your Arms, and the **next 3 hits that land** call Blight 2, 3 or 5. After the third hit, or at your next Breather, it wipes off. That's as good as buying the matching Might Talent three times -- and all it takes is coin, and the nerve to carry it.
 
 **Assassin's Poison** is the most dangerous. Coat a weapon, touch it to an **Incapacitated** character, and say "**Blight Death**" (a [Death Blow](../01-the-basics/grit-and-protection.md#the-death-blow) with no count). **One use**, and it can still be Resisted. 
 

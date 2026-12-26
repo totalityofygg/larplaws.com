@@ -13,11 +13,11 @@ Every player character is a **Hero**, and every [Mule](../06-vocations/mules.md)
 |---|---|---|---|
 | **Commoner** | Referee, Mules | 0 | — (spins a plain Wheel) |
 | **Hero** | Players | 1, up to 4 | Novice, Fortunate, Martial |
-| **Superhero** | Referee; Heroes who reach Legend | 4 | Novice, Adept, Expert, Legend; Indomitable, Lucky, Glorybound |
+| **[Superhero](superheroes.md)** | Referee; Heroes who buy Mark: Legend | 4 | Novice, Adept, Expert, Legend; Indomitable, Lucky, Glorybound |
 
 - **Commoner** — townsfolk, crafters, the people of the world.
-- **Superhero** — rivals, champions, villains who keep coming back — and any Hero who buys Mark: Legend.
-- **Fortunate:** the [Wheel](../05-fate/the-wheel.md) is kinder to you. **Lucky** gives one free respin per event.
+- **Superhero** — rivals, champions, villains who keep coming back — and any Hero who buys Mark: Legend. See [Superheroes](superheroes.md).
+- **Fortunate:** the [Wheel](../05-fate/the-wheel.md) is kinder to you.
 
 ## Building Referee characters
 

@@ -37,7 +37,7 @@ At the start of each Session, the Referee sets how much **coin** and which **goo
 
 - **Released treasure counts as out in the world** straight away: coin leaves the Treasury, and goods count toward [cover](../07-economy/the-treasury.md), so prices already reflect it.
 - **Unfound treasure comes back.** Staff collect it at the end of the event; coin returns to the Treasury and goods to the warehouse.
-- **It's how you steer the economy.** Prices too high because the Treasury is low? Release less coin. A good running short? Put some in the chests.
+- **It's how you steer the economy.** Prices too high because the Treasury is low? Release less coin and more goods, so characters without a vocation can still eat: see [Put out enough treasure](setting-up-a-game.md#put-out-enough-treasure). A good running short? Put some in the chests.
 
 ## Research and items
 

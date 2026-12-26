@@ -38,18 +38,24 @@ At the end of the game, turn in:
 ### Going hungry
 
 > If your game doesn't use Vocations, skip Meals and Hungry entirely.
+>
+> In a new game, the [NPC Cook](../08-running-a-game/setting-up-a-game.md#the-cook) feeds everyone for free for the first three Sessions. You can't go Hungry from those, and nothing leaves your Ledger.
 
-**Your character eats between games.** The app takes one Meal from your Ledger: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). If there's no Meal in your Ledger, you start the next game **Hungry**:
+**Every time you play, your character needs one Meal before you play again.** Only events you *play* count: if you miss a few, you don't get any hungrier.
 
-| Missed Meals | You start the next game | Effect                                                                                                                              |
-| ------------ | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| 1            | Hungry[1]               | −1 Grit (never below 1)                                                                                                             |
-| 2            | Hungry[2]               | −2 Grit                                                                                                                             |
-| 3            | Hungry[3]               | −3 Grit                                                                                                                             |
-| 4            | —                       | Your character **starves to death** between games. Your first step at the next game is to spin the [Wheel](../05-fate/the-wheel.md) |
+After an event you've played, the app takes one Meal from your Ledger as soon as there's one to take: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). You have until check-in at the next event you play. If there's still no Meal by then, you start that event **Hungry**, and it gets worse each time you play without eating:
+
+| Times you've played without eating since | You start the event | Effect |
+|---|---|---|
+| 1 | Hungry[1] | −1 Grit (never below 1) |
+| 2 | Hungry[2] | −2 Grit |
+| 3 | Hungry[3] | −3 Grit |
+| 4 | — | Your character has **starved to death**. Your first step at the event is to spin the [Wheel](../05-fate/the-wheel.md) |
+
+> **Example:** You play in March and don't have a Meal afterward. You miss April. In May you play at **−1 Grit** (Hungry[1]): missing April didn't make it worse. If you still haven't eaten by the next time you play, you're at **−2**. Get a Meal into your Ledger at any point and you're back to normal.
 
 Meals **expire after 4 events** -- one of the few things that do (see [Shelf life](../07-economy/goods.md#shelf-life)) -- so there's no point banking more than 4.
 
-**A single Meal resets it.** Eat one Meal between games and Hungry goes back to nothing. Starving resets it too: once you've spun the Wheel, you start fresh.
+**A single Meal resets it.** Eat one, however long it's been, and Hungry goes back to nothing. Starving resets it too: once you've spun the Wheel, you start fresh.
 
-Hungry can't take your Grit below **1** -- but missing a fourth Meal still kills you.
+Hungry can't take your Grit below **1** -- but playing a fourth time without eating still kills you.

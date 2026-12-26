@@ -55,7 +55,7 @@ The **only legal potion that adds to your Grit** (the Doctor's ILLEGAL [Poppy Ti
 
 | Potion of Resist…                 |
 | --------------------------------- |
-| Maim · Stun · Slow · Root · Daze  |
+| Maim · Slow · Root · Daze  |
 | Frenzy · Pacify · Sleep · Silence |
 
 **How they work.** Call the Resist as you would any other: "**Resist Maim**". You choose which attacks to use it on, and you never say the number. The potion lasts until you've used every Resist in it, or **until your next Breather**, whichever comes first.
@@ -114,7 +114,6 @@ Every potion takes **two ingredients**: a **key**, which gives the potion its ef
 | **Healing** | Reagent (Plant) | Reagent (Plant) |
 | **Fortitude** | Reagent (Animal) | Reagent (Plant) |
 | **Resist Maim** | Reagent (Animal) | Reagent (Mineral) |
-| **Resist Stun** | Reagent (Mineral) | Reagent (Mineral) |
 | **Resist Slow** | Reagent (Animal) | Reagent (Animal) |
 | **Resist Root** | Reagent (Plant) | Reagent (Mineral) |
 | **Resist Daze** | Reagent (Mineral) | Reagent (Plant) |

@@ -32,7 +32,6 @@ Slices grow and shrink with your Marks and Curses.
 
 - **Mark: Fortunate** (every Hero): Lucky Break **+10**, Cursed **−5**, Broken **−5**.
 - **Already Broken?** You can't be Broken twice. The Broken slice goes **10 to Cursed and 5 to Comatose** -- or, if you're Fortunate, 5 to each.
-- **Mark: Lucky** (Superhero): one free respin per event.
 - **Commoners** spin a plain Wheel.
 - **The gods:** do a god a service and they may grow Lucky Break. Offend one, and Cursed or Broken grow.
 - **Curses** tilt it against you. *Unlucky* suppresses Mark: Fortunate, so you lose its help. **Doomed** turns Comatose and Reincarnated into Dead -- see below.

@@ -9,6 +9,8 @@ status: draft
 
 Cooks are simple, and essential. They need very little, and what they make is **always** in demand: every character has to eat a [Meal](../02-characters/check-in-and-checkout.md#going-hungry) between games.
 
+**In a new game**, an [NPC Cook](../08-running-a-game/setting-up-a-game.md#the-cook) feeds everyone for free for the first three Sessions. It buys from player Cooks first, at **2 coins a Meal**, so put your Meals in your [Storefront](../07-economy/storefronts.md) at that price and you'll have a customer from the very first Session.
+
 ## At a glance
 
 | Action | Action Cost |
