@@ -41,6 +41,8 @@ Each game has its own characters, coin and goods, and nothing carries over from 
 | Look at your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger) | Ask for goods from your Ledger, bind scrolls and print spells |
 | Get your reminder for the next event | Say [you're coming](../02-characters/check-in-and-checkout.md#are-you-coming), and pick your scripting shift |
 
+For everything you can do there, see [The Guildhall](../08-running-a-game/the-guildhall.md#what-players-can-do).
+
 ## Your address book
 
 **Scan someone's code, and they're in your address book.** It's one-way: scanning them doesn't put you in theirs.

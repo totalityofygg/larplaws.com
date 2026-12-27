@@ -1,0 +1,182 @@
+---
+title: The Guildhall
+section: Running a Game
+order: 6
+status: draft
+---
+
+# The Guildhall
+
+The **L.A.W.S. Guildhall** is the website where everything between events happens. Players use it to play their vocations, and the Host and Referees use it to run the game.
+
+> [!info] Coming soon
+> The Guildhall isn't open yet. The link will go here when it is.
+
+At the event itself, you use the **L.A.W.S. Companion** app instead. See [Your Phone](../00-playing-the-game/your-phone.md).
+
+## What players can do
+
+The Guildhall is free for players. They join a game with the Host's [invite link](../00-playing-the-game/your-phone.md#joining-a-game).
+
+**Look after your character**
+
+- **Create a character**, and spend [Lots](../02-characters/levels-and-lots.md#lots) as you level up.
+- **See your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger)**: all your coin and goods.
+- **[Bind scrolls](../04-magic/scrolls.md#binding-a-scroll)** and [print your spells](../04-magic/spellcasting.md#your-spells-in-the-guildhall).
+
+**Play your vocation**
+
+- **Gather and craft**, and give your [Mule](../06-vocations/mules.md) its orders. See [Vocations](../06-vocations/index.md).
+- **Work on Research, Patrons and Commissions**, if your vocation has them.
+
+**Trade**
+
+- **Buy and sell** in [Storefronts](../07-economy/storefronts.md) and through [Exchanges](../07-economy/merchants-and-trade.md#exchange).
+- **Visit the [Black Market](../07-economy/black-market.md)**, if you dare.
+- **Send a [Care Package](../07-economy/coin-and-the-bank.md#care-packages)** of coin to someone in your [address book](../00-playing-the-game/your-phone.md#your-address-book).
+
+**Get ready for the next event**
+
+- **Say [you're coming](../02-characters/check-in-and-checkout.md#are-you-coming)**, and pick your [scripting shift](scripting.md).
+- **Ask for goods** from your Ledger, so their tags are waiting at [check-in](../02-characters/check-in-and-checkout.md#check-in).
+
+## The GM Screen
+
+**The GM Screen is the part of the Guildhall that only the Host and Referees can see.** It opens up once you've set up a game. Here's what you can do with it.
+
+### NPCs and monsters
+
+- **Build NPCs** with any Birthright and Destiny, using the same Lots table as players. See [Destinies](destinies.md).
+- **Build monsters.** They have their own rules, which you'll see on the GM Screen.
+- **Retire a character.** Everything in their Ledger — coin and goods — goes back to the Treasury.
+
+### Items
+
+**Make magic items that aren't for sale**, and place them in the world as treasure, quest rewards or Patron gifts. Each one is a real prop with a QR code, and it's a mystery until a Scholar [identifies](../06-vocations/scholar.md#identify) it.
+
+For each item, you choose:
+
+- **What it does:** anything you can describe with a call, a Mark or a duration.
+- **Its description.** This is required: it's what Spies see once the item is unlocked.
+- **Its tier**, and whether it's **locked**. A locked item can't be identified by a Scholar below its tier, whatever the Research.
+- **Who can use it**, if you like: a certain vocation, Mark or Birthright.
+
+The Guildhall records who identified each one. Here are some examples:
+
+| Item | Tier | Requires | What it does |
+|---|---|---|---|
+| **Fear-ward Necklace** | Novice | — | Resist Fear; used once, then back after a Breather |
+| **Long Sword of Dagon** | Expert | Mark: Martial | A Magic weapon |
+| **Lute of Stillness** | Expert | Entertainer | Once per event: "Voice, to allies: Vocation Remedy Paralyze" |
+
+### Curses
+
+**Make your own Curses** to hand out, on top of the [common Curses](../02-characters/curses.md#common-curses). Like any Curse, they never wear off and are lifted only by the matching Remedy. A Curse can suppress a Mark, apply a Trait, or just be a little silly. Here's an example:
+
+| Curse of… | What it does |
+|---|---|
+| **Ravenous** | You eat **two** Meals [between games](../02-characters/check-in-and-checkout.md#going-hungry) instead of one. Have only one in your Ledger and you still go Hungry |
+
+### Clues and notices
+
+You can put a QR code on anything in the game and decide what people learn when they scan it. You make them on the GM Screen and print them out.
+
+1. **Write what everyone sees.**
+2. **Add extra lines for certain characters**, if you like. Choose who gets each one: a vocation, a Mark, a Talent, a Birthright, or the followers of a Small God. They see the basics *plus* every extra line that fits them.
+3. **Print the code** and attach it to the prop.
+
+*Example:* a code on a tapestry.
+
+| Who scans it | What they see |
+|---|---|
+| Everyone | *"A wizard puts a band of goblins to flight."* |
+| Scholars | *"The wizard is clearly Vorrun the Pale, a century before he was said to be born."* |
+| Fae | *"The trees behind him are wrong. That's not a mortal forest."* |
+
+**Notices** work the same way, but only characters with **[Mark: Literate](../02-characters/marks.md)** can read them. Everyone else is told they can't make out the words. Print a handful of rumors, jobs and warnings, and pin them to a notice board where people gather. They don't all have to be true.
+
+**Finish your clues before check-in**, so they're on everyone's phone before they lose signal.
+
+### Research
+
+**Research Projects** arrive from Scholars. Reject them, or set a Difficulty and write the answer; the Guildhall reveals it when the Scholar's Actions reach the Difficulty.
+
+### Who's coming
+
+About a week before lockdown, the Guildhall sends every player one reminder: "Are you coming to the next event?" Referees don't sign up for anything. You can see who's playing, who's scripting the whole event, and who's signed up for each [shift](scripting.md#everyone-takes-a-shift).
+
+**The Host can change the number of players**, because someone always forgets to answer. Whatever it says at lockdown is what your treasure is based on. People scripting the whole event don't count toward it, since they're [paid](scripting.md#script-the-whole-event) separately, out of the Treasury.
+
+Saying yes doesn't count as being there. Referees mark who's really come at check-in, and that's what counts for levels, Meals and scripting pay.
+
+### Treasure release
+
+**At lockdown, the Guildhall gives you your treasure for the event:** every tag, ready to print, and how many coins to bring. It aims for about [3 coins' worth per player](setting-up-a-game.md#put-out-enough-treasure) who's [coming](#whos-coming), and leans toward goods the economy is short of.
+
+It comes in two lists. Print each one, cut up the tags, and put them in an envelope of their own:
+
+| Envelope | What's in it | What you do with it |
+|---|---|---|
+| **To find** | **Reagents**, and nothing else: things that grow, crawl or crystallize in the wild | Get there early, and hide the tags around the site |
+| **To win** | Everything else: coins, scrolls, potions, Meals, gear, and other raw materials like Gems and Bullion | Hand it out during the event: on monsters, in chests, as rewards |
+
+**You don't know what the Reagents are.** Their tags have only a code on them, and the list just tells you how many there are. Whoever finds one learns what it is by scanning it.
+
+**Change anything before you print.** Add treasure or take it out, or change how many Reagents you hide. What you print is what gets released.
+
+**Fabled** materials can't be gathered, so these envelopes are the only way they get into the game. Fabled Reagents are hidden with the rest, and Fabled Gems and Bullion are treasure.
+
+- **Released treasure counts as out in the world** straight away: coin leaves the Treasury, and goods count toward [cover](../07-economy/the-treasury.md), so prices already reflect it.
+- **Leftover treasure comes back.** Collect whatever nobody won, and any hidden tags you can find again. After the event, enter them along with the [checkout envelopes](#checkout-envelopes): coin returns to the Treasury and goods to the warehouse.
+- **It's how you steer the economy.** Prices too high because the Treasury is low? Release less coin and more goods, so characters without a vocation can still eat: see [Put out enough treasure](setting-up-a-game.md#put-out-enough-treasure). A good running short? Put some in the chests.
+
+### Checkout envelopes
+
+Players drop their tags and coin in a box at [checkout](../02-characters/check-in-and-checkout.md#checkout), sealed in envelopes. After the event:
+
+1. **Open each envelope** and add its tags to that character's Ledger. Type in the [shortcode](../00-playing-the-game/tags.md#whats-on-a-tag) under each QR code, or scan it, whichever's quicker.
+2. **Count the coins** and add them, then put them back in the vault.
+3. **Open the Guildhall** for the new Session once every envelope is done.
+
+### Ledgers
+
+Referees can **move coin and goods into and out of any Ledger**, as much as they need: plot rewards, fixing mistakes, carrying out Wills.
+
+**Every Referee action is logged.** The log records who did what, to whose Ledger, and when, and other Referees can read it. That keeps everyone accountable.
+
+### Wills
+
+When a character dies for good or stops coming, the Referee carries out their **Will**, if they have one — see [When a character leaves](../07-economy/coin-and-the-bank.md#when-a-character-leaves).
+
+### The State
+
+- The Guildhall **seizes** any ILLEGAL good shipped through an Exchange, and rolls each Session for whether the State looks into the **Black Market** (by **Heat**). Either way, **you're alerted**, so you can deal with it in game.
+- **Nothing is marked ILLEGAL by hand.** A good is ILLEGAL if it's made with an [ILLEGAL material](../07-economy/raw-materials.md#illegal-materials). To put ILLEGAL goods into the world, release ILLEGAL materials as treasure, or add a product whose recipe includes one.
+
+### Settings
+
+Only the **[Host](index.md#host-and-referees)** can change these. There are more in [Setting Up a Game](setting-up-a-game.md#other-settings).
+
+| Setting | What it does |
+|---|---|
+| **Dormant Ledgers** | After this many missed Sessions, a character's coin is recovered by **the State** and returned to the Treasury |
+| **Commission board** | How many Treasury Commissions go up each Session, before Culture adds more |
+| **Patron board** | How many Patrons go up each Session, before Culture adds more. Referees can add Patrons at any time |
+| **Starting Favor** | Extra [Favor](../05-fate/favor.md) every Hero starts with, on top of what their tier Marks give. **Defaults to 0.** Raise it to make the game less deadly from the start. Raising it mid-game adds the difference to the Favor of every player character in the game. Lowering it only affects new characters: nobody loses Favor |
+
+## At the event
+
+Referees do these on their phones, in the **L.A.W.S. Companion**.
+
+### Checking a character
+
+**Scan any player's QR code to see their character sheet**: their Grit, Protection, Marks, Talents, Curses and Favor.
+
+It's a way to check something **quietly**. If you need to know whether someone is Cursed or carrying a certain Mark, scan them instead of asking in front of everyone. The sheet also shows whether they can lie to a [Sense](../01-the-basics/effects.md#senses), such as with a Spy's Poker Face, so you can let them.
+
+### Reporting a death
+
+When a player's character dies, the player **reports to a Referee**. The Referee scans their character's QR code and marks them **dead**. The app does the rest:
+
+- **They still have [Favor](../05-fate/favor.md):** the app spends 1 Favor automatically. The Referee tells the player they've survived.
+- **They have no Favor left:** the **[Wheel](../05-fate/the-wheel.md)** comes up, with a warning that spinning it could mean the character's final death. **The player presses the button to spin**, not the Referee. A character who survives the spin gains Mark: Scarred, and must wear a visible scar from then on.

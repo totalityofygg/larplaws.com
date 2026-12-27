@@ -55,7 +55,7 @@ The State can **fine** you for Tainted Meals found in a raid, a [Poisoned Chalic
 - You can't pay around it: tips, sales, Care Packages, all of it goes to the State first.
 - You could simply never let coin into your Ledger again of course. That's **going on the lam**, and it's allowed; you just can't use your coin.
 
-The Referees can see every fine on the [GM screen](../08-running-a-game/the-gm-screen.md).
+The Referees can see every fine on the [GM Screen](../08-running-a-game/the-guildhall.md#the-gm-screen).
 
 ## The vault
 

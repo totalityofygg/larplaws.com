@@ -20,9 +20,5 @@ In a small game, one person can be both. The Host can do anything a Referee can.
 - **[Setting Up a Game](setting-up-a-game.md)** — the decisions you make before the first event.
 - **[Destinies](destinies.md)** — Commoner, Hero and Superhero.
 - **[Superheroes](superheroes.md)** — Mark: Legend and everything past level 10: Marks, Talents and spells.
-- **Monsters** — you build these in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall), once you've set up a game.
-- **[The Kobold Test](the-kobold-test.md)** — a quick check that characters feel right.
 - **[Scripting](scripting.md)** — playing NPCs: everyone's shift, and pay for scripting the whole event.
-- **[Item Ideas](item-ideas.md)** — magic items that aren't for sale.
-- **[Curse Ideas](curse-ideas.md)** — Curses to hand out.
-- **[The GM Screen](the-gm-screen.md)** — clues and notices, deaths, moving goods, Wills, and the Referee log.
+- **[The Guildhall](the-guildhall.md)** — what players can do there, and the GM Screen: monsters, items, Curses, clues, treasure and settings.

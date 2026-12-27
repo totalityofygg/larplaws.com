@@ -21,6 +21,6 @@ Every player character is a **Hero**, and every [Mule](../06-vocations/mules.md)
 
 ## Building Referee characters
 
-Referee characters are built with **Lots**, on the Referee's NPC screen, using the same [Lots table](../02-characters/levels-and-lots.md) as players. Give an NPC a level and it gets the Lots a player of that level would have — so it comes out naturally balanced against the players.
+Referee characters are built with **Lots**, on the [GM Screen](the-guildhall.md#the-gm-screen), using the same [Lots table](../02-characters/levels-and-lots.md) as players. Give an NPC a level and it gets the Lots a player of that level would have — so it comes out naturally balanced against the players.
 
-Monsters are built differently. You'll find how in the Guildhall, once you've set up a game.
+Monsters are built differently. You'll find how on the GM Screen, once you've set up a game.

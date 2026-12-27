@@ -13,7 +13,7 @@ A **Superhero** is as far as anyone can rise: rivals, champions, villains who ke
 
 **When a Hero buys Mark: Legend, their [Destiny](destinies.md) becomes Superhero.** Mark: Legend needs Mark: Expert and **level 10**, and costs **2 [Lots](../02-characters/levels-and-lots.md#lots)** like any other Mark.
 
-Referees can also make any NPC or monster a Superhero from the start, on the NPC screen.
+Referees can also make any NPC or monster a Superhero from the start, on the [GM Screen](the-guildhall.md#the-gm-screen).
 
 A Superhero keeps everything a Hero has, including Mark: Fortunate, and still spends **9 [Actions](../06-vocations/sessions-and-actions.md)** a Session: their extra power comes from their Marks and Talents.
 
@@ -21,10 +21,12 @@ A Superhero keeps everything a Hero has, including Mark: Fortunate, and still sp
 
 | Mark | Requires | What it does |
 |---|---|---|
-| **Glorybound** | Destiny: Superhero | *To be decided*. Not for sale |
+| **Glorybound** | Destiny: Superhero | Once per event, when you'd die, you don't: you stand back up at full Grit. Not for sale |
 | **Indomitable** | Destiny: Superhero | +20 Grit. Not for sale. |
 | **Legend** | Mark: Expert; level 10 | You may choose Legend Talents, and gain 1 [Favor](../05-fate/favor.md) -- your fourth. Your Destiny becomes Superhero |
 | **Lucky** | Destiny: Superhero | One free respin of [the Wheel](../05-fate/the-wheel.md) per event. Not for sale |
+
+**Glorybound comes before [Favor](../05-fate/favor.md).** The first time you'd die at an event, you just get up, and you don't spend any Favor. It works however you'd have died, even from a [Death Blow](../01-the-basics/grit-and-protection.md#the-death-blow). It brings back your Grit, but not your Protection. After that, you use Favor as usual.
 
 **How tough is that?** No Hero can go past **30** Grit and Protection together (see [How tough can you get?](../01-the-basics/grit-and-protection.md#how-tough-can-you-get)). Mark: Indomitable takes that to **50**.
 
@@ -39,10 +41,9 @@ Each costs **1 Lot**, and requires its tree's Mark plus Mark: Legend. None are S
 | Miracle *(proposed)* | [Faith](../03-talents/faith.md) | Once per event: Purity 10 |
 | Psionics | [Sorcery](../03-talents/sorcery.md) | You can never be Silenced: you can always speak and cast |
 | Remedy Death *(proposed)* | [Faith](../03-talents/faith.md) | Bring someone back from Dead before their count ends |
+| Untouchable *(proposed)* | [Guile](../03-talents/guile.md) | Once per event, for a Long Count, nothing can touch you: say "No effect" to everything. You can't attack while it lasts, and it ends early if you do |
 
 > [!question] Open
-> - **Guile** has no Legend Talent yet. It deserves something that fits self-reliance, not just a bigger number.
-> - **Mark: Glorybound** needs a rule.
 > - **Miracle and Remedy Death** are for Legends only, if they exist at all.
 
 ## Legend spells

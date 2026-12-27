@@ -18,7 +18,7 @@ status: draft
 
 [Referee characters](../08-running-a-game/destinies.md) follow the same rule: a Commoner has no tier Marks and no Favor; a [Superhero](../08-running-a-game/superheroes.md) has a fourth.
 
-Referees can also set a **Starting Favor** for their game (0 by default), which every Hero gets on top of the above -- see [The GM Screen](../08-running-a-game/the-gm-screen.md#settings).
+Referees can also set a **Starting Favor** for their game (0 by default), which every Hero gets on top of the above -- see [The GM Screen](../08-running-a-game/the-guildhall.md#settings).
 
 ## When you die
 
@@ -28,6 +28,8 @@ Referees can also set a **Starting Favor** for their game (0 by default), which 
 - **Report it to a Referee**, who scans your QR code; the app takes the Favor.
 
 Your card shows how much Favor you have left: *Favor[2]*, then *Favor[1]*, then none.
+
+A Superhero's [Mark: Glorybound](../08-running-a-game/superheroes.md#marks) comes first: once per event, they stand back up without spending any Favor.
 
 ## Earning Favor back
 

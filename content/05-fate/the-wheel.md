@@ -7,7 +7,7 @@ status: draft
 
 # The Wheel
 
-When you die with **no Favor left**, Fate decides what comes next. To keep scenes moving, you report to a Referee, who scans your QR code and marks you dead. The Wheel comes up in the app, with a warning that this could be the end -- and **you press the button to spin it**. See [Reporting a death](../08-running-a-game/the-gm-screen.md#reporting-a-death). **Starving to death** between games sends you to the Wheel too, with no Favor to spend -- see [Going hungry](../02-characters/check-in-and-checkout.md#going-hungry).
+When you die with **no Favor left**, Fate decides what comes next. To keep scenes moving, you report to a Referee, who scans your QR code and marks you dead. The Wheel comes up in the app, with a warning that this could be the end -- and **you press the button to spin it**. See [Reporting a death](../08-running-a-game/the-guildhall.md#reporting-a-death). **Starving to death** between games sends you to the Wheel too, with no Favor to spend -- see [Going hungry](../02-characters/check-in-and-checkout.md#going-hungry).
 
 ## Scarred
 

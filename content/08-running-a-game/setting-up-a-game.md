@@ -36,7 +36,7 @@ The **[Host](index.md#host-and-referees)** chooses these when they create the ga
 - **Dormant Ledgers:** how many missed Sessions before a character's coin is recovered by the State.
 - **Scripting fee:** the cut-price fee for coming to an event to play NPCs the whole time. See [Scripting](scripting.md).
 - **Scripting shifts:** when they are, and how many people each one needs. Every player signs up for one. See [Setting up shifts](scripting.md#setting-up-shifts).
-- **Starting Favor:** extra Favor every Hero starts with -- 0 by default. Raise it for a less deadly game. See [The GM Screen](the-gm-screen.md#settings).
+- **Starting Favor:** extra Favor every Hero starts with -- 0 by default. Raise it for a less deadly game. See [The GM Screen](the-guildhall.md#settings).
 - **How many Patrons and Commissions** go up each Session, before Culture adds more.
 - **Flavor names:** goods work under their generic names (*Reagent (Animal)*), or rename them for your setting (*Rabbit Foot — Reagent (A)*), including the ILLEGAL ones (*Nightshade — ILLEGAL Reagent (P)*). Your Fabled Bullion might be orichalcum or unobtanium.
 - **Starting NPCs:** every new game opens with three NPCs to get the economy off the ground: a **Cook**, a **Merchant** and an **Alchemist**. See [Starting NPCs](#starting-npcs).
@@ -128,4 +128,4 @@ Not everyone has a vocation. A fighter or a priest may have no way to earn betwe
 - **Spread it around.** One big chest feeds one group. Put treasure on plenty of monsters, and pay some out for quests.
 - **Watch who's Hungry.** If characters without a vocation keep turning up Hungry, put out more.
 
-The Guildhall works this out for you before each event, and you can change it: see [Treasure release](the-gm-screen.md#treasure-release).
+The Guildhall works this out for you before each event, and you can change it: see [Treasure release](the-guildhall.md#treasure-release).
