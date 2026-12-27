@@ -46,7 +46,7 @@ So nobody has to call out every swing, a **strip of colored tape around the midd
 
 Common weapons -- **clubs, knives, and staves** -- are free.  It's assumed everyone has one, or can pick one up off the ground. This way a player short on real-world money or in-game coin still has a weapon. A club can be as simple as a PVC tube wrapped in brown duct tape.
 
-Other weapons (swords, axes, bows, etc) need both a physical representation (a _phys rep_) as well as an **Arms** tag.  If you are using Vocations, see [Smith](../06-vocations/smith.md).
+Other weapons (swords, axes, bows, etc) need both a physical representation (a _phys rep_) as well as an **Arms** tag.  See [Smith](../06-vocations/smith.md).
 
 ## Bolts
 
@@ -67,4 +67,4 @@ A **Bolt** is an ordinary hit **thrown as a packet** -- the ranged version of a 
 
 To use a shield you need the **Shield** Talent ([Combat](../03-talents/combat.md)). A shield blocks **Melee** and **Bolts** -- Might or Magic. It's only for blocking: [never push or hit anyone with it](../00-playing-the-game/player-safety.md#no-touching). It doesn't block anything [Cast](delivery.md#cast): spells and gifts go straight past.
 
-Smiths make three kinds: a plain **Shield**; a **Steel Shield**, which also gives you **Resist Magic** once per Breather; and a **Magic Shield**, which also gives you **Resist Magic** once per Breather and, being Magic, **can't be Shattered**. If you are using Vocations, see [Smith](../06-vocations/smith.md).
+Smiths make three kinds: a plain **Shield**; a **Steel Shield**, which also gives you **Resist Magic** once per Breather; and a **Magic Shield**, which also gives you **Resist Magic** once per Breather and, being Magic, **can't be Shattered**. See [Smith](../06-vocations/smith.md).

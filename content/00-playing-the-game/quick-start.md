@@ -94,4 +94,5 @@ If you hear "**Short Count**" in the call, it only lasts for a count of 10. The 
 ## Between games
 
 - **You gain levels by coming to events**, and spend 3 more Lots each time you gain one.
-- **If your game uses [Vocations](../06-vocations/index.md)**, you'll also gather, craft and trade on the L.A.W.S. Guildhall website, and you'll need a **Meal** before you next play.
+- **You play your [vocation](../06-vocations/index.md)** on the L.A.W.S. Guildhall website, where you gather, craft and trade.
+- **You need a Meal** before you next play.

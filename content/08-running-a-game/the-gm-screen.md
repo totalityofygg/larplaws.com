@@ -9,9 +9,6 @@ status: draft
 
 What Referees can do that players can't. At the event, you use the **L.A.W.S. Companion** on your phone. Before and after it, you use the **[L.A.W.S. Guildhall](../00-playing-the-game/your-phone.md#the-guildhall)**.
 
-> [!note] Without Vocations
-> Skip the parts about Ledgers, Research, the State and the economy. Characters, deaths, tags and treasure all work the same. See [Playing without Vocations](playing-without-vocations.md).
-
 
 ## Characters and NPCs
 

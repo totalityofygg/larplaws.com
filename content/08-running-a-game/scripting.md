@@ -35,10 +35,8 @@ Come to script from start to finish, and you don't take a shift. You get more ou
 
 - **You get paid.** 5 coins' worth for your character: **coins** in your Ledger, **goods** worth up to 5 coins, or a mix. Choose in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall) after the event.
 - **It costs less.** The Host sets a cheaper **scripting fee** than the full event price.
-- **It counts as attending.** Your character gets credit for the event, exactly as if you'd played -- so they keep levelling, and (if your game uses Vocations) their vocation keeps working. They don't need a Meal for it, either.
+- **It counts as attending.** Your character gets credit for the event, exactly as if you'd played -- so they keep levelling, and their vocation keeps working. They don't need a Meal for it, either.
 - **It's a way back in.** Taking a break from your character, or sitting out a Comatose result from the [Wheel](../05-fate/the-wheel.md)? Come and script instead of staying home.
-
-If your game doesn't use Vocations, the Referees hand you your pay at your next event.
 
 ## Setting up shifts
 

@@ -85,9 +85,6 @@ Every spell you've bound is recorded on your character in the [Guildhall](../00-
 
 Losing your book at an event still hurts: you're without your spells until you can print and make a new one.
 
-> [!note] Without Vocations
-> A new Spellbook or Fetish comes from treasure, not a Scholar or Artist. See [Playing without Vocations](../08-running-a-game/playing-without-vocations.md).
-
 
 ## Learning spells
 

@@ -7,8 +7,6 @@ status: draft
 
 # Check-in and Checkout
 
-> *n.b.  if you're not using the Vocation system, check-in and check-out are less significant.  Feel free to skip this section if you're not using Vocations, though check-in (for payment, and to pick up your tags) is probably still necessary* 
-
 Every event starts with **check-in** and ends with **checkout**.
 
 ## Your Ledger
@@ -56,8 +54,6 @@ What to put in:
 
 ### Going hungry
 
-> If your game doesn't use Vocations, skip Meals and Hungry entirely.
->
 > In a new game, the [NPC Cook](../08-running-a-game/setting-up-a-game.md#the-cook) feeds everyone for free for the first three Sessions. You can't go Hungry from those, and nothing leaves your Ledger.
 
 **Every time you play, your character needs one Meal before you play again.** Only events you *play* count: if you miss a few, you don't get any hungrier.

@@ -22,8 +22,6 @@ status: draft
 
 Humans of all shapes and sizes, prolific and industrious.  You don't need to wear any special makeup or costuming. 
 
->[!info] If your game doesn't use [Vocations](../06-vocations/index.md), a Mortal player may swap Mark: Industrious with any other Mark they choose, provided it doesn't open a Talent tree.
-
 ### Fae
 
 Creatures born of the forest and nature spirits like elves, woodland folk, and animal kin.  Fae players need to wear prosthetic ears or teeth of some sort or other.

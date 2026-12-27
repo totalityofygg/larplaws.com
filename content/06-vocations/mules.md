@@ -7,9 +7,6 @@ status: draft
 
 # Mules
 
-> [!info]
-> Mules only come into play if your game uses Vocations.
-
 **Every player gets one main character and one free Mule.**
 
 - Your **main character** is the one you play at events. You can **retire** them whenever you like and start a new one -- but you can't have two at once: when people get to know your character and you turn up as someone else, it breaks immersion.

@@ -13,7 +13,7 @@ status: draft
 
 ## The Holy Symbol
 
-To use your god's gifts you must be holding a **holy symbol** --  a [Holy Symbol](../06-vocations/artist.md#fine-goods) tag made by an Artist, affixed to a prop. It isn't free with Mark: Initiate: choose it as part of your [starting equipment](../02-characters/birthright.md#starting-equipment), or buy one from an Artist (or, without Vocations, find one as treasure).
+To use your god's gifts you must be holding a **holy symbol** --  a [Holy Symbol](../06-vocations/artist.md#fine-goods) tag made by an Artist, affixed to a prop. It isn't free with Mark: Initiate: choose it as part of your [starting equipment](../02-characters/birthright.md#starting-equipment), or buy one from an Artist.
 
 A follower of the Small God of War can choose to attach their Holy Symbol tag to a weapon, but they are prohibited from using any other weapon in the other hand.
 

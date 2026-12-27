@@ -81,7 +81,7 @@ Picture yourself at the center of a set of circles. **Each circle holds one thin
 | **Sense Illegal**          | Anyone carrying something Illegal                                  | The Small God of [Law](../03-talents/faith.md). Every lawman is one of Law's initiates |
 | **Sense Cursed**           | Any person or item with the Trait Cursed                           | [Guile](../03-talents/guile.md)      |
 | **Sense Enchanted**        | Any person or item with Mark: Enchanted                            | [Sorcery](../03-talents/sorcery.md)  |
-| **Sense Status**           | The target tells you every Trait on them                           | [Doctors](../06-vocations/doctor.md) only, so it doesn't exist without Vocations |
+| **Sense Status**           | The target tells you every Trait on them                           | [Doctors](../06-vocations/doctor.md) only |
 | **Sense Profane**          | Anyone with that Mark                                              | [The gods](../03-talents/faith.md)   |
 
 ## Curses

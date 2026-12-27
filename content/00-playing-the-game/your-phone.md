@@ -15,7 +15,7 @@ No phone, or a dead one? A Referee can do anything the app does, with a printed 
 
 1. **Open the invite link** from your game's **Host**, the person who set it up.
 2. **Create an account** on the L.A.W.S. Guildhall, if you don't have one. The same login works in the app.
-3. **Create a character** for that game. See [Character Creation](../02-characters/character-creation.md). If your game uses Vocations, you'll choose what your free [Mule](../06-vocations/mules.md) gathers, too.
+3. **Create a character** for that game. See [Character Creation](../02-characters/character-creation.md). You'll choose what your free [Mule](../06-vocations/mules.md) gathers, too.
 
 Each game has its own characters, coin and goods, and nothing carries over from one game to another. The app and the Guildhall are free for players. What an event costs, and how you pay for it, is up to the Host.
 

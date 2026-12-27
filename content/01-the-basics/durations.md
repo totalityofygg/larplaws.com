@@ -38,7 +38,7 @@ If a card or tag has an expiration date, it stops working on that date -- whatev
 
 ## The Bleed Count
 
-When you're **Bleeding**, you count silently to 100. If nobody aids you before you reach 100, you die -- see [Favor](../05-fate/favor.md). A Doctor's touch pauses the count (in games with [Vocations](../06-vocations/index.md)); the Curse of Death's Door cuts it to 50.
+When you're **Bleeding**, you count silently to 100. If nobody aids you before you reach 100, you die -- see [Favor](../05-fate/favor.md). A Doctor's touch pauses the count; the Curse of Death's Door cuts it to 50.
 
 ## Curses
 

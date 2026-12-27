@@ -98,9 +98,9 @@ Only matter if your game has a State that cares. Each carries **Mark: Illegal**.
 | **Skeleton Key** (Novice, Adept, Expert) | Shows you the combination of any lock. Works 1 / 2 / 3 times | Smith |
 | **Smuggler's Coat** | Keep 3 ILLEGAL tags when looted | Outfitter |
 
-## With Vocations only
+## For crafting and trade
 
-These only do anything inside the Vocation system, so a game without it doesn't need them:
+These matter between games, or to particular vocations:
 
 - **Meals** and **Tainted Meals** (Cook)
 - **Satchels** (Outfitter)

@@ -7,7 +7,7 @@ status: draft
 
 # Item Ideas
 
-Items that **aren't for sale**: magic things you place in the world as treasure, quest rewards or Patron gifts. Each is a real prop with a QR code, mundane until a Scholar [identifies](../06-vocations/scholar.md#identify) it. Register them on the [GM Screen](the-gm-screen.md) with their tier and whether they're locked. Without Vocations, there are no Scholars: tell the finder what the item does when they find it.
+Items that **aren't for sale**: magic things you place in the world as treasure, quest rewards or Patron gifts. Each is a real prop with a QR code, mundane until a Scholar [identifies](../06-vocations/scholar.md#identify) it. Register them on the [GM Screen](the-gm-screen.md) with their tier and whether they're locked.
 
 An item can **require a Quality** to use — a Discipline, a profession, a Birthright.
 

@@ -24,9 +24,6 @@ A **mage** can **bind** a whole scroll into their spellbook -- **between games o
 - Binding **erases the scroll** from your Ledger. The spell is added to your character instead.
 - You can then [print it](spellcasting.md#your-spells-in-the-guildhall) and add it to your spellbook.
 
-> [!note] Without Vocations
-> Nobody copies scrolls: they come only as treasure. See [Playing without Vocations](../08-running-a-game/playing-without-vocations.md).
-
 
 ## Copying scrolls
 

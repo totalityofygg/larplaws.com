@@ -211,7 +211,7 @@ status: draft
 
 **Monster Creation** — the Referee rules for building creatures and NPCs, including the Referee-only Birthrights.
 
-**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. Every player gets one free, and it arrives with 1 Staple. It's always level 1. Only if your game uses Vocations.
+**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. Every player gets one free, and it arrives with 1 Staple. It's always level 1.
 
 **Mundane** — the lowest rarity.
 
@@ -275,7 +275,7 @@ status: draft
 
 **Sense Illegal** — a gift of the Small God of Law, whose initiates include every lawman: anyone carrying something Illegal must answer. Only a Spy's Poker Face can lie to it, as often as they like.
 
-**Session** — Vocations only: from one game's start to the next game's start. Outside Vocations, the rules count in **events**.
+**Session** — from one game's start to the next game's start. Vocations and the economy count in Sessions; everything else counts in **events**.
 
 **Short Count** — a duration: a count of 10.
 

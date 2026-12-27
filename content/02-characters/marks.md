@@ -72,11 +72,11 @@ Items can have Marks too.  An item's Mark applies to the **item itself**.  Any C
 
 Two kinds of things can be **Illegal**: **forbidden worship**, and **goods**.
 
-**Forbidden worship** applies in every game. If your game outlaws a Small God, that god's Holy Symbol carries Mark: Illegal, and **Sense Illegal** finds it -- see [Faith](../03-talents/faith.md).
+**Forbidden worship.** If your game outlaws a Small God, that god's Holy Symbol carries Mark: Illegal, and **Sense Illegal** finds it -- see [Faith](../03-talents/faith.md).
 
 **[Goods](../07-economy/goods.md) can carry the Mark: Illegal.**  Anything made with an ingredient with Mark: Illegal passes the Mark on to anything made from it - it can't be cooked, forged, or brewed away.  Illegal goods can't be knowingly passed through a [Storefront](../07-economy/storefronts.md), and can't through an [Exchange](../07-economy/merchants-and-trade.md#exchange) or the [Treasury](../07-economy/the-treasury.md) at all.  
 
-**Illegal goods** only matter if your game uses [Vocations](../06-vocations/index.md). See [The Black Market](../07-economy/black-market.md#illegal-goods) for more information.
+See [The Black Market](../07-economy/black-market.md#illegal-goods) for more information.
 
 ## Marks vs. Effects
 
