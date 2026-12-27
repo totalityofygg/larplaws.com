@@ -40,16 +40,6 @@ Set a Mule to **do the same thing every Session until you tell it to stop**. A F
 - **You don't want to spend Lots on Mark: Industrious.** A Mule gathers for you instead.
 - **You play a Mortal and want a second vocation.** Your character is a Smith; your Mule is a Miner who supplies the ore.
 
-## Leveling a Mule
+## Always level 1
 
-**Your free Mule is level 1, and stays there:** 1 [Action](sessions-and-actions.md) a Session, for as long as you play.
-
-Some games let you level it. A Mule gains levels the way any character does, by "playing" events, and you pay the game's **Mule fee** for each event it attends off screen.
-
-**Mules don't get Lots.** Leveling only gives a Mule more Actions: its level is its Actions each Session, like anyone else's.
-
-*Example:* your game costs $50 an event. The Mule fee is $10. Paying $10 for your Mule at an event counts as that Mule attending.
-
-## The Host decides
-
-Whether Mules can level, and what the Mule fee is, are set by the [Host](../08-running-a-game/index.md#host-and-referees) when [setting up the game](../08-running-a-game/setting-up-a-game.md).
+**A Mule never gains a level.** It has 1 [Action](sessions-and-actions.md) a Session, for as long as you play. That's enough for one Staple, or one Mundane precious material. Anything rarer, or [ILLEGAL](../07-economy/raw-materials.md#illegal-materials), takes a real Farmer, Hunter or Miner.

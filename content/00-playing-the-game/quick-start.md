@@ -16,6 +16,7 @@ Two pages, and you're ready to play. Everything here has a longer version elsewh
 ## Before you arrive
 
 - **Open the invite link** from your game's Host, the person who set it up. It takes you to the L.A.W.S. Guildhall website to make your character. Then put the L.A.W.S. Companion app on your phone. Both are free for players. See [Your Phone](your-phone.md#joining-a-game).
+- **Say you're coming, and sign up for a shift.** Everyone spends a few hours playing the monsters and townsfolk. See [Scripting](../08-running-a-game/scripting.md).
 - **Bring a costume**, a safe weapon, and a handful of [packets](index.md#packets) to throw.
 
 ## Make a character

@@ -21,7 +21,12 @@ Your **[Ledger](../07-economy/coin-and-the-bank.md#your-ledger)** is your charac
 
 About a week before lockdown, you get **one reminder**, by email or in the app: **"Are you coming to the next event?"** Follow the **I'm coming** link to say yes. You can also say so in the Guildhall at any time before then.
 
-It tells the Referees how much treasure to bring. If your plans change, you can change your answer until lockdown. If you forget to answer, you can still come and play.
+When you say yes, you choose one of these:
+
+- **I'm playing.** Sign up for one [scripting shift](../08-running-a-game/scripting.md#everyone-takes-a-shift), where you play monsters and townsfolk. First come, first served.
+- **I'm scripting the whole event.** No shift to pick, and you get [paid](../08-running-a-game/scripting.md#script-the-whole-event).
+
+It tells the Referees how much treasure to bring, and who's playing the monsters. If your plans change, you can change your answer until lockdown. If you forget to answer, you can still come and play: you'll take a shift that needs people when you check in.
 
 ## Check-in
 

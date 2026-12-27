@@ -17,6 +17,10 @@ status: draft
 
 **No wrestling, grappling, charging or shield bashing, ever**, even with someone you know who's agreed to it. Never push or hit anyone with your body or your shield. If you bump into someone by accident, back off and give them room.
 
+## No real weapons
+
+**Never carry a real weapon while you play**, even in its sheath. Pocketknives and eating utensils are fine, as long as they stay out of the game.
+
 ## What "touch" means
 
 **Anywhere the rules say something is delivered by touch, they mean a packet.** Hold a spell packet in your hand and touch the packet to the target — never your bare hand.
@@ -76,6 +80,13 @@ They're still Incapacitated or Rooted the whole way: they're only on their feet 
 | --- | --- |
 | **Incapacitated** | At a slow walk, or at a run with [Mark: Strong](../02-characters/marks.md) |
 | **Rooted** | At a walk, with two people, or alone with Mark: Strong |
+
+## Going out of game
+
+Need a break? **Walk to the out-of-game area first, then stop playing.** The Host picks the spot, such as the parking lot. Dropping out in the middle of a scene spoils it for everyone else.
+
+- **You can't do it to escape.** Finish the fight or the scene first.
+- **If something's really wrong, just go.** Your health and safety always come before the game. If you're hurt, call "**Medical!**"
 
 ## Waking someone
 

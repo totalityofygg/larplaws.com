@@ -36,7 +36,7 @@ The **Host** creates the game in the L.A.W.S. Guildhall, pays for it and invites
 - **Fake Money** for your players. Every player starts with 5 "coins".  As of right now, Etsy sells some nice coins for not a lot of money, but you could also use "monopoly money" or what-have-you
 - **Duct Tape** in **white, blue, green and red**, to show what a weapon is (see [Weapon colors](../01-the-basics/weapons-and-shields.md#weapon-colors)), and **brown** for wrapping homemade clubs
 - **4-number combination locks**, if you want chests and doors for thieves to pick (see [Locks](../03-talents/guile.md#locks))
-- **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up))
+- **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up)).  Don't use glass!
 - **Envelopes, and a box to drop them in**, for [checkout](../02-characters/check-in-and-checkout.md#checkout)
 - **A printer and some scissors**, for tags.
 - **White cardstock for tags**, about 65 lb: most home printers can handle it. If you have the money, get **a laminating machine** too, so your tags survive bad weather. Only laminate the tags people keep, like gear: Consumables and scrolls have to tear
@@ -53,5 +53,5 @@ Bring plenty: **no packets, no spells** -- and no arrows either.
 
 - **[Quick Start](quick-start.md)** — new here? Two pages, and you're ready to play.
 - **[Your Phone](your-phone.md)** — the app, the Guildhall, your address book, tags, clues, and phones in a fight.
-- **[Player Safety](player-safety.md)** — the no-touching rule, how to swing a weapon, where you can hit, what "touch" means in the rules, and when you can use a Touch ability.
+- **[Player Safety](player-safety.md)** — the no-touching rule, real weapons, how to swing a boffer, where you can hit, going out of game, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.

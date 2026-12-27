@@ -9,36 +9,34 @@ status: draft
 
 ## What every game assumes
 
-L.A.W.S. assumes three things about your world, whatever else it's like:
+L.A.W.S. assumes four things about your world, whatever else it's like:
 
-> [!note] Without Vocations
-> Only the Laws and law enforcement matter. The State and its Treasury, the money supply, Mules, Patrons and the starting NPCs are all part of the Vocation economy: skip them. See [Playing without Vocations](playing-without-vocations.md) for tags and treasure instead.
+- **The Game Has a State.**  This could be a kingdom, a province, a tribal organization, or what-have-you -- but someone out there is "in charge"
+- **The State Has a [Treasury](../07-economy/the-treasury.md)**. It's the economy outside the game, and it's who fines, seizes and raids.
+- **The State Has Laws.**  Some things are **Illegal**: the worship of any [Small Gods](../03-talents/faith.md) you outlaw, and anything made with an [ILLEGAL material](../07-economy/raw-materials.md#illegal-materials).
+- **The State Enforces Laws**.  A watch, the town guard, the duke's soldiers, etc.  Law enforcement can **Sense Illegal** -- the pat-down -- and anyone carrying something Illegal must answer. Only a [Spy's Poker Face](../06-vocations/spy.md#in-game) can lie to it.
 
+## What to decide
 
-- **A State**, with a [Treasury](../07-economy/the-treasury.md). It's the economy outside the game, and it's who fines, seizes and raids.
-- **Laws** that make some things **Illegal**: the worship of any [Small Gods](../03-talents/faith.md) you outlaw, and (with Vocations) anything made with an [ILLEGAL material](../07-economy/raw-materials.md#illegal-materials).
-- **Law enforcement**: a watch, a guard, the duke's men. They can call **Sense Illegal** — the pat-down — and anyone carrying something Illegal must answer. Only a [Spy's Poker Face](../06-vocations/spy.md#in-game) can lie to it.
+A few answers will help shape the whole campaign:
+- **How long will your campaign run?**  Typically campaigns will run about 3-7 years.  How long do you think  you need to tell your story?
+- **How many events a year?**  Each game is different --  some meet monthly, some meet quarterly.
+- **How many players do you expect to start?**  
 
-A few answers shape the whole campaign:
-
-- **How long will the campaign run?**
-- **How many events a year?**
-- **How many players do you expect?**
-
-From these, the Guildhall can set up the rest for you:
+From these, the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall) can set up the rest for you:
 
 - **The level curve.** The standard curve reaches level 10 in about 29 events. A shorter or busier campaign gets a curve that reaches level 10 at about 90% of the campaign.
-- **The money supply.** 100 coins per player per year: each player adds 100 to the economy, and the game tops up by 100 per active player each year.
+- **The money supply.** 100 coins per player per year: each player adds 100 to the economy, and the game tops up by 100 per active player each year.  Note these aren't coins you need on hand, they're numbers in the Guildhall. You only need the physical coins below.
 - **Physical coins.** About players × 5, plus some for NPCs and plot.
 
 ## Other settings
 
-The **[Host](index.md#host-and-referees)** chooses these when they create the game, and can change them later.
+The **[Host](index.md#host-and-referees)** chooses these when they create the game, and can change them later.  These include:
 
 - **Dormant Ledgers:** how many missed Sessions before a character's coin is recovered by the State.
-- **Scripting fee:** the cut-price fee for coming to an event to play NPCs. See [Scripting](scripting.md).
-- **Starting Favor:** extra Favor every Hero starts with — 0 by default. Raise it for a less deadly game. See [The GM Screen](the-gm-screen.md#settings).
-- **Mules:** every player gets a free level 1 [Mule](../06-vocations/mules.md). You choose whether players can level it, and the **Mule fee** per event if they can (for example, half the event price). Be careful making that free: a town full of high-level Mules leaves nothing for players who want to be a Farmer, Hunter or Miner.
+- **Scripting fee:** the cut-price fee for coming to an event to play NPCs the whole time. See [Scripting](scripting.md).
+- **Scripting shifts:** when they are, and how many people each one needs. Every player signs up for one. See [Setting up shifts](scripting.md#setting-up-shifts).
+- **Starting Favor:** extra Favor every Hero starts with -- 0 by default. Raise it for a less deadly game. See [The GM Screen](the-gm-screen.md#settings).
 - **How many Patrons and Commissions** go up each Session, before Culture adds more.
 - **Flavor names:** goods work under their generic names (*Reagent (Animal)*), or rename them for your setting (*Rabbit Foot — Reagent (A)*), including the ILLEGAL ones (*Nightshade — ILLEGAL Reagent (P)*). Your Fabled Bullion might be orichalcum or unobtanium.
 - **Starting NPCs:** every new game opens with three NPCs to get the economy off the ground: a **Cook**, a **Merchant** and an **Alchemist**. See [Starting NPCs](#starting-npcs).
@@ -49,7 +47,7 @@ The **[Host](index.md#host-and-referees)** chooses these when they create the ga
 
 ## Starting NPCs
 
-A new game has no Cooks, no Merchants and no potions on day one. Three NPCs cover the gap. They're **dummies**: they spend no Actions and need no materials — the Guildhall simply stocks them. They're known to everyone, so they're in every character's address book, and they leave once their job is done.
+A new game has no Cooks, no Merchants and no potions on day one. Three NPCs cover the gap. They're **dummies**: they spend no Actions and need no materials -- the Guildhall simply stocks them. They're known to everyone, so they're in every character's address book, and they leave once their job is done.
 
 ### The Cook
 

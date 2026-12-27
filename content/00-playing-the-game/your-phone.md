@@ -39,7 +39,7 @@ Each game has its own characters, coin and goods, and nothing carries over from 
 | Scan tags, locks, clues and strange items | Buy and sell in [Storefronts](../07-economy/storefronts.md), [Exchanges](../07-economy/merchants-and-trade.md#exchange) and the [Black Market](../07-economy/black-market.md) |
 | Report a death, and spin the [Wheel](../05-fate/the-wheel.md) | Work on Research, Patrons and Commissions |
 | Look at your [Ledger](../07-economy/coin-and-the-bank.md#your-ledger) | Ask for goods from your Ledger, bind scrolls and print spells |
-| Get your reminder for the next event | Say [you're coming](../02-characters/check-in-and-checkout.md#are-you-coming) |
+| Get your reminder for the next event | Say [you're coming](../02-characters/check-in-and-checkout.md#are-you-coming), and pick your scripting shift |
 
 ## Your address book
 

@@ -211,7 +211,7 @@ status: draft
 
 **Monster Creation** — the Referee rules for building creatures and NPCs, including the Referee-only Birthrights.
 
-**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. Every player gets one free, at level 1, and it arrives with 1 Staple. Some games let you level it by paying the Mule fee. Only if your game uses Vocations.
+**Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. Every player gets one free, and it arrives with 1 Staple. It's always level 1. Only if your game uses Vocations.
 
 **Mundane** — the lowest rarity.
 
@@ -268,6 +268,8 @@ status: draft
 **Scarce** — the third rarity grade.
 
 **Scarred** — a Mark you gain when you spin the Wheel and survive. Wear a visible scar.
+
+**Scripting** — playing the monsters, villains and townsfolk. Every player takes one shift per event; anyone who scripts the whole event gets 5 coins' worth.
 
 **Self** — a Delivery: you use a Cast or Touch ability on yourself. Say "Self", then the call. No packet, and it works in a fight. A Resist still fills your Resist circle.
 

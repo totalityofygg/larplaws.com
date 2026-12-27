@@ -59,11 +59,11 @@ Referees can **move coin and goods into and out of any Ledger**, as much as they
 
 ## Who's coming
 
-About a week before lockdown, the Guildhall sends every player one reminder: "Are you coming to the next event?" You can see who's said yes, and the total.
+About a week before lockdown, the Guildhall sends every player one reminder: "Are you coming to the next event?" Referees don't sign up for anything. You can see who's playing, who's scripting the whole event, and who's signed up for each [shift](scripting.md#everyone-takes-a-shift).
 
-**The Host can change the total**, because someone always forgets to answer. Whatever it says at lockdown is the number of players your treasure is based on.
+**The Host can change the number of players**, because someone always forgets to answer. Whatever it says at lockdown is what your treasure is based on. People scripting the whole event don't count toward it, since they're [paid](scripting.md#script-the-whole-event) separately, out of the Treasury.
 
-Saying yes doesn't count as playing. Referees mark who's really there at check-in, and that's what counts for levels and Meals.
+Saying yes doesn't count as being there. Referees mark who's really come at check-in, and that's what counts for levels, Meals and scripting pay.
 
 ## Treasure release
 
@@ -118,4 +118,3 @@ Only the **[Host](index.md#host-and-referees)** can change these.
 | **Commission board** | How many Treasury Commissions go up each Session, before Culture adds more |
 | **Patron board** | How many Patrons go up each Session, before Culture adds more. Referees can add Patrons at any time |
 | **Starting Favor** | Extra [Favor](../05-fate/favor.md) every Hero starts with, on top of what their tier Marks give. **Defaults to 0.** Raise it to make the game less deadly from the start. Raising it mid-game adds the difference to the Favor of every player character in the game. Lowering it only affects new characters: nobody loses Favor |
-| **Mules** | Whether they can level, and the Mule fee — see [Setting Up a Game](setting-up-a-game.md) |
