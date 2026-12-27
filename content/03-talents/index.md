@@ -16,7 +16,8 @@ status: draft
 ## Common rules
 
 - **Every Talent costs 1 Lot**, and requires its tree's Mark plus the **tier Mark** of its list: Novice, Adept or Expert. (Legend Talents, for level 10 characters, are in [Superheroes](../08-running-a-game/superheroes.md).)
-- **Certain Talents are Stackable**.  Stackable Talents can be purchased **up to 3 times.**  Buy Might[5] three times and you have three Might[5] strikes per Breather; your card reads *Might[5] ×3*.
+- **Certain Talents are Stackable**.  Stackable Talents can be purchased **up to 3 times.** (Practiced is the exception: it's up to 3 times *for each spell*.)  Buy Might[5] three times and you have three Might[5] strikes per Breather; your card reads *Might[5] ×3*.
+- **The same Talent on two trees is still one Talent.** Hardy is in Combat, Guile and Sorcery, but you can only buy it once.
 - **Strikes:** each purchase is **one strike** per [Breather](../01-the-basics/fights-and-breathers.md). See [Strikes](../01-the-basics/fights-and-breathers.md#strikes).
 - **Resists**:  each purchase is **one resist** per [Breather](../01-the-basics/fights-and-breathers.md).
 

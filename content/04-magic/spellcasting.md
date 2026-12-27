@@ -88,7 +88,7 @@ Losing your book at an event still hurts: you're without your spells until you c
 
 ## Learning spells
 
-Buy **[Mark: Sorcerer](../02-characters/marks.md)** at character creation and you get a **Spellbook** tag with **1 Novice spell of your choice** in it. Buy it later and you have to get a Spellbook yourself -- from a [Scholar](../06-vocations/scholar.md) -- and fill it.
+**[Mark: Sorcerer](../02-characters/marks.md)** gives you **1 Novice spell of your choice**, but not a Spellbook to put it in. Choose a **Novice Spellbook** as your [starting equipment](../02-characters/birthright.md#starting-equipment), or buy one from a [Scholar](../06-vocations/scholar.md).
 
 **Studied** (a [Sorcery](../03-talents/sorcery.md) Talent) adds one spell **of your choice** of its tier to your spellbook -- Novice, Adept or Expert. It's Stackable.
 
@@ -98,7 +98,7 @@ Every other spell comes from the world: bought in the Marketplace, traded, or fo
 
 - Each spell in your book can be cast **once per Breather**.
 - **A cast is spent the moment you invoke it -- even if you miss.** It's gone until your next Breather.
-- **Practiced** lets you cast a chosen spell from your spellbook **1 more time**. It stacks up to 3 times, so a spell tops out at **4 casts per Breather**: 1 for having it in your book, plus 1 for each Practiced.
+- **Practiced** lets you cast a chosen spell from your spellbook **1 more time**. Buy it whenever you have a Lot to spend, for any spell in your book. The limit is **3 for each spell**, so a spell tops out at **4 casts per Breather**: 1 for having it in your book, plus 1 for each Practiced.
 - Your spells come back after a **[Breather](../01-the-basics/fights-and-breathers.md)**.
 
 ## Magic Bolt

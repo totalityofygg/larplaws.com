@@ -56,7 +56,7 @@ Whatever your Birthright, you start with **5 coins** and **one item of your choi
 | **Fetish** | Throwing a Magic Bolt without a spellbook in your hand. You need Mark: Eldritch |
 | **Holy Symbol** | Using your Small God's gifts |
 | **Light Armor[1]** | 1 Protection. You need an Armor Talent |
-| **Novice Spellbook**, with one spell | Casting spells |
+| **Novice Spellbook** | Casting spells. You need Mark: Sorcerer |
 | **Shield** | Blocking Melee and Bolts. You need the Shield Talent |
 | **Tools** | Picking locks |
 
@@ -64,7 +64,7 @@ Whatever your Birthright, you start with **5 coins** and **one item of your choi
 
 The Referees provide these tags -- the physical props (called "phys reps") are up to you.
 
-If you decide to start with a Novice Spellbook, you can choose which spell is in it.  Casting spells from a Spellbook requires [Mark: Sorcerer](marks.md).
+A Novice Spellbook starts out empty. Your first spell comes from [Mark: Sorcerer](marks.md): when you buy it, choose 1 Novice spell to write in your book.
 
 Any other Mark can be bought for 2 Lots, whatever your Birthright. See [Marks](marks.md).
 

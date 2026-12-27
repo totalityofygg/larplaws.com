@@ -20,7 +20,7 @@ Talents that grant Resists can be used once per Breather for every time you've p
 | Elemental Bolt    | —        | —         | Cast your spells and Magic Bolt by Nature as well as Magic: "Nature 3", or "Nature" for a Bolt            |
 | Hardy             | —        | —         | +2 Grit                                                                                                   |
 | Poison Bolt       | —        | —         | Cast your spells and Magic Bolt by Blight as well as Magic: "Blight 3", or "Blight" for a Bolt            |
-| Practiced         | —        | Yes       | Choose a spell in your spellbook: cast it 1 more time per Breather. Stacks up to 3 times: 4 casts at most |
+| Practiced         | —        | 3 per spell | Choose a spell in your spellbook: cast it 1 more time per Breather. Buy it again for the same spell or a different one, up to 3 times for each spell: 4 casts at most |
 | Resist Beckon     | —        | Yes       | Resist Beckon                                                                                             |
 | Resist Blight     | —        | Yes       | Resist Blight                                                                                             |
 | Resist Corruption | —        | Yes       | Resist Corruption                                                                                         |

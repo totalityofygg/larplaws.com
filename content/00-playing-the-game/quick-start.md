@@ -34,7 +34,7 @@ Not sure? Start with one of these. If you're Mortal, you have 1 more Lot for ano
 | I want to... | Buy this Mark (2 Lots) | And this Talent (1 Lot) | Start with |
 |---|---|---|---|
 | **Fight** | Mark: Soldier | Might[2], for one harder hit | Arms |
-| **Cast spells** | Mark: Sorcerer (comes with a Spellbook and one spell) | Practiced, to cast it twice | Fetish if you're Fae, otherwise Arms |
+| **Cast spells** | Mark: Sorcerer (comes with one spell) | Practiced, to cast it twice | Novice Spellbook |
 | **Heal** | Mark: Initiate, of the Small God of Purity | Healing | Holy Symbol |
 | **Sneak and steal** | Mark: Trickster | Locks[2] if you're a Murk, otherwise Hardy | Tools if you're a Murk, otherwise Arms |
 

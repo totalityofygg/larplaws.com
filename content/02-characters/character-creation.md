@@ -21,6 +21,10 @@ You have **one main character at a time** (retire them to start a new one), whom
 6. **Collect your starting equipment**
    Choose one item, plus 5 coins -- or two items and no coins. See [Starting equipment](birthright.md#starting-equipment). Attach each tag to a prop that looks the part.
 
+## Changing your mind
+
+**Until your first event, you can change anything:** your Birthright, your vocation, your Marks and Talents, all of it. Once you check in at your first event, your choices are locked. You can still spend new Lots as you level up, but only a Referee can unlock something you've already chosen.
+
 ## Your first event
 
 In a new game's first event, everyone starts with:
