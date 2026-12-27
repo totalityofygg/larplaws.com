@@ -18,10 +18,9 @@ In a small game, one person can be both. The Host can do anything a Referee can.
 ## In this section
 
 - **[Setting Up a Game](setting-up-a-game.md)** — the decisions you make before the first event.
-- **[Monster Creation](monster-creation.md)** — every Birthright, playable and Referee-only.
 - **[Destinies](destinies.md)** — Commoner, Hero and Superhero.
 - **[Superheroes](superheroes.md)** — Mark: Legend and everything past level 10: Marks, Talents and spells.
-- **[Monsters](monsters.md)** — building monsters that stay on the damage scale.
+- **Monsters** — you build these in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall), once you've set up a game.
 - **[The Kobold Test](the-kobold-test.md)** — a quick check that characters feel right.
 - **[Scripting](scripting.md)** — playing NPCs: everyone's shift, and pay for scripting the whole event.
 - **[Item Ideas](item-ideas.md)** — magic items that aren't for sale.

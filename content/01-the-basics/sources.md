@@ -26,4 +26,6 @@ Every **Effect** has a **Source** -- the place it comes from. There are thirteen
 
 **Purity and Corruption:** Purity heals those with **Mark: Hallowed** and harms those with **Mark: Profane**. Corruption does the opposite. A priest calls "Purity 2" and doesn't need to know who they hit -- your Marks decide.
 
-**Law and Chaos:** points of Law or Chaos harm anyone, except that **Chaos heals** those with **Mark: Infernal** and **Law harms** them. Player Initiates of Law and Chaos have no damaging gifts; Infernal monsters -- demonkind -- do, and their "Chaos 3" hurts you while it heals their kin.
+**Law and Chaos:** points of Law or Chaos harm you. But Fiends have **Mark: Infernal**, and **Chaos heals** them: a Fiend's "Chaos 3" hurts you while it heals its kin.
+
+**Other creatures have surprises of their own.** What hurts you might heal them, and what hurts most things might not hurt them at all. If a hit does nothing, they'll say "**No effect**", so you know to try something else.

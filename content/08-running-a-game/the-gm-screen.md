@@ -12,7 +12,8 @@ What Referees can do that players can't. At the event, you use the **L.A.W.S. Co
 
 ## Characters and NPCs
 
-- **Build NPCs and monsters** with any Birthright and Destiny, using the same Lots table as players. See [Destinies](destinies.md).
+- **Build NPCs** with any Birthright and Destiny, using the same Lots table as players. See [Destinies](destinies.md).
+- **Build monsters** in the Guildhall. They have their own rules, which you'll see there once you've set up a game.
 - **Retire a character.** Everything in their Ledger — coin and goods — goes back to the Treasury.
 
 ## Checking a character

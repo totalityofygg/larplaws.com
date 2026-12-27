@@ -99,7 +99,7 @@ status: draft
 
 **Delivery** — how an ability reaches you: Aura, Bolt, Cast, Melee, Self, Special, Touch, Voice.
 
-**Destiny** — your power tier. Players are Heroes; Mules are Commoners; Referees can use all four.
+**Destiny** — your power tier. Players are Heroes; Mules are Commoners; Referees can use those and Superhero. See [Destinies](08-running-a-game/destinies.md).
 
 **Diagnose** — Doctor, in game: "Vocation Sense Status". Learn if someone's Alive, Dazed, Bleeding, Dead or Other; pauses their bleed count while you touch them.
 
@@ -141,10 +141,6 @@ status: draft
 
 **Gambit** — a Spy's trick on a Drop, fired when the State lands on it: Muddy the Waters (Novice), Name Names (Adept), Clean Hands (Expert).
 
-**Gift of the Fae** — a Referee-only Mark: weapon hits do nothing unless the weapon is magic.
-
-**Gift of the Moon** — a Referee-only Mark: weapon hits do nothing unless the weapon is silver or magic. Werewolves.
-
 **Glorybound** — a Superhero Mark, to be decided.
 
 **Grit** — your own toughness. 2 to start, +1 per level, plus Hardy, Mighty and Indefatigable (17 at most), plus one boost of up to +7 from a Potion of Fortitude, a Nature gift or a Poppy Tincture. Lost after Protection; healed by Purity or Vocation Heal.
@@ -175,7 +171,7 @@ status: draft
 
 **Industrious** — Mortal linking Quality: opens Industry free.
 
-**Infernal** — a Referee-only Mark for demonkind: Chaos heals you; Law harms you.
+**Infernal** — a Mark that Fiends have: Chaos heals them.
 
 **Initiate** — a Mark: choose Faith Talents from your Small God's gifts.
 
@@ -209,8 +205,6 @@ status: draft
 
 **Misinform** — Spy sabotage: each Action adds 1 to a contact's Research Difficulty.
 
-**Monster Creation** — the Referee rules for building creatures and NPCs, including the Referee-only Birthrights.
-
 **Mule** — an off-screen Mortal Commoner who gathers for you (Farmer, Hunter or Miner only) and shares your inventory. Every player gets one free, and it arrives with 1 Staple. It's always level 1.
 
 **Mundane** — the lowest rarity.
@@ -239,7 +233,7 @@ status: draft
 
 **Product** — a good made by a profession, to keep or to craft with: Arms, Armor, Steel. Only Armor Kits, Costumes, Instruments, Regalia and Satchels wear out.
 
-**Profane** — a Referee-only Mark for monsters: Corruption heals you; Purity harms you.
+**Profane** — a Mark that the Undead have: Corruption heals them; Purity harms them.
 
 **Protection** — points lost before Grit, from one source at a time: Armor, Ward, or a boost someone gives you. Repaired, never healed. 6 at most.
 

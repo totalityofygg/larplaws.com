@@ -89,7 +89,7 @@ The **Delivery** column says how each gift reaches someone. See [Delivery](../01
 | Novice | Heroic Demeanor     | Yes       | Cast     | "Law Resist Fear"          |
 | Novice | Just Heart          | Yes       | Cast     | "Law Resist Chaos"         |
 | Adept  | Constrain Prisoner  | —         | Touch    | "Law Paralyze"             |
-| Adept  | Blessed             | Yes       | Cast     | "Law Resist Curse"         |
+| Adept  | Judgment            | Yes       | Cast     | "Law 3"                    |
 | Adept  | Armor of Justice    | Yes       | Cast     | "Law Resist Might"         |
 | Expert | Come Quietly        | —         | Touch    | "Law Knockout"             |
 | Expert | Benediction         | —         | Cast     | "Law Remedy Curse"         |
@@ -104,7 +104,7 @@ The **Delivery** column says how each gift reaches someone. See [Delivery](../01
 | Novice | Terror         | Yes       | Cast     | "Chaos Fear"            |
 | Novice | Summon         | Yes       | Cast     | "Chaos Beckon"          |
 | Adept  | Shatter Bonds  | Yes       | Cast     | "Chaos Remedy Root"     |
-| Adept  | Unfetter       | Yes       | Cast     | "Chaos Remedy Paralyze" |
+| Adept  | Havoc          | Yes       | Cast     | "Chaos 3"               |
 | Adept  | Shatter Limb   | Yes       | Cast     | "Chaos Maim"            |
 | Expert | Helter Skelter | —         | Cast     | "Chaos Frenzy"          |
 | Expert | Fracture       | Yes       | Cast     | "Chaos Shatter"         |

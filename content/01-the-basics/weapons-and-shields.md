@@ -16,10 +16,10 @@ So nobody has to call out every swing, a **strip of colored tape around the midd
 | Tape      | Weapon                                                                                                     |
 | --------- | ---------------------------------------------------------------------------------------------------------- |
 | *(none)*  | Ordinary weapon -- Might                                                                                   |
-| **White** | Magic weapon: hits by Magic, has Mark: Enchanted, and hurts creatures with the Gift of the Moon or the Fae |
+| **White** | Magic weapon: hits by Magic, has Mark: Enchanted, and hurts creatures that only silver or magic can hurt |
 | **Green** | Fists (Unarmed)                                                                                            |
 | **Red**   | Claws                                                                                                      |
-| **Blue**  | Silver weapon: has Mark: Silver, and hurts creatures with the Gift of the Moon                             |
+| **Blue**  | Silver weapon: has Mark: Silver, and hurts creatures that only silver can hurt |
 
 **No tape, no Mark.** If a weapon doesn't have the right tape on it, it doesn't have the Mark. The tape is what everyone else sees, so the tape is what counts.
 

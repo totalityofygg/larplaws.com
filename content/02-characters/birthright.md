@@ -70,4 +70,4 @@ Any other Mark can be bought for 2 Lots, whatever your Birthright. See [Marks](m
 
 ## Other Birthrights
 
-The game's Referees have more Birthrights for creatures and characters you'll meet. See [Monster Creation](../08-running-a-game/monster-creation.md).
+The creatures you'll meet can be much stranger than this.

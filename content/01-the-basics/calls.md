@@ -31,7 +31,7 @@ For example, if you were to say:
 
 **Might 1 is extra silent**.  An ordinary weapon hit is 1 point of Might damage -- but in this case, you say nothing at all. That goes for arrows too. The one exception is a **[Magic Bolt](weapons-and-shields.md#bolts)**: you call "**Magic**", because a packet arrow and a packet spell look the same. Anything else is called in full: "**Might 2**", "**Might Maim**", "**Magic 3**".
 
-If you hear a number, that's the number of **points of that Source**. Whether points harm you or heal you depends on your [Marks](../02-characters/marks.md): Purity heals those with Mark: Hallowed and harms those with Mark: Profane, and Corruption does the reverse. Chaos heals those with Mark: Infernal, and Law harms them. See [Sources](sources.md).
+If you hear a number, that's the number of **points of that Source**. Whether points harm you or heal you depends on your [Marks](../02-characters/marks.md): Purity heals those with Mark: Hallowed and harms those with Mark: Profane, and Corruption does the reverse. Other Sources harm you, though some monsters are healed by one of them. See [Sources](sources.md).
 
 ## The full call
 

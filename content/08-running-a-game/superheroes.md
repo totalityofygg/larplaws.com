@@ -22,7 +22,7 @@ A Superhero keeps everything a Hero has, including Mark: Fortunate, and still sp
 | Mark | Requires | What it does |
 |---|---|---|
 | **Glorybound** | Destiny: Superhero | *To be decided*. Not for sale |
-| **Indomitable** | Destiny: Superhero | +20 Grit. Not for sale |
+| **Indomitable** | Destiny: Superhero | +20 Grit. Not for sale. |
 | **Legend** | Mark: Expert; level 10 | You may choose Legend Talents, and gain 1 [Favor](../05-fate/favor.md) -- your fourth. Your Destiny becomes Superhero |
 | **Lucky** | Destiny: Superhero | One free respin of [the Wheel](../05-fate/the-wheel.md) per event. Not for sale |
 
