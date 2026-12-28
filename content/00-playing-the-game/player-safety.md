@@ -21,6 +21,12 @@ status: draft
 
 **Never carry a real weapon while you play**, even in its sheath. Pocketknives and eating utensils are fine, as long as they stay out of the game.
 
+## Lights
+
+**Only ever shine a light at the ground, never at a person.** That goes for flashlights and for the light on your phone. A light in the eyes hurts, and it leaves people unable to see where they're walking. **The one exception is a real injury:** once someone has called "**Medical!**", light them up as much as you need to.
+
+You don't need to bring a flashlight if you have your phone. If a fight starts while you're using it, you get a [Short Count to put it away](your-phone.md#phones-in-a-fight).
+
 ## What "touch" means
 
 **Anywhere the rules say something is delivered by touch, they mean a packet.** Hold a spell packet in your hand and touch the packet to the target — never your bare hand.

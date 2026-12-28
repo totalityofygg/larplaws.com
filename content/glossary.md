@@ -167,7 +167,7 @@ status: draft
 
 **Holy Symbol** — an Artist's tag on a prop. You must be holding one to use your god's gifts.
 
-**Host** — the person who creates a game in the L.A.W.S. Guildhall, pays for it, chooses its settings and invites the players. Can also be a Referee.
+**Host** — the person who creates a game in the L.A.W.S. Guildhall, pays for it, chooses its settings and invites the players. Can also be a Referee. They don't play a character.
 
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 

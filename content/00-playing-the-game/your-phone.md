@@ -85,3 +85,5 @@ You can use your phone in a fight — to pick a lock while the battle rages, say
 - **If a weapon or packet hits you while your phone is in your hand, you drop to 0 Grit** at once (see [Going down](../01-the-basics/grit-and-protection.md#going-down)).
 
 So keep it for the quiet moments.
+
+**If you're only using it as a [light](player-safety.md#lights) when a fight starts,** you get a Short Count (a count of 10) to put it away. Until then, being hit doesn't drop you to 0 Grit: you take the hit as normal. If it's still in your hand after that, it's a phone in a fight like any other.

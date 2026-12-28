@@ -9,7 +9,7 @@ status: draft
 
 **Every player gets one main character and one free Mule.**
 
-- Your **main character** is the one you play at events. You can **retire** them whenever you like and start a new one -- but you can't have two at once: when people get to know your character and you turn up as someone else, it breaks immersion.
+- Your **main character** is the one you play at events. You can **retire** them whenever you like and start a new one (a Referee can bring an old one back) -- but you can't have two at once: when people get to know your character and you turn up as someone else, it breaks immersion.
 - A **Mule** is an off-screen character who exists only to work a vocation.
 
 ## What a Mule is
