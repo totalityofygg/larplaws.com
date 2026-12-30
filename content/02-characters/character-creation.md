@@ -23,7 +23,11 @@ You have **one main character at a time** (retire them to start a new one), whom
 
 ## Changing your mind
 
-**Until your first event, you can change anything:** your Birthright, your vocation, your Marks and Talents, all of it. Once you check in at your first event, your choices are locked. You can still spend new Lots as you level up, but only a Referee can unlock something you've already chosen.
+**Until your first event, you can change anything:** your Birthright, your vocation, your Marks and Talents, all of it.
+
+- **Save your character** in the Guildhall when you're happy with it. That tells your Host you're ready. You can open it again and change it as often as you like.
+- **Your choices lock at lockdown,** a few days before the first event you've said you're [coming to](check-in-and-checkout.md#are-you-coming). If you turn up without saying so, they lock when you check in.
+- **After that, you can add but not swap.** Spend new Lots as you level up. Only a Referee can unlock something you've already chosen.
 
 ## Your first event
 

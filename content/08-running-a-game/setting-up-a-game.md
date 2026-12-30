@@ -33,6 +33,7 @@ From these, the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall) 
 
 The **[Host](index.md#host-and-referees)** chooses these when they create the game, and can change them later.  These include:
 
+- **Lockdown:** how many days before each event the Guildhall closes to players -- 3 by default. You can move it for a single event.
 - **Dormant Ledgers:** how many missed Sessions before a character's coin is recovered by the State.
 - **Scripting fee:** the cut-price fee for coming to an event to play NPCs the whole time. See [Scripting](scripting.md).
 - **Scripting shifts:** when they are, and how many people each one needs. Every player signs up for one. See [Setting up shifts](scripting.md#setting-up-shifts).

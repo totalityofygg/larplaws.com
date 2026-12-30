@@ -28,7 +28,7 @@ Every good has a **base price**, set in [Prices](prices.md). Two things move it,
 
 ### 1. The Treasury: every price at once
 
-The **Treasury** holds all the coin that isn't in players' hands. The game puts in **100 coins per player** when they join, plus each year's top-up. The Treasury's **base** is **80%** of all the coin the game has ever put in: at base, players hold the other 20%, and prices are normal.
+The **Treasury** holds all the coin that isn't in players' hands. The game puts in **100 coins per player** when they join, plus each year's top-up. The Treasury's **base** is **80%** of all the coin that's still in the game: at base, players hold the other 20%, and prices are normal.
 
 >[!info]
 >**Treasury below base** → players are holding more coin → the Treasury **charges more and pays less**.
@@ -39,15 +39,28 @@ The **Treasury** holds all the coin that isn't in players' hands. The game puts 
 
 >*Example:* There are 30 players, so the game has put in 3,000 coins, and the base is 2,400. Players start with almost nothing, so the Treasury holds nearly all 3,000. That's 25% above base, so a new game opens with prices about 12% cheaper than normal: a 10-coin sword costs 9. Gatherers sell to the Treasury and coin flows out. Once players hold 1,400 coins, the Treasury is down to 1,600, a third below base, so it charges about **17% more** and pays about **17% less**. A sword it normally sells for 10 coins now costs 12, and it pays 5 for one instead of 6. Crafters do better selling to other players, coin flows back as people buy from the Treasury, and prices ease.
 
+**The Treasury only ever holds coin, never goods.** It isn't a shop with shelves: it trades with the world outside the game, so goods turn into coin the moment they reach it.
+
+- **Goods the Referees give out** cost it their full [Value](prices.md), even the few things it never sells. That covers plot rewards, a [Patron's gift](../06-vocations/entertainer.md#find-patron) and [treasure](../08-running-a-game/the-guildhall.md#treasure-release) at an event. If it can't afford them, the Referee can't give them.
+- **Goods that come back** pay it their full Value: whatever a Referee takes, leftover treasure, and everything a [retired](coin-and-the-bank.md#when-a-character-leaves) character owned.
+- **Merchants** buy and sell at its Buy and Sell prices, and that's the only coin that moves.
+- **ILLEGAL goods** aren't worth anything to it. It doesn't pay for them, and any that come back are destroyed.
+
+So when Referees put goods into the game, coin leaves it. When goods come back, so does the coin.
+
+>*Example:* the Treasury has 50 coins. I give a player a Meal worth 2 and some Leather worth 4. The Treasury has 44. If I take the Leather back, it has 48.
+
+>*Example:* the Treasury has 2,400 coins out of 3,000, right at base. A Referee gives out 90 coins' worth of goods. Now there are 2,910 coins in the game, the base is 2,328, and the Treasury has 2,310. That's less than 1% below base, so prices hardly move.
+
 Player count alone barely moves prices: each new player brings both their 100 coins and their Actions, so the balance stays about the same.
 
 ### 2. Cover: one good at a time
 
-The Guildhall knows what's in every Ledger and in the Treasury's warehouse. It **doesn't** know what happens to a tag once it's out in the game, so it counts the difference: **anything withdrawn at check-in that isn't deposited at checkout is counted as used up**. Some of it is really in someone's pocket, or was traded or looted, and it simply reappears when someone deposits it. Over a few Sessions that evens out.
+The Guildhall knows what's in every Ledger. It **doesn't** know what happens to a tag once it's out in the game, so it counts the difference: **anything withdrawn at check-in that isn't deposited at checkout is counted as used up**. Some of it is really in someone's pocket, or was traded or looted, and it simply reappears when someone deposits it. Over a few Sessions that evens out.
 
 What matters isn't how much of a good there is, but how long it would **last**:
 
-> **Cover = units held (Ledgers + warehouse) ÷ units used up per Session**
+> **Cover = units held (in every Ledger) ÷ units used up per Session**
 
 "Used up" is averaged over the last 3–4 Sessions, so one odd weekend doesn't swing prices.
 
@@ -74,4 +87,4 @@ If the Treasury reaches **zero**, the Treasury has nothing to pay with: it **sto
 
 ## When nobody plays a profession
 
-The economy adapts to which vocations people play. If nobody plays a Cook, the Treasury's Meal stock runs out and the price climbs every Session, which is a signal for someone to take up cooking. The Treasury itself acts as the NPC vendor, so nobody starves, they just pay a premium.
+The economy adapts to which vocations people play. If nobody plays a Cook, Meals run short and the price climbs every Session, which is a signal for someone to take up cooking. The Treasury itself acts as the NPC vendor, so nobody starves, they just pay a premium.

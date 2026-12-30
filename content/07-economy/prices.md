@@ -17,7 +17,7 @@ Every price in L.A.W.S. is built from one number: **an Action is worth about 2 c
 - Its **Sell** price (what it pays) is about **60%** of Value, rounded, minimum 1.
 - Crafters selling to other players can charge anything; most will land between the two.
 
-These are **base prices**. The Treasury moves them up and down with its stock and the coin in circulation — see [The Treasury](the-treasury.md).
+These are **base prices**. The Treasury moves them up and down with the coin in circulation and how much of each good is around — see [The Treasury](the-treasury.md).
 
 ## Raw materials
 

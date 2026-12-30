@@ -89,7 +89,7 @@ A Patron's gift should be worth about **5 coins for every Action** it costs:
 | 4 Actions | 20 | A Shield and a Healing Potion[1] |
 | 9 Actions | 45 | A suit of Light Armor[3], a sword and an Antitoxin |
 
-That makes a Patron a good bet with decent Regalia and plenty of friends -- at 75%, each Action is worth nearly 4 coins, almost twice what an Action makes elsewhere -- and a poor one without them. The gifts are goods the Referee adds to the game, so they cost the Treasury no coin.
+That makes a Patron a good bet with decent Regalia and plenty of friends -- at 75%, each Action is worth nearly 4 coins, almost twice what an Action makes elsewhere -- and a poor one without them. The Treasury [pays for the gifts](../07-economy/the-treasury.md#1-the-treasury-every-price-at-once), like everything else a Referee gives out.
 
 ## In game
 

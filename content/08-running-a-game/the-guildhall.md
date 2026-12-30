@@ -48,7 +48,7 @@ The Guildhall is free for players. They join a game with the Host's [invite link
 
 - **Build NPCs** with any Birthright and Destiny, using the same Lots table as players. See [Destinies](destinies.md).
 - **Build monsters.** They have their own rules, which you'll see on the GM Screen.
-- **Retire a character.** Everything in their Ledger — coin and goods — goes back to the Treasury.
+- **Retire a character.** Everything in their Ledger goes back to the Treasury, and the goods turn into coin.
 
 ### Items
 
@@ -111,7 +111,9 @@ Saying yes doesn't count as being there. Referees mark who's really come at chec
 
 ### Treasure release
 
-**At lockdown, the Guildhall gives you your treasure for the event:** every tag, ready to print, and how many coins to bring. It aims for about [3 coins' worth per player](setting-up-a-game.md#put-out-enough-treasure) who's [coming](#whos-coming), and leans toward goods the economy is short of.
+**At lockdown, the Guildhall gives you your treasure for the event:** every tag, ready to print, and how many coins to bring. You decide how many **coins' worth** to put out, starting from about [3 per player](setting-up-a-game.md#put-out-enough-treasure) who's [coming](#whos-coming). The Guildhall fills it with goods at their full [Value](../07-economy/prices.md), leaning toward what the economy is short of, and **whatever's left over goes out as coins**.
+
+>*Example:* you put out 50 coins' worth: 6 Meals (12), 2 Armor Kits[1] (24) and 14 coins. The Treasury has 50 fewer coins.
 
 It comes in two lists. Print each one, cut up the tags, and put them in an envelope of their own:
 
@@ -122,13 +124,14 @@ It comes in two lists. Print each one, cut up the tags, and put them in an envel
 
 **You don't know what the Reagents are.** Their tags have only a code on them, and the list just tells you how many there are. Whoever finds one learns what it is by scanning it.
 
-**Change anything before you print.** Add treasure or take it out, or change how many Reagents you hide. What you print is what gets released.
+**Change anything before you release it.** Add treasure or take it out, change how many Reagents you hide, or change how many coins' worth you're putting out. Then release it, and print the tags.
 
 **Fabled** materials can't be gathered, so these envelopes are the only way they get into the game. Fabled Reagents are hidden with the rest, and Fabled Gems and Bullion are treasure.
 
-- **Released treasure counts as out in the world** straight away: coin leaves the Treasury, and goods count toward [cover](../07-economy/the-treasury.md), so prices already reflect it.
-- **Leftover treasure comes back.** Collect whatever nobody won, and any hidden tags you can find again. After the event, enter them along with the [checkout envelopes](#checkout-envelopes): coin returns to the Treasury and goods to the warehouse.
-- **It's how you steer the economy.** Prices too high because the Treasury is low? Release less coin and more goods, so characters without a vocation can still eat: see [Put out enough treasure](setting-up-a-game.md#put-out-enough-treasure). A good running short? Put some in the chests.
+- **The Treasury pays for all of it** when you release it: the coins, and [full Value for the goods](../07-economy/the-treasury.md#1-the-treasury-every-price-at-once). If it can't afford it, put out less. ILLEGAL goods are free, because the Treasury won't touch them.
+- **Released treasure counts as out in the world** straight away: goods count toward [cover](../07-economy/the-treasury.md), so prices already reflect it.
+- **Leftover treasure comes back.** Collect whatever nobody won, and any hidden tags you can find again. After the event, enter them along with the [checkout envelopes](#checkout-envelopes): the coins return to the Treasury, and the goods turn back into coins at their Value.
+- **It's how you steer the economy.** Prices too high because the Treasury is low? Release less coin and more goods: coin in players' hands is what pushes prices up, and characters without a vocation still have to eat. See [Put out enough treasure](setting-up-a-game.md#put-out-enough-treasure). A good running short? Put some in the chests.
 
 ### Checkout envelopes
 
@@ -141,6 +144,10 @@ Players drop their tags and coin in a box at [checkout](../02-characters/check-i
 ### Ledgers
 
 Referees can **move coin and goods into and out of any Ledger**, as much as they need: plot rewards, fixing mistakes, carrying out Wills.
+
+- **Whatever you give comes out of the Treasury.** Coins come straight from it. It [pays full Value for goods](../07-economy/the-treasury.md#1-the-treasury-every-price-at-once), and you see the cost before you confirm.
+- **Whatever you take goes back.** Coins go to the Treasury, and so does the full Value of any goods, in coin. ILLEGAL goods are destroyed, and it gets nothing for them.
+- **You can't give anyone ILLEGAL goods.** Players have to find them, steal them or make them.
 
 **Every Referee action is logged.** The log records who did what, to whose Ledger, and when, and other Referees can read it. That keeps everyone accountable.
 
