@@ -11,19 +11,19 @@ Doctors patch people up. Like the other Consumers, they won't get rich -- but th
 
 ## At a glance
 
-| Action | Action Cost |
-|---|---|
-| Bandage, Splint | 1 |
-| Antitoxin, Smelling Salts | 2 |
-| Healing Salve[1-9] | 1–9 |
-| Poppy Tincture[2/3/5] (ILLEGAL) | 1 / 2 / 4 |
-| Care Package (send coin) | 1 |
+| Action                          | Action Cost |
+| ------------------------------- | ----------- |
+| Bandage, Splint                 | 1           |
+| Antitoxin, Smelling Salts       | 2           |
+| Healing Salve[1-9]              | 1–9         |
+| Poppy Tincture[2/3/5] (ILLEGAL) | 1 / 2 / 4   |
+| Care Package (send coin)        | 1           |
 
 ## In game
 
-Using Bandages, Salves, Antitoxins, etc. are **Vocation** calls ("Vocation Heal 3"), as they are  abilities that come from your profession, not a Talent. Vocation calls can't be Resisted.
+Doctors may use two skills: **Diagnose** and **Stabilize** at any point during the course of the game. Diagnose and Stabilize are both done by touch, with a packet, so **neither can be used in combat**: get your patient clear of the fight first. See [Using Touch abilities](../00-playing-the-game/player-safety.md#using-touch-abilities).
 
-Diagnose and Stabilize are both done by touch, with a packet, so **neither can be used in combat**: get your patient clear of the fight first. See [Using Touch abilities](../00-playing-the-game/player-safety.md#using-touch-abilities).
+Using Bandages, Salves, Antitoxins, etc. are **Vocation** calls ("Vocation Heal 3"), as they are  abilities that come from your profession, not a Talent. Vocation calls can't be Resisted.
 
 ### Diagnose -- "Vocation Sense Status"
 
@@ -33,21 +33,22 @@ While you keep contact, a Bleeding character's **bleed count pauses**. Break con
 
 ### Stabilize -- "Vocation Remedy Bleeding"
 
-Keep **uninterrupted contact** with a Bleeding character for a **count of 50**, then call it. Their Bleeding is Remedied: they go up to 1 Grit. No Bandage needed -- but it takes time, and you have to stay put.
+Keep **uninterrupted contact** with a Bleeding character for a [Short Count](../01/durations.md) and call "Vocation Remedy Bleeding."  The character will go to 1 Grit, but will be [Knocked Out](../01/effects.md) for a Long Count.  
 
+While you keep contact, a Bleeding character's bleed count pauses. If anyone interferes with you before you complete your Short Count, the Bleeding character carries on counting from where they stopped.
 ## Products
 
 **You don't have to be a Doctor to use a Doctor's treatments.** Doctors make them, and anyone can buy them, carry them, and use them in game. Look for them in a Doctor's Storefront, or buy them through an Exchange.
 
 Most treatments are a **Remedy**: they end the effect for good (see Remedies). A **Healing Salve** restores Grit instead, and it's the only one that comes in different strengths.
 
-| Good | From | Strengths | What it does |
-|---|---|---|---|
-| **Bandage** | Fiber | — | Remedy Bleeding: back up to 1 Grit |
-| **Splint** | Lumber, Fiber | — | Remedy Maim |
-| **Antitoxin** | Uncommon Reagent (Plant) | — | Remedy Blight |
-| **Smelling Salts** | Uncommon Reagent (Mineral) | — | Remedy Daze |
-| **Healing Salve** | Reagent (Plant) ¹, Fiber | 1–9 | Vocation Heal 1–9. The strength is the Actions it takes to make |
+| Good               | From                       | Strengths | What it does                                                    |
+| ------------------ | -------------------------- | --------- | --------------------------------------------------------------- |
+| **Bandage**        | Fiber                      | —         | Remedy Bleeding: back up to 1 Grit                              |
+| **Splint**         | Lumber, Fiber              | —         | Remedy Maim                                                     |
+| **Antitoxin**      | Uncommon Reagent (Plant)   | —         | Remedy Blight                                                   |
+| **Smelling Salts** | Uncommon Reagent (Mineral) | —         | Remedy Knocked Out                                              |
+| **Healing Salve**  | Reagent (Plant) ¹, Fiber   | 1–9       | Vocation Heal 1–9. The strength is the Actions it takes to make |
 
 ¹ **Healing[1-3]:** Mundane. **4–6:** Uncommon. **7–9:** Scarce.
 
