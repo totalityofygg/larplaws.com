@@ -54,6 +54,7 @@ The State can **fine** you for Tainted Meals found in a raid, a [Poisoned Chalic
 - **A fine attaches to your Ledger.** The State takes whatever coin is there now, and **every coin that comes in afterwards**, until the fine is paid.
 - You can't pay around it: tips, sales, Care Packages, all of it goes to the State first.
 - You could simply never let coin into your Ledger again of course. That's **going on the lam**, and it's allowed; you just can't use your coin.
+- **A Referee can cancel a fine**, or whatever's left of it. Maybe you talked your way out of it, or did the right person a favor. You don't get back what you've already paid.
 
 The Referees can see every fine on the [GM Screen](../08-running-a-game/the-guildhall.md#the-gm-screen).
 

@@ -6,20 +6,45 @@ status: draft
 ---
 # Durations
 
-**Most effects last until a [Breather](fights-and-breathers.md)**, though occasionally they last for a different duration.  If so, use a **duration word** right after the Source, e.g. "Magic Short Count Root".  
+**Most Effects last a Long Count: a count of 100.** That's the usual length, so nobody says it. If you hear "Magic Root", you're Rooted for a Long Count.
 
-**Voice** is the exception: a Trait from a [Voice](delivery.md#voice) call always lasts a **Short Count**.
+If an Effect lasts for a different time, the call has a **duration word** right after the Source: "Magic **Short Count** Root".
 
-**Until Breather** is the most common case, and therefore goes unsaid.
+| Duration | Lasts | Do you say it? | Example |
+| --- | --- | --- | --- |
+| **Instant** | It's over right away | No | Disarm, Shock, damage, healing |
+| **Short Count** | A count of 10 | Yes | "Might Short Count Paralyze" |
+| **Long Count** | A count of 100 | **Never** | "Magic Root" |
+| **Lasting** | Until you take a [Breather](fights-and-breathers.md) | Yes | "Might Lasting Maim" |
+| **Session** | Until the next [Session](../06-vocations/sessions-and-actions.md#sessions) starts | Yes | Rare. A Referee will tell you |
+| **Eternal** | Forever. It survives death, and only a Referee can remove it | No | Every [Mark](../02-characters/marks.md); a Shattered sword |
 
-| Duration word                   | Lasts                                            | Example                                 |
-| ------------------------------- | ------------------------------------------------ | --------------------------------------- |
-| **Instant**                     | Resolved immediately                             | Disarm, points of healing or damage     |
-| **Short Count**                 | A count of 10                                    | Paralyze                                |
-| **Long Count**                  | A count of 100                                   | Knockout, Sleep                         |
-| **Bleed Count**                 | A Long Count while you're Bleeding               | See below                               |
-| **Breather** <br>*(never said)* | Until you take a Breather                        | "Magic Pacify"                          |
-| **Eternal**                     | Forever; survives death; only a Referee can remove it | Every [Mark](../02-characters/marks.md) |
+- **Paralyze** and **Beckon** are always a Short Count.
+- A Trait from a [Voice](delivery.md#voice) call is always a Short Count.
+- **Lasting** is for Legends, and the things that fight them.
+
+## One count at a time
+
+**You only ever keep one count.** If a new Effect hits you while you're counting, **start your count over**. At 10, every Short Count on you ends. At 100, everything else does.
+
+*Example:* I'm Rooted, and I've counted to 60. Someone hits me with "Might Maim". I start again from 1. At 100, I'm free of both.
+
+So it's harder to shake something off while people are still throwing things at you. Get clear, or get a friend to Remedy you.
+
+- **Only a new Trait starts your count over.** Damage, Disarm, Shock and anything you Resist don't.
+- **While you're Bleeding, nothing starts your count over.** See [Bleeding](#bleeding).
+- **A Remedy ends its own Effect** and leaves your count where it is.
+- **Taking a Breather ends every Short Count, Long Count and Lasting Effect on you.**
+
+## The duration chain
+
+Some [Marks](../02-characters/marks.md#marks-vs-effects) shorten an Effect. Each one moves its Effect **one step down the chain**:
+
+> **Eternal → Session → Lasting → Long Count → Short Count → Instant**
+
+*Example:* With Mark: Strong, a Root that would last a Long Count lasts a Short Count. A Legend's "Might Lasting Root" lasts a Long Count. And "Voice, to all: Magic Short Count Root" becomes Instant, so it's over before it starts, and does nothing to you.
+
+A Mark only shortens an Effect. It never shortens another Mark.
 
 ## Counting, not clocks
 
@@ -36,9 +61,13 @@ status: draft
 
 If a card or tag has an expiration date, it stops working on that date -- whatever duration word granted it. Armor Kits, Costumes, Instruments, Meals, Regalia and Satchels have a [shelf life](../07-economy/goods.md#shelf-life).
 
-## The Bleed Count
+## Bleeding
 
-When you're **Bleeding**, you count silently to 100. If nobody aids you before you reach 100, you die -- see [Favor](../05-fate/favor.md). A Doctor's touch pauses the count; the Curse of Death's Door cuts it to 50.
+Bleeding lasts a Long Count, but it ends badly. **When you start Bleeding, start your count over.** If nobody aids you before you reach 100, you die -- see [Favor](../05-fate/favor.md). Nothing else starts this count over.
+
+If someone gets you back up, carry on with the same count for anything else that's still on you.
+
+A Doctor's touch pauses the count. The Curse of Death's Door makes it 50.
 
 ## Curses
 

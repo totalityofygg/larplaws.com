@@ -18,6 +18,7 @@ A Breather is **a count of 100 without moving or doing anything combat-related**
 
 After a Breather:
 
+- Every Effect on you **ends**, unless it lasts a [Session](durations.md) or longer. Curses stay.
 - Your **strikes** and **spells** come back.
 - Your **Armor** is repaired, up to 3 Protection -- or higher with an [Armor Kit](grit-and-protection.md#armor-kits).
 - Your **Ward** is restored.

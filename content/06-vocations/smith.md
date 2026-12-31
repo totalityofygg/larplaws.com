@@ -8,7 +8,7 @@ status: draft
 
 Smiths make weapons, shields and Heavy Armor. A Smith can keep what they make, sell it from their [Storefront](../07-economy/storefronts.md), or sell it to one person through an [Exchange](../07-economy/merchants-and-trade.md#exchange).
 
-**Smiths make permanent things.** Lasting Marks on gear come from Smiths; an Alchemist's washes only last until your next Breather.
+**Smiths make permanent things.** Permanent Marks on gear come from Smiths; an Alchemist's washes only last until your next Breather.
 
 ## At a glance
 

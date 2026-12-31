@@ -40,13 +40,13 @@ A full call adds a little extra information:
 
 A **[Delivery](delivery.md)** is how an effect reaches you (a weapon, a packet, someone's voice, etc.).  Sometimes a Delivery needs to be narrowed down with a **Qualifier** ("Voice to all", for example). 
 
-A **[Duration](durations.md)** is the amount of time a Trait is applied to your character until it "wears off"
+A **[Duration](durations.md)** is the amount of time a Trait is applied to your character until it "wears off". Most last a **Long Count** (a count of 100), which is never said
 
 For example, if you were to say:
 - "**Voice, to Hallowed: Purity 2**" -- everyone who hears this and has Mark: Hallowed is healed 2.
 - "**Voice, to all: Harmony Short Count Pacify**" -- everyone who hears this is Pacified for a count of 10. A Trait from a Voice call always lasts a Short Count.
-- "**Magic Root**" --  You can't move from where you're standing until you take a [Breather](fights-and-breathers.md).
-- "**Chaos Fear**" --  You must flee until whatever created the fear is no longer in sight.  The effect ends when you take a [Breather](fights-and-breathers.md).
+- "**Magic Root**" --  You can't move from where you're standing for a [Long Count](durations.md): a count of 100.
+- "**Chaos Fear**" --  You must flee until whatever created the fear is no longer in sight, and you can't go back until you've counted to 100.
 
 Most calls stay two words. The extra parts only appear when they're needed.
 

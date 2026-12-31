@@ -63,14 +63,14 @@ If you're helpless on the ground, someone can finish you off by touching their w
 
 ## The Effects you'll hear most
 
-They last until you take a **Breather**, unless this says otherwise.
+**Count to 100 in your head, and they're over.** If something else hits you while you're counting, start again from 1.
 
 | Call | What happens to you |
 |---|---|
 | **Daze** | Ordinary hits only: you can't use Talents with your weapon |
 | **Disarm** | Drop what's in one hand. You can pick it straight back up |
-| **Fear** | Run until you can't see whoever scared you |
-| **Knockout** | Fall down, out cold, for a count of 100 |
+| **Fear** | Run until you can't see whoever scared you, and stay away until your count is up |
+| **Knockout** | Fall down, out cold |
 | **Maim** | You can't use the limb that was hit |
 | **Pacify** | You can't attack or defend, but you can run |
 | **Root** | You can't move your feet |
@@ -78,7 +78,7 @@ They last until you take a **Breather**, unless this says otherwise.
 | **Silence** | You can't speak or cast spells |
 | **Slow** | You can only walk |
 
-If you hear "**Short Count**" in the call, it only lasts for a count of 10. The full list is in [Effects](../01-the-basics/effects.md).
+If you hear "**Short Count**" in the call, count to 10 instead. The full list is in [Effects](../01-the-basics/effects.md).
 
 ## Take a Breather
 
@@ -86,7 +86,7 @@ If you hear "**Short Count**" in the call, it only lasts for a count of 10. The 
 
 - Your strikes, spells and Resists are ready again.
 - Your armor is repaired, up to 3 points.
-- Most Effects on you end.
+- Effects on you end.
 - You can pick up the packets you threw.
 
 **It doesn't bring back lost Grit.** For that you need healing.

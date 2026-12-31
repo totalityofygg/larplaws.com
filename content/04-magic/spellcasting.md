@@ -111,4 +111,4 @@ Because Bolt isn't a spell, the [casting rules](#casting-a-spell) don't apply to
 
 ## Silence
 
-**Silence** stops you casting spells. Mark: Talkative cuts it to a Short Count.
+**Silence** stops you casting spells. It lasts a Long Count; Mark: Talkative cuts it to a Short Count.

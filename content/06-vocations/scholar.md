@@ -110,6 +110,11 @@ Want to know something else, like how to kill the thing in the old mine, or who 
 3. Spend as many **Actions** on it as you like, over as many Sessions as it takes. Progress carries over from one Session to the next.
 4. When your Actions reach the Difficulty, the answer is revealed, and stays on your character for good.
 
+- **You can have 3 questions at once**, waiting for the Referees or under way.
+- **You can see the Difficulty** and how far along you are. If it goes up, a [Spy](spy.md#misinform) got in your way, but you won't know who.
+- **You can drop a question** to make room for another. You lose any Actions you've put into it.
+- **You can't undo it.** Once you've spent an Action on Research, it's spent.
+
 *Example:* I research how to kill the big bad. The Referees know it has a weakness; they set a Difficulty of 15 and write it down. Over the next few Sessions I spend 15 Actions, and the answer appears.
 
 Research is a Scholar's alone: it's one of the things only Consumers can do.

@@ -101,6 +101,10 @@ You can put a QR code on anything in the game and decide what people learn when 
 
 **Research Projects** arrive from Scholars. Reject them, or set a Difficulty and write the answer; the Guildhall reveals it when the Scholar's Actions reach the Difficulty.
 
+- **Setting the Difficulty:** a Scholar has as many Actions a Session as their level, up to 9. A Difficulty of 15 takes a level 5 Scholar about three Sessions, if they do nothing else.
+- **You can change the answer or the Difficulty** while they're still working on it. If you lower it to what they've already spent, they get the answer right away.
+- **If a Spy has made it harder,** you can see who. The Scholar can't.
+
 ### Who's coming
 
 About a week before lockdown, the Guildhall sends every player one reminder: "Are you coming to the next event?" Referees don't sign up for anything. You can see who's playing, who's scripting the whole event, and who's signed up for each [shift](scripting.md#everyone-takes-a-shift).

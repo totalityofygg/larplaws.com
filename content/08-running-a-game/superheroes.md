@@ -34,6 +34,8 @@ A Superhero keeps everything a Hero has, including Mark: Fortunate, and still sp
 
 Each costs **1 Lot**, and requires its tree's Mark plus Mark: Legend. None are Stackable.
 
+**Legend Effects can be [Lasting](../01-the-basics/durations.md)**: they go on until you take a Breather, instead of a Long Count. The call says so: "Might Lasting Maim", "Magic Lasting Daze". A Mark that shortens the Effect brings it back down to a Long Count.
+
 | Talent | Tree | What it does |
 |---|---|---|
 | Cataclysm *(proposed)* | [Sorcery](../03-talents/sorcery.md) | Once per event: Magic 10 |

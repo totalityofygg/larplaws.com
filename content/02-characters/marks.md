@@ -30,16 +30,16 @@ These are the basic Marks in the system, though the Referee can (and should!) ad
 | --------------- | ------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Adaptable**   | Birthright: Mortal                    | —               | +1 Lot at level 1 only. Mortals only                                                                                                                                                          |
 | **Adept**       | Mark: Novice; level 4 or higher       | —               | You may choose Adept Talents, provided you've opened the tree, and gain 1 Favor                                                                                                               |
-| **Berserker**   | —                                     | Mark: Peaceful  | Pacify lasts for a Short Count                                                                                                                                                                |
+| **Berserker**   | —                                     | Mark: Peaceful  | Shortens Pacify by one step                                                                                                                                                                |
 | **Broken**      | Mark: Scarred                         | —               | Gained from [the Wheel](../05-fate/the-wheel.md#the-slices), on one limb (left or right arm or leg). A Broken arm can't hold anything; a Broken leg leaves you permanently Slow. Not for sale |
-| **Dogged**      | —                                     | —               | Repel lasts for a Short Count                                                                                                                                                                 |
+| **Dogged**      | —                                     | —               | Shortens Repel by one step                                                                                                                                                                 |
 | **Eldritch**    | —                                     | —               | Magic Bolt: unlimited Magic 1, called "Magic". You need a spellbook in hand or a [Fetish](../06-vocations/artist.md#fine-goods) worn                                                          |
 | **Enchanted**   | —                                     | —               | Magical. Sense Enchanted finds you. Not for sale: it comes from magic weapons and other items, and from Referees                                                                                   |
 | **Expert**      | Mark: Adept; level 7 or higher        | —               | You may choose Expert Talents, and gain 1 Favor                                                                                                                                               |
-| **Focused**     | —                                     | —               | Daze lasts for a Short Count                                                                                                                                                                  |
+| **Focused**     | —                                     | —               | Shortens Daze by one step                                                                                                                                                                  |
 | **Fortunate**   | —                                     | —               | The [Wheel](../05-fate/the-wheel.md#tilting-the-wheel) is kinder to you: Lucky Break +10, Cursed −5, Broken −5                                                                                |
 | **Hallowed**    | Birthright: Mortal, Fae, Daemon, Murk | —               | You possess a soul. Purity heals you; Corruption harms you                                                                                                                                    |
-| **Hard-headed** | —                                     | —               | Knockout lasts for a Short Count                                                                                                                                                              |
+| **Hard-headed** | —                                     | —               | Shortens Knockout by one step                                                                                                                                                              |
 | **Industrious** | —                                     | —               | Choose a Vocation                                                                                                                                                                             |
 | **Initiate**    | —                                     | —               | You may choose Talents under the Faith tree. Choose your Small God when you take it                                                                                                           |
 | **Literate**    | —                                     | —               | You are able to read and write. Free with Mark: Sorcerer, and for every Scholar                                                                                                               |
@@ -47,16 +47,17 @@ These are the basic Marks in the system, though the Referee can (and should!) ad
 | **Mechanical**  | —                                     | —               | Gain the Talent Locks[1]                                                                                                                                                                      |
 | **Meditative**  | —                                     | —               | Your Breather is shortened to a count of 50 instead of a Long Count                                                                                                                           |
 | **Novice**      | Destiny: Hero                         | —               | You may choose Novice Talents, and gain 1 Favor                                                                                                                                               |
-| **Peaceful**    | —                                     | Mark: Berserker | Frenzy lasts for a Short Count                                                                                                                                                                |
+| **Peaceful**    | —                                     | Mark: Berserker | Shortens Frenzy by one step                                                                                                                                                                |
 | **Scarred**     | —                                     | —               | You've spun the Wheel and survived. Wear a visible scar or mark. Not for sale: you gain it from [the Wheel](../05-fate/the-wheel.md#scarred)                                                  |
 | **Soldier**     | —                                     | —               | You may choose Talents under the Combat tree                                                                                                                                                  |
 | **Sorcerer**    | —                                     | —               | You may choose Talents under the Sorcery tree. When you take it, write 1 Novice spell of your choice into your spellbook. You also gain Mark: Literate                                        |
-| **Stonebones**  | —                                     | —               | Maim lasts for a Short Count                                                                                                                                                                  |
-| **Strong**      | —                                     | —               | Root lasts for a Short Count. You can move a Rooted character at a walk on your own, and an Incapacitated one at a run                                                                        |
-| **Talkative**   | —                                     | —               | Silence lasts for a Short Count                                                                                                                                                               |
+| **Stonebones**  | —                                     | —               | Shortens Maim by one step                                                                                                                                                                  |
+| **Strong**      | —                                     | —               | Shortens Root by one step. You can move a Rooted character at a walk on your own, and an Incapacitated one at a run                                                                        |
+| **Swift**       | —                                     | —               | Shortens Slow by one step                                                                                                                                                                  |
+| **Talkative**   | —                                     | —               | Shortens Silence by one step                                                                                                                                                               |
 | **Trickster**   | —                                     | —               | You may choose Talents under the Guile tree                                                                                                                                                   |
-| **Twitchy**     | —                                     | —               | Sleep lasts for a Short Count                                                                                                                                                                 |
-| **Unafraid**    | —                                     | —               | Fear lasts for a Short Count                                                                                                                                                                  |
+| **Twitchy**     | —                                     | —               | Shortens Sleep by one step                                                                                                                                                                 |
+| **Unafraid**    | —                                     | —               | Shortens Fear by one step                                                                                                                                                                  |
 
 The Marks of a **level 10** character -- Legend, and what comes with it -- are in [Superheroes](../08-running-a-game/superheroes.md).
 
@@ -82,13 +83,17 @@ See [The Black Market](../07-economy/black-market.md#illegal-goods) for more inf
 
 **Effects** grant **Traits**:  The Root Effect gives you the Trait: Rooted, the Daze Effect gives you the Trait: Dazed. 
 
-Marks won't stop a Trait, but they can shorten its duration.  Depending on your Marks, if you're hit with an Effect, you will only have the Trait for a **Short Count** (a count of 10)  instead of until you take a **Breather**
+Marks can shorten how long a Trait lasts. Each of the ones below moves its Trait **one step down the [duration chain](../01-the-basics/durations.md#the-duration-chain)**:
 
-**When your Short Count ends**, say the Mark's name out loud.  If you had the Mark: Strong and you received the Trait: Rooted, you would count to 10, call **"Strong!"**, and walk away. It tells everyone around you why you're free.
+- A **Long Count** (nearly everything) becomes a **Short Count**: 10 instead of 100.
+- A **Short Count** (anything by Voice, say) becomes **Instant**. It's over before it starts.
+- **Lasting**, which only Legends can do, becomes a **Long Count**.
 
-Not every Effect has a Mark against it. **Disarm** and **Shock** are over in an instant, **Beckon** lasts only as long as the caster crooks a finger at you, and some Traits - **Slowed** and **Bleeding** - have no shortcut.
+**When a Mark frees you early**, say its name out loud. If you have Mark: Strong and you're Rooted, count to 10, call **"Strong!"**, and walk away. If it was only a Short Count, call "Strong!" right away. It tells everyone around you why you're free.
 
-| The Trait       | Lasts only a Short Count with ... |
+Not every Effect has a Mark against it. **Disarm** and **Shock** are over in an instant, and **Beckoned**, **Bleeding** and **Paralyzed** have no shortcut.
+
+| The Trait       | Is one step shorter with ...      |
 | --------------- | --------------------------------- |
 | Dazed ...       | **Mark: Focused**                 |
 | Afraid ...      | **Mark: Unafraid**                |
@@ -99,4 +104,5 @@ Not every Effect has a Mark against it. **Disarm** and **Shock** are over in an 
 | Repelled ...    | **Mark: Dogged**                  |
 | Rooted ...      | **Mark: Strong**                  |
 | Silenced ...    | **Mark: Talkative**               |
+| Slowed ...      | **Mark: Swift**                   |
 | Asleep ...      | **Mark: Twitchy**                 |

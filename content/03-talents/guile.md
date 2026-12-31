@@ -37,7 +37,7 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | Locks[3]       | Locks[2]    | —         | Scanning a lock shows you the first 3 numbers                                                                                |
 | Marksman[3]    | Marksman[2] | Yes       | Strike (Bolt): Might 3                                                                                                      |
 | Mighty         | Hardy       | —         | +2 Grit                                                                                                                      |
-| Pressure Point | Unarmed[1]  | Yes       | Strike (unarmed): "Might Paralyze" (Paralyzed lasts only a Short Count)                                                      |
+| Pressure Point | Unarmed[1]  | Yes       | Strike (unarmed): "Might Short Count Paralyze"                                                      |
 | Second Wind    | —           | —         | Remedy Daze                                                                                                                  |
 | Turning Palm   | —           | —         | When a Might Bolt lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather |
 | Unarmed[2]     | Unarmed[1]  | —         | Longer unarmed weapons                                                                                                       |

@@ -55,8 +55,8 @@ Spies get screens nobody else has. Page through your address book, and for each 
 | ---------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | **Profession**   | Their profession (or their cover, if they're a Spy)                                                  | —                                                      |
 | **Transactions** | That they traded with someone, and who.  Will show a **?** if that person isn't in your address book | **Inspect** the Exchange: 1 Action                     |
-| **Storefront**   | Everything they've put up for sale, and everything they've bought on the open market                 | —                                                      |
-| **Research**     | Whether they've opened a Research Project                                                            | 1 Action to see the **question**, but never the answer |
+| **Storefront**   | Everything they've put up for sale, and everything they've bought and sold on the open market        | —                                                      |
+| **Research**     | Whether they have a Research Project under way, or have finished one                                 | 1 Action to see the **question**, but never the answer |
 
 And, separately:
 
@@ -65,6 +65,10 @@ And, separately:
 A careful Spy buys the legal half of a poison, the Reagent (Animal), through an Exchange rather than a Storefront, where any Spy could see it. The ILLEGAL half can only come hand to hand or from the Black Market.
 
 *Example:* I'm a Spy. At an event I scan Alice's sheet. Later, I open Alice in my address book and see **six transactions between Alice and ?**. I pick one and Inspect it: Alice has been buying a lot of Rabbit Foot from someone I don't know. That's perfectly legal, but it's also half of a poison.
+
+You only pay once to Inspect something. After that, you can look at it again for free.
+
+If one of your contacts is a Spy wearing a [Fence](../07-economy/black-market.md#wearing-a-fence), whatever they do as the Fence doesn't show up under their name.
 
 Inspecting shows **what** was traded, not who the unknown party was. To learn that, you'll need them in your address book too.
 
@@ -96,7 +100,7 @@ Spies can work against people quietly. Every sabotage tells its victim that *som
 
 ### Misinform
 
-Spend Actions on a contact's Research Project: **each Action adds 1 to its Difficulty**. The Researcher gets a note, picked at random:
+Spend Actions on a contact's Research Project: **each Action adds 1 to its Difficulty**. It has to be under way: you can't add to one that's finished. The Researcher gets a note, picked at random:
 
 - *"Your contact has suddenly disappeared."*
 - *"The book you needed seems to have been stolen."*
@@ -106,7 +110,7 @@ Spend Actions on a contact's Research Project: **each Action adds 1 to its Diffi
 
 Make one of a contact's **open Exchanges lapse**: everything in it goes back to where it came from. It costs **4 Actions**.
 
-The people in the Exchange see: *"Unseen hands have held up your deal."*
+The people in the Exchange see: *"Unseen hands have held up your deal."* They never find out whose.
 
 ### Still to develop
 

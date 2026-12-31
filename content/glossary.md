@@ -37,7 +37,7 @@ status: draft
 
 **Bank** — where your Ledger meets the game: it hands out your withdrawals (requested goods — up to 5 Consumables, or more with a Satchel, plus any Meals — and up to 5 coins) at check-in, and what you turn in at checkout goes back into your Ledger. Its vault holds the physical coins.
 
-**Beckon** — an Effect: move toward whoever called it, for as long as they crook a finger at you.
+**Beckon** — an Effect: move toward whoever called it. Always lasts a Short Count.
 
 **Bind** — move a whole scroll's spell into your character between games, in the Guildhall. Erases the scroll; then print the spell into your spellbook.
 
@@ -45,13 +45,11 @@ status: draft
 
 **Black Market** — the Guildhall's anonymous trading page, open to everyone, where legal and ILLEGAL goods change hands through Fences in Drops.
 
-**Bleed Count** — while Bleeding, a count of 100; reach it without aid and you die.
-
 **Bleeding** — at 0 Grit: down and dying. Count to 100; without aid, you die.
 
 **Bolt** — an ordinary hit thrown as a packet. A **Might Bolt** (an arrow) is silent Might 1; a **Magic Bolt** is called "Magic". Shields block both.
 
-**Breather** — a count of 100 without fighting. It brings back your strikes, spells, Resists and Protection, and ends most Effects. An Effect lasts until your next Breather unless its call says otherwise.
+**Breather** — a count of 100 without fighting. It brings back your strikes, spells, Resists and Protection, and ends the Effects on you. A Lasting Effect goes on until you take one.
 
 **Bribe** — 1–4 levels a Spy adds to a Drop on their Fence, each paid with 1 Action or 1 Jewelry. Each time the State lands on it, it bounces off and loses a level.
 
@@ -106,6 +104,8 @@ status: draft
 **Doomed** — a Curse: on the Wheel, Comatose and Reincarnated count as Dead, so one spin in four kills you.
 
 **Drop** — a deal on the Black Market: a Seller retains a Fence for 5 coin, takes anonymous bids and picks one. Lands at lockdown, unless the State catches it.
+
+**Duration** — how long an Effect lasts: Instant, Short Count, Long Count, Lasting, Session or Eternal. Some Marks move an Effect one step down that chain. See [Durations](01-the-basics/durations.md).
 
 **Effect** — what a call does to you: Maim, Daze, Root and so on. Most give you a Trait. See [Effects](01-the-basics/effects.md).
 
@@ -187,6 +187,8 @@ status: draft
 
 **Knockout** — an Effect: you fall down Incapacitated for a Long Count, insensate to the world. Someone can move you at a slow walk, or at a run with Mark: Strong.
 
+**Lasting** — a duration: until you take a Breather. Only Legends, and the things that fight them, have Lasting Effects. The call says it: "Might Lasting Maim".
+
 **Ledger** — your character's personal inventory in the Guildhall: all your coin and goods. Safe from theft.
 
 **Legend** — the last tier, at level 10. Buying Mark: Legend makes a Hero a [Superhero](08-running-a-game/superheroes.md).
@@ -197,7 +199,7 @@ status: draft
 
 **Locks[1-4]** — how many numbers of a lock's combination you see when you scan it. Locks[4] opens anything.
 
-**Long Count** — a duration: a count of 100 (about a minute). Knockout and Sleep last a Long Count.
+**Long Count** — a duration: a count of 100 (about a minute). Nearly every Effect lasts a Long Count, so it's never said. If a new Effect hits you, start your count over.
 
 **Lots** — what you spend to build your character: 3 at every level, and 1 extra at level 1 for Mortals. A Mark costs 2, and a Talent costs 1. See [Lots](02-characters/levels-and-lots.md#lots).
 
@@ -233,7 +235,7 @@ status: draft
 
 **Packet** — a prop you throw for a Bolt or a Cast, or hold against someone for a Touch.
 
-**Paralyze** — an Effect: you fall down, conscious but unable to move or speak. Paralyzed always lasts only a Short Count.
+**Paralyze** — an Effect: you fall down, conscious but unable to move or speak. Always lasts a Short Count.
 
 **Patron** — a wealthy NPC on the Patron board, with a cost in Actions. Win one with Find Patron (chance from your Regalia, +1% per real player in your address book, up to +25%), and they give you goods worth about 5 coins per Action.
 
@@ -293,15 +295,15 @@ status: draft
 
 **Sense Illegal** — a gift of the Small God of Law, whose initiates include every lawman: anyone carrying something Illegal must answer. Only a Spy's Poker Face can lie to it, as often as they like.
 
-**Session** — from one game's start to the next game's start. Vocations and the economy count in Sessions; everything else counts in **events**.
+**Session** — from one game's start to the next game's start. Vocations and the economy count in Sessions; everything else counts in **events**. It's also a duration, for the rare Effect that lasts until the next Session starts.
 
 **Shift** — the part of an event you spend scripting. Every player takes one.
 
-**Short Count** — a duration: a count of 10.
+**Short Count** — a duration: a count of 10. The call always says it: "Magic Short Count Root".
 
 **Skeleton Key** — an ILLEGAL Consumable made by a Smith: shows you the combination of any lock. Works 1, 2 or 3 times, then it's worthless.
 
-**Sleep** — an Effect: you fall asleep for a Long Count, until you take damage or you're shaken awake.
+**Sleep** — an Effect: you fall asleep for a Long Count, or until you take damage or you're shaken awake.
 
 **Small God** — one of the gods beneath the Authority (8 to start: Purity, Corruption, Law, Chaos, War, Harmony, Nature, Artifice). Corruption and Chaos are illegal to worship.
 
@@ -333,9 +335,11 @@ status: draft
 
 **Strike** — a Talent called on a weapon hit. Each purchase is one strike per Breather, up to 3.
 
-**Strong** — a Mark: Root on you lasts only a Short Count, and you can move Rooted or fallen characters on your own. Free for Daemons.
+**Strong** — a Mark: it shortens Root by one step, usually to a count of 10, and you can move Rooted or fallen characters on your own. Free for Daemons.
 
 **Superhero** — the Destiny a Hero gains on buying Mark: Legend. Grants Mark: Indomitable, Lucky and Glorybound. Also used by Referees. See [Superheroes](08-running-a-game/superheroes.md).
+
+**Swift** — a Mark: it shortens Slow by one step, usually to a count of 10.
 
 **Tainted Meal** — a Meal a Cook makes from nothing (Sum'bits). Nobody can tell; it's eaten first between games, and has a 25% chance of costing the eater 2 Actions. ILLEGAL: seized in Storefront raids, and its Cook fined.
 
@@ -351,13 +355,13 @@ status: draft
 
 **Touch** — a Delivery: a packet held against the target, never your hand. Can't be used in combat; if the target steps back or pulls away, it fails but isn't spent.
 
-**Trait** — something temporary that an Effect puts on you, such as Maimed or Rooted. Most end at a Breather.
+**Trait** — something temporary that an Effect puts on you, such as Maimed or Rooted. Most last a Long Count.
 
 **Treasury** — the economy outside the game: 100 coins × players. Merchants buy from it at 10% off, and sell to it; how full it is sets every price.
 
 **Trickster** — a Mark: choose Guile Talents.
 
-**Unafraid** — a Mark: Fear on you lasts only a Short Count.
+**Unafraid** — a Mark: it shortens Fear by one step, usually to a count of 10.
 
 **Uncommon** — the second rarity grade.
 

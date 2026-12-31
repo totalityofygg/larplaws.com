@@ -26,4 +26,4 @@ The L.A.W.S. rules have eight basic concepts.
 | **Senses**                               | [Touch](../00-playing-the-game/player-safety.md#what-touch-means) a person or object and discover whether it has a specific Trait or Mark.    |
 | **Resists**                              | Prevent Traits from being applied to you or another character.                                                                                |
 | **[Talents](../03-talents/index.md)**    | The things your character can *do* -- what other games might call *skills*.                                                                   |
-| **Traits**                               | Temporary things applied to your character. Hit with a Maim, you gain the Trait **Maimed** until you take a Breather, or your limb is healed. |
+| **Traits**                               | Temporary things applied to your character. Hit with a Maim, you gain the Trait **Maimed** for a count of 100, or until someone Remedies it. |

@@ -40,7 +40,7 @@ A starter list. Each game can add its own.
 | Scare             | Magic Fear                  |                                         |
 | Spark             | Magic 2                     |                                         |
 | Aura of Lightning | Aura: Magic Shock           |                                         |
-| Summon            | Magic Beckon                | Pull someone out of a shield wall       |
+| Summon            | Magic Short Count Beckon    | Pull someone out of a shield wall       |
 | Wrench            | Magic Disarm                |                                         |
 
 ## Adept
@@ -79,7 +79,7 @@ A starter list. Each game can add its own.
 | Circle of Fire         | Voice, to all: Magic 2               |                                                 |
 | Circle of Warding      | Voice, to allies: Magic Protection 1 |                                                 |
 | Circle of Protection   | Voice, to allies: Magic Protection 2 |                                                 |
-| Hold Person            | Magic Paralyze                       | Always a Short Count                            |
+| Hold Person            | Magic Short Count Paralyze           |                                                 |
 | Iron Hide              | Touch: Magic Protection 3            | On yourself or an ally                          |
 | Circle of Entanglement | Voice, to all: Magic Short Count Root            |                                                 |
 | Circle of Freedom      | Voice, to allies: Magic Remedy Root  |                                                 |

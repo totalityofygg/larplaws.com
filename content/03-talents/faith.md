@@ -88,7 +88,7 @@ The **Delivery** column says how each gift reaches someone. See [Delivery](../01
 | Novice | Mire                | Yes       | Cast     | "Law Root"                 |
 | Novice | Heroic Demeanor     | Yes       | Cast     | "Law Resist Fear"          |
 | Novice | Just Heart          | Yes       | Cast     | "Law Resist Chaos"         |
-| Adept  | Constrain Prisoner  | —         | Touch    | "Law Paralyze"             |
+| Adept  | Constrain Prisoner  | —         | Touch    | "Law Short Count Paralyze" |
 | Adept  | Judgment            | Yes       | Cast     | "Law 3"                    |
 | Adept  | Armor of Justice    | Yes       | Cast     | "Law Resist Might"         |
 | Expert | Come Quietly        | —         | Touch    | "Law Knockout"             |
@@ -102,7 +102,7 @@ The **Delivery** column says how each gift reaches someone. See [Delivery](../01
 | Novice | Anarchy        | Yes       | Cast     | "Chaos Resist Law"      |
 | Novice | Madness        | Yes       | Cast     | "Chaos Daze"            |
 | Novice | Terror         | Yes       | Cast     | "Chaos Fear"            |
-| Novice | Summon         | Yes       | Cast     | "Chaos Beckon"          |
+| Novice | Summon         | Yes       | Cast     | "Chaos Short Count Beckon" |
 | Adept  | Shatter Bonds  | Yes       | Cast     | "Chaos Remedy Root"     |
 | Adept  | Havoc          | Yes       | Cast     | "Chaos 3"               |
 | Adept  | Shatter Limb   | Yes       | Cast     | "Chaos Maim"            |
@@ -149,7 +149,7 @@ The **Delivery** column says how each gift reaches someone. See [Delivery](../01
 | Novice | Barkskin                 | Yes       | Touch    | "Nature Grit 2"                                      |
 | Novice | Grasping Roots           | Yes       | Cast     | "Nature Root"                                        |
 | Novice | Old Ways                 | Yes       | Cast     | "Nature Resist Artifice"                             |
-| Novice | Call of the Wild         | Yes       | Cast     | "Nature Beckon"                                      |
+| Novice | Call of the Wild         | Yes       | Cast     | "Nature Short Count Beckon"                          |
 | Adept  | Bramble                  | Yes       | Cast     | "Nature Slow"                                        |
 | Adept  | Gale                     | Yes       | Cast     | "Nature Repel"                                       |
 | Adept  | Oakskin                  | Yes       | Touch    | "Nature Grit 3"                                      |
