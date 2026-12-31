@@ -31,11 +31,15 @@ Touch a character and call it. They tell you what's afflicting them: **Alive**, 
 
 While you keep contact, a Bleeding character's **bleed count pauses**. Break contact and they carry on counting from where they stopped.
 
+You can't Diagnose and move a player at the same time.
+
 ### Stabilize -- "Vocation Remedy Bleeding"
 
-Keep **uninterrupted contact** with a Bleeding character for a [Short Count](../01/durations.md) and call "Vocation Remedy Bleeding."  The character will go to 1 Grit, but will be [Knocked Out](../01/effects.md) for a Long Count.  
+Keep **uninterrupted contact** with a Bleeding character for a [Short Count](../01/durations.md) and call "Vocation Remedy Bleeding."  The character will go to 1 Grit.  At the end of your Short Count, call "Vocation [Knocked Out](../01/effects.md)" -- the Bleeding character is safe, but will need some time to recover (unless you have **Smelling Salts**, of course).
 
 While you keep contact, a Bleeding character's bleed count pauses. If anyone interferes with you before you complete your Short Count, the Bleeding character carries on counting from where they stopped.
+
+You can't Stabilize and move a player at the same time.
 ## Products
 
 **You don't have to be a Doctor to use a Doctor's treatments.** Doctors make them, and anyone can buy them, carry them, and use them in game. Look for them in a Doctor's Storefront, or buy them through an Exchange.
