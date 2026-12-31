@@ -27,13 +27,14 @@ Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each ne
 
 | Tag | What it's for | Made by |
 |---|---|---|
-| **Arcane Lock** and **Arcane Key** | A container that only its Key opens, in the Ledger | Scholar |
+| **Arcane Lock** and **Arcane Key** | Lock goods or coin in a box that only its Key opens, in the Ledger | Scholar |
 | **Armor Kit[1-3]** | During a Breather, repairs Heavy Armor up to 4 / 5 / 6 Protection. Lasts 4 events. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) | Smith |
 | **Arms** | Any weapon that isn't a club, knife or staff — swords, axes, bows. Combat Talents need it | Smith |
 | **Fetish** | Worn: Magic Bolt without a spellbook in hand | Artist |
 | **Heavy Armor[4-6]** | Chain, Half Plate, Full Plate. Needs Combat's Armor Talents | Smith |
 | **Holy Symbol** | Needed to use your Small God's gifts | Artist |
 | **Light Armor[1-3]** | Hides, Leather, Hardened Leather. Needs an Armor Talent | Outfitter |
+| **Locked Box** | Shut with an Arcane Lock. Nobody can tell what's inside | Anyone with a Lock |
 | **Magic Shield** | A Shield, plus Resist Magic once per Breather. Can't be Shattered | Smith |
 | **Magic Weapon** | Arms with Mark: Enchanted, hitting by Magic (white tape) | Smith |
 | **Shield** | Blocks Melee and Bolts. Needs the Shield Talent | Smith |
@@ -41,6 +42,7 @@ Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each ne
 | **Spellbook** (Novice, Adept, Expert) | A mage's book. Holds spells of its tier and below | Scholar |
 | **Steel Shield** | A Shield, plus Resist Magic once per Breather | Smith |
 | **Tools** | Needed to pick locks | Artist |
+| **Work of art** | Its tag has its own name, like *Portrait of Osric, by Maerwen* | Artist |
 
 ## Consumables
 

@@ -76,5 +76,5 @@ A bank run doesn't stop the economy: trade and purchases all run on Ledgers. Onl
 ## When a character leaves
 
 - **Dormant Ledgers.** If a character misses a set number of Sessions (the Referee sets how many) **the State** recovers their coin and returns it to the Treasury.
-- **Retired characters.** A Referee can retire a character: everything in their Ledger goes back to the Treasury, and the goods [turn into coin](the-treasury.md#1-the-treasury-every-price-at-once).
-- **Wills.** A Scholar can write a character's **Will** (1 Action). If that character dies for good or doesn't come back, the Referee carries it out, handing their coin and goods to whoever the Will names before anything returns to the Treasury. **A Will can only name people in that character's address book.**
+- **Retired characters.** You can retire your own character, or a Referee can do it. Everything in their Ledger goes back to the Treasury, and the goods [turn into coin](the-treasury.md#1-the-treasury-every-price-at-once).
+- **Wills.** A Scholar can write a character's **Will** (1 Action). If that character dies for good or doesn't come back, the Referee carries it out, handing their coin and goods to whoever the Will names before anything returns to the Treasury. **A Will can only name people in that character's address book**, and ILLEGAL goods and Locked Boxes can't be left to anyone. See [Create Will](../06-vocations/scholar.md#create-will).

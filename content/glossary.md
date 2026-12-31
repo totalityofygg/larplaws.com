@@ -19,6 +19,8 @@ status: draft
 
 **Anointed** — what a follower of a Small God is called: an *Anointed of Purity*, for example. It takes Mark: Initiate. See [Faith](03-talents/faith.md).
 
+**Arcane Lock** — made by a Scholar, with its Key: shuts goods or coin away in a Locked Box. Only used in the Ledger. See [Arcane Lock and Key](06-vocations/scholar.md#arcane-lock-and-key).
+
 **Archer** — a Combat and Guile Talent: use a bow and throw Might Bolts at will (silent Might 1). Mark: Martial alone can't shoot. Marksman[2/3/5] build on it.
 
 **Armor** — worn protection; its number is how much Protection it gives. You need an Armor Talent to wear it, and a tag. See [Armor](01-the-basics/grit-and-protection.md#armor).
@@ -69,7 +71,7 @@ status: draft
 
 **Combat** — the Talents of fighters: armor, shields and strikes. Opened by Mark: Soldier. See [Combat](03-talents/combat.md).
 
-**Commission** — an Artist's big work of art: many Actions and materials; the Treasury pays Value plus 25%.
+**Commission** — an Artist's big work of art: 10, 20 or 30 Actions and a mix of materials; the Treasury pays Value plus 25%, and it raises Culture for good. Players can ask for one too: they get a signed piece to keep.
 
 **Commoner** — a Destiny: townsfolk, and every Mule. No Favor, and a plain Wheel.
 
@@ -196,6 +198,8 @@ status: draft
 **Literate** — a Mark: you can read and write, so you can read notices and cast from scrolls. Free with Mark: Sorcerer, and for Scholars.
 
 **Lockdown** — the days before each event when the Guildhall is closed to players, the Referees get their treasure for the event, and Drops, raids and lapses are worked out.
+
+**Locked Box** — goods or coin shut away with an Arcane Lock. Whoever has both the box and its Key can open it, in the Ledger. See [Arcane Lock and Key](06-vocations/scholar.md#arcane-lock-and-key).
 
 **Locks[1-4]** — how many numbers of a lock's combination you see when you scan it. Locks[4] opens anything.
 

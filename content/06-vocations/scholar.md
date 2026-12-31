@@ -35,8 +35,8 @@ Scholars make the things of learning -- and they're the only ones who can **find
 | **Vellum**                            | Hide, Reagent (Mineral)                                | Product    | Scrolls and Spellbooks         |
 | **Spellbook** (Novice, Adept, Expert) | Vellum, Ink                                            | Product    | A mage's book of spells        |
 | **Scroll** (Novice, Adept, Expert)    | Vellum, Ink ¹ — plus a scroll of that spell to copy from | Consumable | One cast of one spell          |
-| **Arcane Lock**                       | Vellum, Ink                                            | Product    | Seals a container -- see below |
-| **Arcane Key**                        | Vellum, Ink                                            | Product    | Opens one Arcane Lock          |
+| **Arcane Lock**                       | Vellum, Ink                                            | Product    | Locks things in a box -- see below |
+| **Arcane Key**                        | Vellum, Ink -- plus a Key for that Lock to copy from   | Product    | Opens one Arcane Lock          |
 
 ¹ **Better scrolls need a rarer Reagent too**, of any kind. **Adept:** add an Uncommon Reagent. **Expert:** add a Scarce Reagent.
 
@@ -47,9 +47,20 @@ Scholars make the things of learning -- and they're the only ones who can **find
 > [!note] Proposed
 > Action costs and materials are a first guess.
 
-An **Arcane Lock** is a tag you attach to a container -- a chest, a box, a satchel. It has no dials and can't be picked: **only its Arcane Key opens it**. Each Lock is made with its Key; extra Keys for the same Lock cost 1 Action each.
+An **Arcane Lock** shuts goods or coin away in a **Locked Box**. It has no dials and can't be picked: **only its Arcane Key opens it**. Anyone can use one -- they just need a Scholar to make it.
 
-**An Arcane Lock is only ever opened in the [Ledger](../07-economy/coin-and-the-bank.md), never in game.** Whoever holds the Key opens it there, between games; in play, the container stays shut, whoever is carrying it.
+**It's only ever locked and opened in the [Ledger](../07-economy/coin-and-the-bank.md), between games.** In play, the box stays shut, whoever is carrying it.
+
+1. **Lock it.** Choose what goes inside. It all leaves your Ledger, and you get a Locked Box in its place. ILLEGAL goods can go in too.
+2. **Carry it.** A Locked Box is one tag, whatever is in it. Tie it to a chest, a box or a satchel. Nobody can tell what's inside, not even by scanning it.
+3. **Open it.** Whoever has **both the box and its Key** in their Ledger can open it. Everything inside is theirs.
+
+- **The first time you lock it, it gets a mark** -- four letters and numbers, like K7QX -- and you get the Key with the same mark. A Key only opens the box with its mark.
+- **You can use a Lock again and again.** It keeps its mark, so every Key ever made for it still works. Think about that before you buy a used one.
+- **For an extra Key,** a Scholar needs one to copy **in their Ledger**. It isn't used up.
+- **A Locked Box only changes hands in person.** It can't go in a Storefront, an Exchange, a Drop or a Will. A Key can go anywhere.
+- **Things still wear out in there.** A Meal doesn't stay fresh any longer for being locked up.
+- **If every Key is lost, the box stays shut.** The Treasury can't open it either.
 
 ## ILLEGAL
 
@@ -65,7 +76,16 @@ It takes an **[ILLEGAL material](../07-economy/raw-materials.md#illegal-material
 
 ## Create Will
 
-**1 Action.** Write a character's [Will](../07-economy/coin-and-the-bank.md#when-a-character-leaves). A Will can only name people in that character's address book. It's a simple way for a Scholar to earn a little coin: charge what you like.
+**1 Action.** Write a character's [Will](../07-economy/coin-and-the-bank.md#when-a-character-leaves). It can be yours, or belong to anyone in your address book. It's a simple way for a Scholar to earn a little coin: charge what you like.
+
+1. **The Scholar draws up the Will**, and it's ready to fill in.
+2. **Its owner fills it in** in the Guildhall: gifts for certain people, if they like, then one person who gets whatever's left. The Scholar never sees what it says.
+3. **They seal it.** After that it can't be changed. To change their mind, they need a new Will, and the old one counts until the new one is sealed.
+
+- A Will can only name people in **its owner's address book**.
+- Gifts are handed out **in order**. If there isn't enough to go around, the first ones come first. If someone has gone, their share goes to whoever gets the rest.
+- **ILLEGAL goods can't be left to anyone.** They're destroyed.
+- **[Magic items](../08-running-a-game/the-guildhall.md#items) aren't in your Ledger**, so they can't go in a Will.
 
 ## Research
 

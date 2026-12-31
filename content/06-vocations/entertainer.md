@@ -22,7 +22,7 @@ Entertainers have two things they can do.
 
 ## Performance
 
-Each Session, an Entertainer can **perform with Regalia or an Instrument, and wear a Costume as well**. They come from your Ledger, and an [Artist](artist.md#fine-goods) makes them. Choose before you spend your Actions:
+Each Session, an Entertainer can **perform with Regalia or an Instrument, and wear a Costume as well**. They come from your Ledger, and an [Artist](artist.md#fine-goods) makes them. Choose before you spend your Actions: once you've collected a tip or tried for a Patron, you're set until next Session.
 
 | Good | What it does |
 |---|---|
@@ -48,20 +48,20 @@ Spend Actions on tips: **each Action earns 2 coins, plus the game's [Culture tie
 
 ### The tip pot
 
-A crowd only has so much to give. **Each Session, the tip pot holds 1 coin for every player who came to the event**, and every Entertainer's tips come out of it. Tips are paid at the end of the Session, once everyone's Actions are in:
+A crowd only has so much to give. **Each Session, the tip pot holds 1 coin for every player who came to the event**, and every Entertainer's tips come out of it. Tips are paid at the end of the Session, at lockdown, once everyone's Actions are in. An Instrument only counts if it's still in your Ledger then:
 
 - **If the pot covers everyone,** you all get your full tips. Whatever's left stays in the Treasury.
-- **If it doesn't,** the whole pot is split according to how many Actions each of you spent on tips. Culture and Instruments don't change your share, so a crowded town is a good time to try for a Patron instead.
+- **If it doesn't,** the whole pot is split according to how many Actions each of you spent on tips. Culture and Instruments don't change your share, so a crowded town is a good time to try for a Patron instead. Nobody gets more than their full tips: anything over that goes to the others.
 
 *Example:* 30 players came, so the pot holds 30 coins. Two Entertainers spend 6 and 4 Actions on tips, at 4 coins an Action. That would be 40 coins, more than the pot. They split the 30 instead: **18** for the first and **12** for the second.
 
 ## Find Patron
 
-Each Session, the Treasury posts a **Patron board**, like the Commission board. Patrons are wealthy NPCs, chosen at random; the higher the Culture, the more of them there are, and Referees can add more at any time.
+Each Session, the Treasury posts a **Patron board**, like the Commission board. Patrons are wealthy NPCs, chosen at random. **3 go up each Session, plus 1 for each [Culture tier](artist.md#culture)**, unless your Host has changed it, and Referees can add more at any time. The board never asks for more Actions than the best Entertainer in the game has.
 
 **Each Patron has a cost in Actions** -- at least 1 -- and **a gift**: goods (never coin) for the Entertainer who wins them over. The bigger the Patron, the more Actions it takes and the better the gift. You can only try for a Patron whose cost you can pay.
 
-**Once per Session**, pick a Patron from the board, spend its Actions, and roll. First come, first served. Your chance depends on the **Regalia** you're performing with:
+**Once per Session**, pick a Patron from the board, spend its Actions, and roll. First come, first served: once someone wins a Patron, they're taken for the Session. If you don't win them, somebody else still can. Your chance depends on the **Regalia** you're performing with:
 
 | Regalia | Chance |
 |---|---|
@@ -75,7 +75,7 @@ Each Session, the Treasury posts a **Patron board**, like the Commission board. 
 
 *Example:* performing with Uncommon Regalia, with 18 players in my address book, my chance is 50% + 18% = **68%**.
 
-Win, and the gift is yours -- **25% more** if you're wearing a Costume (the Referee adds the extra goods). Lose, and the Actions are spent anyway.
+Win, and the gift is yours -- plus **25% more**, in extra goods, if you're wearing a Costume. Lose, and the Actions are spent anyway.
 
 **Patrons come back.** They cycle through the game and may show up on the board again. If you've won a particular Patron before, you get **+10%** on your chance with them, each time you've had them.
 
@@ -89,7 +89,7 @@ A Patron's gift should be worth about **5 coins for every Action** it costs:
 | 4 Actions | 20 | A Shield and a Healing Potion[1] |
 | 9 Actions | 45 | A suit of Light Armor[3], a sword and an Antitoxin |
 
-That makes a Patron a good bet with decent Regalia and plenty of friends -- at 75%, each Action is worth nearly 4 coins, almost twice what an Action makes elsewhere -- and a poor one without them. The Treasury [pays for the gifts](../07-economy/the-treasury.md#1-the-treasury-every-price-at-once), like everything else a Referee gives out.
+That makes a Patron a good bet with decent Regalia and plenty of friends -- at 75%, each Action is worth nearly 4 coins, almost twice what an Action makes elsewhere -- and a poor one without them. The Treasury [pays for the gifts](../07-economy/the-treasury.md#1-the-treasury-every-price-at-once), like everything else a Referee gives out. If it can't afford one, you can't try for that Patron yet.
 
 ## In game
 
@@ -111,14 +111,14 @@ Why charm a Patron when you can inherit from them? Instead of rolling to win a P
 
 - **Only Novice and Adept Patrons** (a cost of 6 or less). Expert Patrons have food tasters.
 - **A dead Patron is gone from the game for good.** They never come back to the board, and anyone who'd won them before loses their repeat bonus with them.
-- The Referees are always told.
+- The Referees are always told. Nobody else is, unless you're discovered.
 
 Then roll:
 
 | Chance | What happens |
 |---|---|
 | 50% | **The Patron dies, and you get away with it.** You receive their whole gift |
-| 20% | **The Patron dies, and you get away with some of it.** You receive their gift, less 25% |
+| 20% | **The Patron dies, and you get away with some of it.** You receive their gift, less 25%, or as near to that as the goods allow |
 | 15% | **The Patron lives.** Nothing happens; the Actions and the material are spent |
 | 10% | **The Patron lives, and denounces you.** You're [fined](../07-economy/coin-and-the-bank.md#fines) the worth of their gift |
 | 5% | **The Patron dies, and you're discovered.** The State seizes the gift, fines you **twice** its worth, and until the fine is paid, anyone who scans your card sees **WANTED: Poisoner** |

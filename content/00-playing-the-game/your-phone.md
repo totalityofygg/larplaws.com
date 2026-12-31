@@ -73,7 +73,7 @@ Some finds are **real items** with a QR code — a necklace, a dagger, an idol. 
 
 **See a QR code on something in the game? Scan it.** It might be on a tapestry, a gravestone or a letter, and you may only find it when you search. The app tells you what you notice.
 
-**What you learn depends on who you are.** Everyone sees the basics. Your vocation, Marks or Talents might show you more, so it's worth calling a friend over to look.
+**What you learn depends on who you are.** Everyone sees the basics. Your vocation, Birthright, Marks, Talents or Small God might show you more, so it's worth calling a friend over to look. **Your phone doesn't keep a list of what you've found.** If it matters, write it down, or go back and look again.
 
 *Example:* a tapestry hangs in the great hall. I scan it: *"A wizard puts a band of goblins to flight."* A Scholar scans it and sees that, plus: *"The wizard is clearly Vorrun the Pale, a century before he was said to be born."*
 

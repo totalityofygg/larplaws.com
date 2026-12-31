@@ -39,7 +39,7 @@ Products other professions need to make things.
 
 | Good | Made by | From | Used by |
 |---|---|---|---|
-| Arcane Lock (with its Key), Arcane Key | Scholar | Vellum, Ink *(proposed)* | Anyone — seals a container, opened only in the Ledger. See [Scholar](../06-vocations/scholar.md#arcane-lock-and-key) |
+| Arcane Lock (with its Key), Arcane Key | Scholar | Vellum, Ink *(proposed)* | Anyone — locks goods or coin in a box, opened only in the Ledger. See [Scholar](../06-vocations/scholar.md#arcane-lock-and-key) |
 | Armor Kit[1-3] | Smith | Ore, Hide | Anyone, during a Breather — repairs Heavy Armor up to 4 / 5 / 6 Protection. See [Armor Kits](../01-the-basics/grit-and-protection.md#armor-kits) |
 | Arms | Smith | Steel, Lumber | Anyone with Mark: Martial |
 | Costumes | Artist | Fine Cloth, Uncommon Gem | Entertainer — Patron gifts 25% bigger |
@@ -58,6 +58,7 @@ Products other professions need to make things.
 | Spellbook (Novice, Adept, Expert) | Scholar | Vellum, Ink | Mages |
 | Steel Shield | Smith | Steel, Lumber, Reinforced Leather | Combat — Resist Magic once per Breather |
 | Tools | Artist | Ore, Lumber | Guile — needed to pick locks |
+| Work of art, such as *Portrait of Osric, by Maerwen* | Artist | [A mix of materials](../06-vocations/artist.md#what-they-ask-for) | Anyone — to own, show off or sell. See [Player Commissions](../06-vocations/artist.md#player-commissions) |
 
 ## Consumables
 

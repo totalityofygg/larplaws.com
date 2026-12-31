@@ -22,7 +22,7 @@ The Artist is also the profession that **buys from everyone**: a single Commissi
 | Costumes                            | 3                                |
 | Instruments                         | 3                                |
 | Regalia (any grade)                 | 3                                |
-| Commission: Novice / Adept / Expert | about 10 / 20 / 30, carried over |
+| Commission: Novice / Adept / Expert | 10 / 20 / 30, carried over      |
 | Poisoner's Ring (ILLEGAL)           | 3                                |
 | Care Package (send coin)            | 1                                |
 
@@ -68,22 +68,47 @@ It takes an **[ILLEGAL material](../07-economy/raw-materials.md#illegal-material
 A **Commission** is a work of art -- a portrait, a statue, a tapestry. It takes a lot of Actions and a mix of materials, and it pays **better than the materials and Actions are worth**.
 
 - **Carry over.** Like Research, progress on a Commission carries over from one Session to the next until it's done.
-- **Bigger at higher tiers.** Novice Commissions take about **10 Actions**, Adept **20**, Expert **30**. You can only take a Commission of your tier or lower.
-- **Delivered, not kept.** A finished Commission goes to its patron and leaves the game -- the materials and the work are gone.
+- **Bigger at higher tiers.** A Novice Commission takes **10 Actions**, Adept **20**, Expert **30**. You can only take a Commission of your tier or lower: your tier Mark decides.
+- **Materials come last.** You can start work before you have them, but you need them all in your Ledger to deliver it. A better grade always works.
+- **One at a time.** Finish it or give it up before you take another. If you give it up, the work you've put in is lost, and so is the Commission.
+- **The materials are used up** when you deliver it.
+
+### What they ask for
+
+These are the materials for a Novice Commission, worth 20 coins. **Double them for Adept, and triple them for Expert.**
+
+| Work | Materials |
+|---|---|
+| Altarpiece | Scarce Bullion, Lumber, Dye, Cloth |
+| Carved Door | Scarce Gem, Steel, 3 Lumber |
+| Illuminated Book | Vellum, Ink, Dye, Leather, Mundane Bullion |
+| Mask | Fine Leather, Dye, Cloth, Hide |
+| Mosaic | Uncommon Gem, Uncommon Bullion, Dye, 3 Ore |
+| Mural | 3 Dye, Ink, Mundane Reagent (Mineral), Mundane Reagent (Plant) |
+| Portrait | Fine Cloth, Dye, Lumber, Ink |
+| Statue | Uncommon Gem, Uncommon Bullion, 2 Steel, Ore |
+| Tapestry | Fine Cloth, Dye, Cloth, Fiber |
 
 ### Treasury Commissions
 
-Each Session, the Treasury posts a **Commission board**: NPC patrons wanting a portrait, a temple wanting a statue, etc. Each Commission lists its tier, its materials and its Actions.
+Each Session, the Treasury posts a **Commission board**: a widow wanting a portrait, a temple wanting a statue, etc. Each Commission lists its tier, its materials, its Actions and what it pays. First come, first served.
 
 - When it's done, the Treasury pays its **Value** (materials + 2 coins per Action) **plus 25%**.
-- The premium follows the Treasury, like prices: **less when the Treasury is low, more when it's flush**.
-- The board is limited. How many go up depends on the game's **Culture** (below); when the board is empty, wait for next Session or find a player who wants something made.
+- The premium follows the Treasury, like prices: **less when the Treasury is low, more when it's flush**. What it pays is set when it goes up, and doesn't change after that.
+- The board is limited: **2 go up each Session, plus 1 for each [Culture](#culture) tier**, unless your Host has changed it. When it's empty, wait for next Session or find a player who wants something made. Anything nobody takes comes down when the Session ends.
+- The board never asks for more than the best Artist in the game can do.
+- **Delivered, not kept.** The finished work goes to whoever asked for it and leaves the game.
 
-*Example:* a Novice portrait needs Fine Cloth, Dye, Lumber and Ink (20 coins of materials) and 10 Actions (20 coins). Its Value is 40; the Treasury pays about **50**.
+*Example:* a Novice Portrait needs Fine Cloth, Dye, Lumber and Ink (20 coins of materials) and 10 Actions (20 coins). Its Value is 40; the Treasury pays about **50**.
 
 ### Player Commissions
 
-Anyone can commission an Artist directly, through an [Exchange](../07-economy/merchants-and-trade.md#exchange) work order. There's no premium -- just whatever price the two of them agree.
+Anyone can ask an Artist for a work of art, and you can make one of your own whenever you like. Choose what to make, its tier and **what it's of**. It takes the same Actions and materials as one for the Treasury, and it counts as your one Commission at a time.
+
+- **You sign it.** When it's finished, it goes in your Ledger under its own name: *Portrait of Osric, by Maerwen*.
+- **Agree a price, then hand it over through an [Exchange](../07-economy/merchants-and-trade.md#exchange).** That way neither of you has to trust the other. The buyer can bring the materials, too: get those first.
+- **It's a real thing.** It has a tag, it never wears out, and it can be sold on, left in a Will, or stolen off a wall. If you can, bring a real picture or carving to go with it.
+- **It's worth whatever someone will pay.** The Treasury won't buy it, and it doesn't raise Culture.
 
 ## Culture
 
@@ -110,6 +135,8 @@ Culture comes in **tiers**. Each step needs more Culture than the last:
 
 The higher the Culture, the more Commissions go up on the board, the more Patrons appear, and the more Entertainers earn from tips. See [Entertainer](entertainer.md).
 
+**Artists, Entertainers and Merchants always know the game's Culture.**
+
 ## Titles
 
 Unlike other professions, an Artist earns a **title** they can use in game. It's cosmetic, but it's real: it shows on your character in the app, and NPCs treat a Maestro differently from a Novizio. Your title follows your level:
@@ -119,7 +146,7 @@ Unlike other professions, an Artist earns a **title** they can use in game. It's
 | 1–3 | **Novizio** |
 | 4–6 | **Artigiano** |
 | 7–8 | **Maestro** |
-| 9 | **Gran Maestro** |
+| 9 and up | **Gran Maestro** |
 
 > [!info] Art in the Game
 > - Bring a real painting or carving to hang in the tavern, and the Referee may reward it.

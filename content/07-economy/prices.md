@@ -32,7 +32,7 @@ Staples have no grades. For precious materials (Gems, Bullion, Reagents), higher
 | Precious, Fabled | can't be gathered | 25 | — | 15 |
 | ILLEGAL precious, Mundane / Uncommon / Scarce / Fabled | 2 / 3 / 4 / found only | 4 / 7 / 12 / 27 | — | — |
 
-The Treasury never sells Fabled materials: they only come from finding them.
+The Treasury never sells Fabled materials: they only come from finding them. It doesn't sell spare Arcane Keys either.
 
 ## Products made for crafting
 
@@ -57,7 +57,7 @@ Inputs are Mundane unless the table says otherwise.
 | Good | Made by | From | Actions | Value | Treasury Buy | Treasury Sell |
 |---|---|---|---|---|---|---|
 | Antitoxin | Doctor | Uncommon Reagent (Plant) | 2 | 9 | 9 | 5 |
-| Arcane Key, extra *(proposed)* | Scholar | Vellum, Ink | 1 | 12 | 12 | 7 |
+| Arcane Key, extra *(proposed)* | Scholar | Vellum, Ink | 1 | 12 | — | 7 |
 | Arcane Lock, with its Key *(proposed)* | Scholar | Vellum, Ink | 2 | 14 | 14 | 8 |
 | Armor Kit[1] | Smith | Ore, Hide | 4 | 12 | 12 | 7 |
 | Armor Kit[2] | Smith | Ore, Hide | 5 | 14 | 14 | 8 |

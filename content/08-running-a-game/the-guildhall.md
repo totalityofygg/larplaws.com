@@ -83,13 +83,23 @@ The Guildhall records who identified each one, and who scanned it last. Here are
 |---|---|
 | **Ravenous** | You eat **two** Meals [between games](../02-characters/check-in-and-checkout.md#going-hungry) instead of one. Have only one in your Ledger and you still go Hungry |
 
+### Culture
+
+The Culture tab shows the game's [Culture](../06-vocations/artist.md#culture), both boards, and everyone who's tried for a Patron, **poisoners included**.
+
+- **The Guildhall fills the boards** when a Session starts, so you don't have to do anything.
+- **Add a Patron of your own** whenever you like: a name, who they are, what they cost in Actions, and their gift. Leave the name or the gift empty and the Guildhall makes one up. They go straight on the board, and they may come back in later Sessions.
+- **Remove a Patron** who's left town or died in the story. They won't be back.
+
 ### Clues and notices
 
 You can put a QR code on anything in the game and decide what people learn when they scan it. You make them on the GM Screen and print them out.
 
 1. **Write what everyone sees.**
 2. **Add extra lines for certain characters**, if you like. Choose who gets each one: a vocation, a Mark, a Talent, a Birthright, or the followers of a Small God. They see the basics *plus* every extra line that fits them.
-3. **Print the code** and attach it to the prop.
+3. **Print the code** and attach it to the prop. You can still change what it says afterward: the code stays the same.
+
+The GM Screen shows which of your players would see each extra line, so you don't write one that nobody can find. It also shows who's scanned each clue. Players are never told that somebody else might see more.
 
 *Example:* a code on a tapestry.
 
@@ -158,6 +168,7 @@ Referees can **move coin and goods into and out of any Ledger**, as much as they
 - **Whatever you give comes out of the Treasury.** Coins come straight from it. It [pays full Value for goods](../07-economy/the-treasury.md#1-the-treasury-every-price-at-once), and you see the cost before you confirm.
 - **Whatever you take goes back.** Coins go to the Treasury, and so does the full Value of any goods, in coin. ILLEGAL goods are destroyed, and it gets nothing for them.
 - **You can't give anyone ILLEGAL goods.** Players have to find them, steal them or make them.
+- **You can see inside [Locked Boxes](../06-vocations/scholar.md#arcane-lock-and-key)**, from the Ledger of whoever has one. Players can't, even if they're holding the Key.
 
 **Every Referee action is logged.** The log records who did what, to whose Ledger, and when, and other Referees can read it. That keeps everyone accountable.
 
@@ -165,7 +176,7 @@ Referees can **move coin and goods into and out of any Ledger**, as much as they
 
 ### Wills
 
-When a character dies for good or stops coming, the Referee carries out their **Will**, if they have one — see [When a character leaves](../07-economy/coin-and-the-bank.md#when-a-character-leaves).
+When a character dies for good or stops coming, the Referee carries out their **Will**, if they have one. Open it from their Ledger: you'll see who gets what before you confirm, and the character is retired when you do. You can't retire someone with a Will by accident. See [When a character leaves](../07-economy/coin-and-the-bank.md#when-a-character-leaves).
 
 ### The State
 
@@ -179,8 +190,8 @@ Only the **[Host](index.md#host-and-referees)** can change these. There are more
 | Setting | What it does |
 |---|---|
 | **Dormant Ledgers** | After this many missed Sessions, a character's coin is recovered by **the State** and returned to the Treasury |
-| **Commission board** | How many Treasury Commissions go up each Session, before Culture adds more |
-| **Patron board** | How many Patrons go up each Session, before Culture adds more. Referees can add Patrons at any time |
+| **Commission board** | How many Treasury Commissions go up each Session -- 2 by default, plus 1 for each tier of [Culture](../06-vocations/artist.md#culture) |
+| **Patron board** | How many Patrons go up each Session -- 3 by default, plus 1 for each tier of Culture. Referees can add Patrons at any time |
 | **Starting Favor** | Extra [Favor](../05-fate/favor.md) every Hero starts with, on top of what their tier Marks give. **Defaults to 0.** Raise it to make the game less deadly from the start. Raising it mid-game adds the difference to the Favor of every player character in the game. Lowering it only affects new characters: nobody loses Favor |
 
 ## At the event

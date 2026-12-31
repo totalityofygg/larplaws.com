@@ -38,7 +38,7 @@ The **[Host](index.md#host-and-referees)** chooses these when they create the ga
 - **Scripting fee:** the cut-price fee for coming to an event to play NPCs the whole time. See [Scripting](scripting.md).
 - **Scripting shifts:** when they are, and how many people each one needs. Every player signs up for one. See [Setting up shifts](scripting.md#setting-up-shifts).
 - **Starting Favor:** extra Favor every Hero starts with -- 0 by default. Raise it for a less deadly game. See [The GM Screen](the-guildhall.md#settings).
-- **How many Patrons and Commissions** go up each Session, before Culture adds more.
+- **How many Patrons and Commissions** go up each Session, before Culture adds more: 3 Patrons and 2 Commissions by default.
 - **Flavor names:** goods work under their generic names (*Reagent (Animal)*), or rename them for your setting (*Rabbit Foot — Reagent (A)*), including the ILLEGAL ones (*Nightshade — ILLEGAL Reagent (P)*). Your Fabled Bullion might be orichalcum or unobtanium.
 - **Starting NPCs:** every new game opens with three NPCs to get the economy off the ground: a **Cook**, a **Merchant** and an **Alchemist**. See [Starting NPCs](#starting-npcs).
 - **Known to everyone:** mark any NPC to appear in **every character's address book** by default. Everyone in town knows the Mayor — or the town's Merchant, so Exchanges work from the first Session.
