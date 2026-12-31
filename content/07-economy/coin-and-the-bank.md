@@ -45,7 +45,7 @@ The Bank moves things between your Ledger and the game itself.
 
 ## Care Packages
 
-Players can pass coin to each other as much as they like, with no Merchant needed. **Every profession** can send a **Care Package** for **1 Action** to send any amount of coin from your Ledger to someone in your address book. Coin only; goods go through a [Storefront](storefronts.md), an [Exchange](merchants-and-trade.md#exchange) or the [Black Market](black-market.md).
+Players can pass coin to each other as much as they like, with no Merchant needed. **Anyone**, whatever their profession and even without one, can send a **Care Package** for **1 Action** to send any amount of coin from your Ledger to someone in your address book. It arrives straight away. Coin only; goods go through a [Storefront](storefronts.md), an [Exchange](merchants-and-trade.md#exchange) or the [Black Market](black-market.md).
 
 ## Fines
 

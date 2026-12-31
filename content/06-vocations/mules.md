@@ -29,7 +29,7 @@ Everything else needs a character who's actually there. Mules can supply a craft
 
 ## Standing orders
 
-Set a Mule to **do the same thing every Session until you tell it to stop**. A Farmer Mule could gather a Foodstuff every Session, ready for you to use, sell or trade. One Foodstuff makes at least 2 Meals, so any Cook will be glad to see you.
+Your Mule **does the same thing every Session until you tell it to stop**. To begin with, that's gathering the Staple it arrived with. A Farmer Mule could gather a Foodstuff every Session, ready for you to use, sell or trade. One Foodstuff makes at least 2 Meals, so any Cook will be glad to see you.
 
 ## What it's good for
 

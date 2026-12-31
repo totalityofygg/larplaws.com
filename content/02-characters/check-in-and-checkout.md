@@ -58,7 +58,7 @@ What to put in:
 
 **Every time you play, your character needs one Meal before you play again.** Only events you *play* count: if you miss a few, you don't get any hungrier.
 
-After an event you've played, the Guildhall takes one Meal from your Ledger as soon as there's one to take: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). You have until check-in at the next event you play. If there's still no Meal by then, you start that event **Hungry**, and it gets worse each time you play without eating:
+After an event you've played, the Guildhall takes one Meal from your Ledger as soon as there's one to take: the oldest first, but a Tainted Meal always before an untainted one (see [Cook](../06-vocations/cook.md#sumbits)). A Meal on its last event gets eaten before it rots, and the Meals you turn in at checkout count. You have until check-in at the next event you play. If there's still no Meal by then, you start that event **Hungry**, and it gets worse each time you play without eating:
 
 | Times you've played without eating since | You start the event | Effect |
 |---|---|---|

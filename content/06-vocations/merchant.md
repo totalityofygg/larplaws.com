@@ -55,3 +55,8 @@ So a Merchant can buy from the Treasury and resell to players, or buy from playe
 ## Contracts
 
 A Merchant can post a **contract**: "Wanted: 10 Ore, 2 coins each." Players fill it, and the Merchant pays them. It's how a Merchant gets goods to resell, or gets something made without knowing who'll make it.
+
+- **It costs 1 Action to post.** It stays up until it's filled or the Merchant takes it down.
+- **Anyone can fill it**, all at once or a few at a time. The goods go straight to the Merchant's Ledger, and the coin comes straight out of it.
+- **If the Merchant can't pay, nobody can fill it** until they can.
+- **No ILLEGAL goods.**

@@ -55,12 +55,16 @@ Whatever a Fence buys lands in its Spy's Ledger. A Fence can't buy an Exchange i
 A deal on the Black Market is a **Drop**.
 
 1. **Retain a Fence.** Anyone can retain a waiting Fence for **5 coin**. The coin goes straight to the Fence's Spy, secretly. You're now the **Seller**.
-2. **Make your offer.** Put the goods you want to trade into the Drop, and if you like, a note saying what price or trade you'll take. Anyone can now see what's in the Drop.
-3. **Take bids.** Anyone can **bid**: coin, goods, whatever they like, as long as they have it. What they bid is locked in until they withdraw it. Bidders can't see each other's bids, but they can send the Seller a message, which arrives in the Seller's **inbox** from "Bidder 1", "Bidder 2" and so on. **The Seller can reply**, under the Fence's name, and the two can go back and forth until they settle on a price. Neither side ever learns who the other is.
-4. **Pick a bid.** The Seller picks one. Every other bid goes back to its Bidder, and the Drop is **in flight**.
+2. **Make your offer.** Put the goods you want to trade into the Drop, and if you like, a note saying what price or trade you'll take. Anyone can now see what's in the Drop. It leaves your Ledger until the Drop is over. **Once someone has bid, you can add to your offer, but you can't take anything out**, so nobody's bidding on something that isn't there.
+3. **Take bids.** Anyone can **bid**: coin, goods, whatever they like, as long as they have it. What they bid is locked in until they withdraw it. Bidders can't see each other's bids, but they can send the Seller a message, which arrives in the Seller's **inbox** from "Bidder 1", "Bidder 2" and so on. **The Seller can reply**, under the Fence's name, and the two can go back and forth until they settle on a price. You can also ask a question before you bid anything. Neither side ever learns who the other is.
+4. **Pick a bid.** The Seller picks one. Every other bid goes back to its Bidder, and the Drop is **in flight**. From here, neither side can back out.
 5. **Lockdown.** The Guildhall locks down a few days before each event. Drops in flight face the State first (see Heat), then the survivors **land**: each side gets what the other put in, and the Fence is spent.
 
 If the Seller hasn't picked a bid by lockdown, the Drop goes home: the Seller gets their goods back, every Bidder gets their bid back, and **the 5 coin is gone**. The Fence goes back on the board. If someone retains it again, its Spy is paid again. So sell early, and give your Spy time to protect the cargo.
+
+**You can call off your own Drop** any time before you pick a bid. It works the same way: everyone gets their things back, the 5 coin is gone, and the Fence goes back on the board.
+
+Selling and bidding don't cost Actions. Only the Spy's part does.
 
 ## Heat
 
@@ -70,7 +74,7 @@ The State watches the Black Market. How closely depends on the **Heat**:
 - **Every Drop that lands** adds **1**.
 - **Every Session, it cools**, whatever happened: by **1 for every 10 players** in the game, and always by at least **2** (never below 1).
 
-At each lockdown, the State rolls **twice**: once to **raid the Black Market**, and once to [raid Storefronts](storefronts.md#raids). On the Black Market, it searches **only the Drops in flight**, one at a time, and keeps going until it's made its catches.
+At each lockdown, the State rolls **twice**, against the Heat there's been all Session: once to **raid the Black Market**, and once to [raid Storefronts](storefronts.md#raids). On the Black Market, it searches **only the Drops in flight**, one at a time, and keeps going until it's made its catches.
 
 | Heat | Level | Chance of a raid (each market) | Catches (each market) |
 |---|---|---|---|
@@ -81,7 +85,7 @@ At each lockdown, the State rolls **twice**: once to **raid the Black Market**, 
 
 When things are quiet, nobody raids. In a 30-player game the Heat cools by 3 a Session, so three Drops landing a Session is quiet business; five or more will bring the State down on everyone.
 
-When the State catches a Drop, it **seizes** everything in it — both sides — and **arrests the Fence**, which disappears. The Referees are told.
+When the State catches a Drop, it **seizes** everything in it — both sides — and **arrests the Fence**, which disappears. The Referees are told. Seized coin goes to the [Treasury](the-treasury.md), legal goods are turned into coin for it at their full [Value](prices.md), and ILLEGAL goods are destroyed.
 
 ### Crackdown hurts everyone
 
@@ -99,9 +103,9 @@ Nobody is safe, however clean their hands. So if a few players keep the Heat hig
 
 Each Drop can be covered by one **Bribe** and one **Gambit**. A Spy can add them to any Drop on one of their own Fences, any time before lockdown. **Anything not added before lockdown doesn't exist**, and the Drop faces the State bare.
 
-A **Bribe** has **1 to 4 levels**, and nobody else is told how many. Each level costs **1 Action or 1 [Jewelry](../06-vocations/artist.md#fine-goods)**: the State takes payment in kind. When the State lands on a Bribed Drop, it **bounces off**: the Bribe drops by 1, and the State picks again — possibly the same Drop.
+A **Bribe** has **1 to 4 levels**, and nobody else is told how many. Each level costs **1 Action or 1 [Jewelry](../06-vocations/artist.md#fine-goods)**: the State takes payment in kind, and the Jewelry turns into coin for the Treasury. You can add levels one at a time. When the State lands on a Bribed Drop, it **bounces off**: the Bribe drops by 1, and the State picks again — possibly the same Drop.
 
-A Drop can hold **one Gambit**. It fires when the State lands on the Drop and the Bribe has run out:
+A Drop can hold **one Gambit**, and once it's added you can't change it. It fires when the State lands on the Drop and the Bribe has run out:
 
 | Tier | Gambit | Cost | What happens | Bounty |
 |---|---|---|---|---|

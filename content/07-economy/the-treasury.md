@@ -44,6 +44,7 @@ The **Treasury** holds all the coin that isn't in players' hands. The game puts 
 - **Goods the Referees give out** cost it their full [Value](prices.md), even the few things it never sells. That covers plot rewards, a [Patron's gift](../06-vocations/entertainer.md#find-patron) and [treasure](../08-running-a-game/the-guildhall.md#treasure-release) at an event. If it can't afford them, the Referee can't give them.
 - **Goods that come back** pay it their full Value: whatever a Referee takes, leftover treasure, and everything a [retired](coin-and-the-bank.md#when-a-character-leaves) character owned.
 - **Merchants** buy and sell at its Buy and Sell prices, and that's the only coin that moves.
+- **Goods the State takes** pay it their full Value too: what's [seized](black-market.md#heat) in a raid, and Jewelry spent on a Bribe. Fines and seized coin go to it as they are.
 - **ILLEGAL goods** aren't worth anything to it. It doesn't pay for them, and any that come back are destroyed.
 
 So when Referees put goods into the game, coin leaves it. When goods come back, so does the coin.
@@ -56,20 +57,20 @@ Player count alone barely moves prices: each new player brings both their 100 co
 
 ### 2. Cover: one good at a time
 
-The Guildhall knows what's in every Ledger. It **doesn't** know what happens to a tag once it's out in the game, so it counts the difference: **anything withdrawn at check-in that isn't deposited at checkout is counted as used up**. Some of it is really in someone's pocket, or was traded or looted, and it simply reappears when someone deposits it. Over a few Sessions that evens out.
+The Guildhall knows what's in every Ledger. It also knows what gets used there: materials that go into crafting, and Meals people eat. It **doesn't** know what happens to a tag once it's out in the game, so it counts the difference: **anything withdrawn at check-in, or put out as treasure, that isn't deposited at checkout is counted as used up**. Some of it is really in someone's pocket, or was traded or looted, and it simply reappears when someone deposits it. Over a few Sessions that evens out.
 
 What matters isn't how much of a good there is, but how long it would **last**:
 
 > **Cover = units held (in every Ledger) ÷ units used up per Session**
 
-"Used up" is averaged over the last 3–4 Sessions, so one odd weekend doesn't swing prices.
+"Used up" is averaged over the last 4 Sessions, so one odd weekend doesn't swing prices.
 
 - Target cover is **2 Sessions**.
 - **For each Session above target, that good is 10% cheaper.** For each Session below, **10% dearer.** Up to **±50%**.
 
 >*Example:* players use about 30 Meals a Session, and 150 are around -- 5 Sessions of cover, 3 over target. Meals are **30% cheaper**, a hint for Cooks to ease off for a while. Let cover fall to 1 Session and Meals are 10% dearer: a hint for someone to cook.
 
-A new good with no history yet uses an estimate of 1 per player per Session (or whatever the Referee sets).
+**If nobody has used a good lately,** the Guildhall guesses 1 per player per Session, and that can only make it cheaper. Having few of something doesn't make it dearer if nobody wants it. So in a new game, only the Treasury's coin moves prices.
 
 ### Putting it together
 
@@ -77,9 +78,14 @@ A new good with no history yet uses an estimate of 1 per player per Session (or 
 
 Work it out once for the Buy price and once for the Sell price, starting from each one's base in [Prices](prices.md). The Treasury effect pushes them in opposite directions; cover moves both the same way.
 
+**The Treasury never pays more for something than a Merchant pays for it.** Rounding could do that to a cheap good, so if it would, it pays the same.
+
 ### Tracking tags
 
 To count tags out in the world, **every tag has its own QR code**, with a [shortcode](../00-playing-the-game/tags.md#whats-on-a-tag) under it. The Guildhall logs each one when it's issued at check-in, and when the Referees add it back to a Ledger after checkout. Used and expired goods are thrown away, never turned in, so a tag that's withdrawn and doesn't come back is counted as **used up** until someone deposits it.
+
+>[!note] For Referees
+>Enter the [checkout envelopes](../08-running-a-game/the-guildhall.md#checkout-envelopes) before you open the Guildhall. Until you do, everything people took to the event looks used up, so it's dearer. If you find one late, prices are worked out again, unless a Merchant has already traded with the Treasury. Then they're fixed for the Session.
 
 ### When the Treasury runs dry
 

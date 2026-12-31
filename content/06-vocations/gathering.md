@@ -55,9 +55,9 @@ Any mix is allowed: a level 6 Farmer could take two Scarce Reagents (Plant), or 
 
 ## Pick early
 
-- **Picks made before check-in** get your full Actions.
+- **Picks made before lockdown** get your full Actions.
 - **Picks made at the check-in table** get one fewer. (A new level 1 character gets none -- your first goods come from what you find.)
-- **Standing orders:** save a default set of picks that repeats every Session. It counts as picking early.
+- **Standing orders:** save a default set of picks that repeats every Session. They're done for you at the start of each one, with as many Actions as you have.
 
 If you haven't picked yet, the [reminder](../02-characters/check-in-and-checkout.md#are-you-coming) you get before each event will tell you.
 

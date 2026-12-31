@@ -51,6 +51,8 @@ For everything you can do there, see [The Guildhall](../08-running-a-game/the-gu
 - **Players' characters** go in it when you scan them. Some **NPCs** are already there: the Referees can make an NPC known to everyone. **Mules** never appear in anyone's.
 - **A Referee who scans you** sees your character sheet instead.
 
+**You only see a character's name in the Guildhall if they're in your address book.** Everyone else is a **?**.
+
 Your address book decides who you can deal with in the Guildhall:
 
 - Buy an [Exchange](../07-economy/merchants-and-trade.md#exchange) — you need both the Merchant and the other trader in yours.

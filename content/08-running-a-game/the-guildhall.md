@@ -151,6 +151,8 @@ Referees can **move coin and goods into and out of any Ledger**, as much as they
 
 **Every Referee action is logged.** The log records who did what, to whose Ledger, and when, and other Referees can read it. That keeps everyone accountable.
 
+**You can see every price, and why.** The GM Screen lists what the Treasury [charges and pays](../07-economy/the-treasury.md#how-prices-move) this Session, how much of each good is in Ledgers, and how fast it's being used up. Players can't see that part.
+
 ### Wills
 
 When a character dies for good or stops coming, the Referee carries out their **Will**, if they have one — see [When a character leaves](../07-economy/coin-and-the-bank.md#when-a-character-leaves).

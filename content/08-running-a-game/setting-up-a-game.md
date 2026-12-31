@@ -54,7 +54,7 @@ A new game has no Cooks, no Merchants and no potions on day one. Three NPCs cove
 
 **For the first three Sessions, the NPC Cook feeds everyone for free.** After the event, the Guildhall counts every character who played as having eaten. Nothing leaves their Ledger, so any Meal they already have is saved for later.
 
-**It buys from player Cooks first.** At the end of each of those Sessions, the NPC Cook buys Meals from player Cooks' [Storefronts](../07-economy/storefronts.md), up to one for each character who played, and makes only what's still missing.
+**It buys from player Cooks first.** At the end of each of those Sessions, at lockdown, the NPC Cook buys Meals from player Cooks' [Storefronts](../07-economy/storefronts.md), up to one for each character who played, and makes only what's still missing.
 
 - It pays **2 coins a Meal**, out of the [Treasury](../07-economy/the-treasury.md). It skips any Meal priced higher.
 - If player Cooks have more Meals than it needs, it buys as evenly as it can from each of them.
