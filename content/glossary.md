@@ -99,7 +99,7 @@ status: draft
 
 **Destiny** — how powerful you are: Commoner, Hero or Superhero. Every player starts as a Hero. See [Destiny](02-characters/destiny.md).
 
-**Diagnose** — Doctor, in game: "Vocation Sense Status". Learn if someone's Alive, Dazed, Bleeding, Dead or Other; pauses their bleed count while you touch them.
+**Diagnose** — Doctor, in game: "Vocation Sense Status". Learn every Trait on someone; pauses their bleed count while you touch them.
 
 **Doomed** — a Curse: on the Wheel, Comatose and Reincarnated count as Dead, so one spin in four kills you.
 
@@ -171,7 +171,7 @@ status: draft
 
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
-**Identify** — a Scholar scans a QR-coded item to learn what it does; until then it's mundane.
+**Identify** — a Scholar scans a magic item to learn what it does; until then it's mundane, and does nothing.
 
 **ILLEGAL** — against the law: goods with the Mark Illegal. ILLEGAL precious materials are gathered (one Action dearer); anything made with an ILLEGAL ingredient is immediately ILLEGAL too. Never allowed through the Marketplace.
 
@@ -317,7 +317,7 @@ status: draft
 
 **Spellbook** — a mage's book of spells, made by a Scholar. Hold it to cast.
 
-**Stabilize** — Doctor, in game: a count of 50 in contact, then "Vocation Remedy Bleeding".
+**Stabilize** — Doctor, in game: a Short Count in contact, then "Vocation Remedy Bleeding, Vocation Knockout". The patient is saved, at 1 Grit, but out cold.
 
 **Stackable** — a Talent you can buy up to 3 times. Each purchase is another set of uses.
 

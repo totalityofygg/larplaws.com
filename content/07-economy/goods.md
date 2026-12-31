@@ -81,7 +81,7 @@ Consumables are used up in play — see [Using it up](#using-it-up) below. Meals
 | Scroll (Novice, Adept, Expert) | Scholar | Vellum, Ink (Adept: and an Uncommon Reagent; Expert: a Scarce one) — plus a scroll of that spell to copy from | Anyone Literate |
 | Silverwash | Alchemist | Bullion, Reagent (Mineral) | On Arms — until a Breather |
 | Skeleton Key (Novice, Adept, Expert) | Smith | Steel, ILLEGAL material | Anyone — shows the combination of any lock, 1 / 2 / 3 times. ILLEGAL |
-| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone — Remedy Daze |
+| Smelling Salts | Doctor | Uncommon Reagent (Mineral) | Anyone, on someone else — Remedy Knockout |
 | Splint | Doctor | Lumber, Fiber | Anyone, on someone else — Remedy Maim |
 
 

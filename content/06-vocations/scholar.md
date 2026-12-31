@@ -80,6 +80,8 @@ Some things in the game are **real items with a QR code:** a necklace, a dagger,
 - Scan it in the app. If it's within your knowledge (see *Item tiers*, below), you're told what it is straight away.
 - If it isn't, you're told **you're not sure** -- and you can spend **Research** (Actions) to work it out.
 - Once identified, the item is **unlocked**. The system remembers that it's been identified, and by whom, so it stays unlocked for whoever holds it.
+- **You only have to scan it once.** After that, you can study it in the [Guildhall](../00-playing-the-game/your-phone.md#the-guildhall) between games, even if somebody else has it by then.
+- **Curses on it are asleep too.** An item that hasn't been identified does nothing, good or bad. If you can **Sense Cursed** or **Sense Enchanted**, scanning it tells you what you sense, so you might want to check before you wake it up.
 
 *Example:* a necklace, once identified, gives its wearer **Resist Fear** -- used once, then back after a Breather.
 
@@ -91,6 +93,8 @@ Some things in the game are **real items with a QR code:** a necklace, a dagger,
 | Adept | Free | Free | 3 Actions |
 | Expert | Free | Free | Free |
 
+Your tier is your highest tier [Mark](../02-characters/levels-and-lots.md#tiers): a Scholar with Mark: Adept is an Adept.
+
 **Locked items.** A Referee can make an item that **can't** be identified by anyone below its tier. No amount of Research will do it until you level up.
 
 ### What you see when you scan
@@ -98,7 +102,7 @@ Some things in the game are **real items with a QR code:** a necklace, a dagger,
 | Result                                        | What the app says                                                                                                                                                                        |
 | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **You know it**                               | What it is: *"This is the fabled long sword of Dagon, a Magic weapon."*                                                                                                                  |
-| **You're not sure**<br>Research will crack it | A line of flavor text, picked at random. Not a clue, just a sign that more Research will tell you: *"What do these runes mean?"*, *"You think you've read something about this before…"* |
+| **You're not sure**<br>Research will crack it | A line of flavor text, picked at random. Not a clue, just a sign that more Research will tell you: *"What do these runes mean?"*, *"You think you've read something about this before…"*, *"You'd swear you've seen a drawing of this somewhere."*, *"If only you had the right book."* |
 | **It's locked** <br>Beyond your tier          | *"You sense this is beyond your ken to understand. For now."*                                                                                                                            |
 
 ### Research Projects

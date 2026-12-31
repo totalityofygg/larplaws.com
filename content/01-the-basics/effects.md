@@ -19,7 +19,7 @@ The Traits from Effects last a **[Long Count](durations.md)** (a count of 100) u
 | ------------ | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ----------------- |
 | *(number)*   | —                           | Points of that Source: damage, or healing, depending on your Marks                                                                                                    | Instant        | —                 |
 | **Beckon**   | Beckoned                    | Move toward the source                                                                                                                                                | Short Count    | —                 |
-| **Bleed**    | Bleeding                    | Your Grit drops to 0; fall to the ground and [start counting](durations.md#bleeding). At 100, you die                                                                 | Long Count[^1] | —                 |
+| **Bleed**    | Bleeding                    | Your Grit drops to 0; fall to the ground and [start counting](durations.md#bleeding). At 100, you die, unless someone [aids you](grit-and-protection.md#aid) first | Long Count     | —                 |
 | **Daze**     | Dazed                       | You can only deal ordinary hits with your Melee attacks -- using Talents with your weapon isn't possible.                                                             | Long Count     | Mark: Focused     |
 | **Death**    | —                           | You die. Spend a [Favor](../05-fate/favor.md) to survive Asleep for a Long Count, or with none left, spin [the Wheel](../05-fate/the-wheel.md)                        | Instant        | —                 |
 | **Disarm**   | —                           | Drop what's in one hand. You can pick it straight back up                                                                                                             | Instant        | —                 |
@@ -37,7 +37,6 @@ The Traits from Effects last a **[Long Count](durations.md)** (a count of 100) u
 | **Silence**  | Silenced                    | You can't speak or cast spells                                                                                                                                        | Long Count     | Mark: Talkative   |
 | **Sleep**    | Asleep                      | Fall to the ground asleep. You wake if you're shaken or take any damage -- or the moment someone starts a [Death Blow](grit-and-protection.md#the-death-blow) on you. | Long Count     | Mark: Twitchy     |
 | **Slow**     | Slowed                      | You can only walk                                                                                                                                                     | Long Count     | Mark: Swift       |
-[^1]: Or until you're aided. See [Doctor](../06/doctor.md)
 
 **Moving someone** who's Knocked Out or Rooted doesn't mean touching them: say "I'm dragging you", and they go with you. You can't fight while you do it, and enemies can drag you too. See [Moving someone](../00-playing-the-game/player-safety.md#moving-someone).
 

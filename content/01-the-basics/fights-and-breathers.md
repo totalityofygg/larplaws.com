@@ -15,6 +15,7 @@ A Breather is **a count of 100 without moving or doing anything combat-related**
 - **You can** sit, stand, kneel, talk, eat, drink, or roleplay.
 - **You can't** move from your spot, or do anything combat-related: attack, throw a packet, cast, heal, use an ability.
 - If you do either, the Breather ends. If you haven't reached 100, you start the count over.
+- **You have to choose to take one.** Time you spend Knocked Out, Asleep, Paralyzed or Bleeding doesn't count, even though you're lying still. Once you're awake, you can start.
 
 After a Breather:
 

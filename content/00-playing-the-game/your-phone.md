@@ -67,7 +67,7 @@ Anyone can buy from a [Storefront](../07-economy/storefronts.md) or trade on the
 
 **Most tags say what they are:** *Arms*, *Healing Potion[4]*. **Reagents don't.** They're just a code, so scan one to find out what you've picked up: anyone can, and the app tells you — *Scarce Reagent (Plant)*. See [What's on a tag](tags.md#whats-on-a-tag).
 
-Some finds are **real items** with a QR code — a necklace, a dagger, an idol. Those are a mystery until a Scholar [identifies](../06-vocations/scholar.md#identify) them.
+Some finds are **real items** with a QR code — a necklace, a dagger, an idol. Those are a mystery, and do nothing, until a Scholar [identifies](../06-vocations/scholar.md#identify) them. After that, anyone who scans one can see what it does.
 
 ## Clues and notices
 

@@ -56,12 +56,18 @@ The Guildhall is free for players. They join a game with the Host's [invite link
 
 For each item, you choose:
 
+- **What it looks like**, for anyone who scans it before it's identified.
 - **What it does:** anything you can describe with a call, a Mark or a duration.
 - **Its description.** This is required: it's what Spies see once the item is unlocked.
 - **Its tier**, and whether it's **locked**. A locked item can't be identified by a Scholar below its tier, whatever the Research.
 - **Who can use it**, if you like: a certain vocation, Mark or Birthright.
+- **Any [Curses](../02-characters/curses.md) on it.** They wake up when it's identified, and not before.
 
-The Guildhall records who identified each one. Here are some examples:
+**Magic items don't go in anyone's Ledger.** Whoever's holding the prop has it, and keeps it between games. Leave it out of your checkout envelope. If one is broken or lost for good, take it out of the game on the GM Screen and its code stops working.
+
+Print their tags from the GM Screen. There's nothing on one but a code, so keep the list that says which is which.
+
+The Guildhall records who identified each one, and who scanned it last. Here are some examples:
 
 | Item | Tier | Requires | What it does |
 |---|---|---|---|

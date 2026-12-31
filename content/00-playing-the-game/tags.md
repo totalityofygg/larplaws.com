@@ -54,7 +54,7 @@ Used up once used: crush the vial or tear the tag, then throw it away.
 | **Bandage** | Remedy Bleeding: back up to 1 Grit | Doctor |
 | **Healing Potion[1-9]** | Drink it: Vocation Heal 1–9. Not on someone Incapacitated | Alchemist |
 | **Healing Salve[1-9]** | Applied by someone else: Vocation Heal 1–9. Works on the Incapacitated | Doctor |
-| **Smelling Salts** | Remedy Daze | Doctor |
+| **Smelling Salts** | Used on someone else: Remedy Knockout | Doctor |
 | **Splint** | Remedy Maim | Doctor |
 
 ### Protection and resists

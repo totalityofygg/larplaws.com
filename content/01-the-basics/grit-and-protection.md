@@ -115,7 +115,7 @@ When your Grit goes to 0, you are down and bleeding. Depending on your current G
 Either of these stops the Bleeding count:
 
 - **Healing:** you go up to that many Grit. "Purity 2" or a salve's "Vocation Heal 2" on someone Bleeding puts them at 2 Grit.
-- **Remedy Bleeding** (a Bandage, for example): you go up to **1 Grit**. It only works on someone who is Bleeding.
+- **Remedy Bleeding** (a Bandage, for example): you go up to **1 Grit**. It only works on someone who is Bleeding. A Doctor can do this without a Bandage, but it leaves you Knocked Out: see [Stabilize](../06-vocations/doctor.md#in-game).
 
 ## Incapacitated
 
@@ -125,7 +125,7 @@ Either of these stops the Bleeding count:
 - **Bleeding**
 - **Paralyze**
 
-Because it's a Trait, calls and items can target it: "only works on characters who are Incapacitated". For example, you can't give a potion to someone who is Incapacitated: only healing magic, a Bandage or a Salve can help them.
+Because it's a Trait, calls and items can target it: "only works on characters who are Incapacitated". For example, you can't give a potion to someone who is Incapacitated: only magic, or something a Doctor makes (a Bandage, a Salve or Smelling Salts), can help them.
 
 Someone can also drag you out of a fight, without touching you: see [Moving someone](../00-playing-the-game/player-safety.md#moving-someone).
 

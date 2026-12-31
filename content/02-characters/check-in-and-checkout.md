@@ -49,6 +49,7 @@ What to put in:
 
 - **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games -- see [Going hungry](#going-hungry).
 - **Any tags and coin you want to keep safe.** Anything you hold on to stays at risk at the next event.
+- **Not magic items.** They [don't go in your Ledger](../08-running-a-game/the-guildhall.md#items). If you have one, it's yours to look after until the next event.
 
 **Never turn in used, expired or useless items.** Throw them away. A torn scroll, a crushed vial or a dead tag is junk, not something for the Referees to sort.
 
