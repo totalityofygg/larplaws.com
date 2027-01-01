@@ -89,6 +89,8 @@ status: draft
 
 **Curse** — something laid on you that suppresses a Mark, gives you a Trait, or does something stranger. Comes as a Curse, Greater Curse or True Curse. It doesn't wear off: only the matching Remedy lifts it. See [Curses](02-characters/curses.md).
 
+**Curse card** — says which Curse was lifted, who from, who by and when. Put it in your checkout envelope. See [Curses](02-characters/curses.md#keeping-track).
+
 **Cursed** — a Trait: you're under a Curse (or the item is cursed). Sense Cursed finds it.
 
 **Daemon** — a playable Birthright: orcs, goblins, ogres, tieflings. Free Marks: Hallowed, Strong.
@@ -169,13 +171,15 @@ status: draft
 
 **Holy Symbol** — an Artist's tag on a prop. You must be holding one to use your god's gifts.
 
-**Host** — the person who creates a game in the L.A.W.S. Guildhall, pays for it, chooses its settings and invites the players. Can also be a Referee. They don't play a character.
+**Host** — the person who creates a game in the L.A.W.S. Guildhall, pays for it, chooses its settings and invites the players. Only the Host can ban someone. Can also be a Referee. They don't play a character.
 
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
 **Identify** — a Scholar scans a magic item to learn what it does; until then it's mundane, and does nothing.
 
 **ILLEGAL** — against the law: goods with the Mark Illegal. ILLEGAL precious materials are gathered (one Action dearer); anything made with an ILLEGAL ingredient is immediately ILLEGAL too. Never allowed through the Marketplace.
+
+**Inbox** — your messages in the Guildhall. You can write to the Referees, and to any player's character once you've each scanned the other. Referees can read everything players write to each other. See [Your Phone](00-playing-the-game/your-phone.md#your-inbox).
 
 **Incapacitated** — a Trait: you can't take any actions. Knockout, Bleeding and Paralyze give it; Sleep doesn't.
 

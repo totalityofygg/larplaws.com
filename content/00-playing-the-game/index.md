@@ -38,7 +38,7 @@ The **Host** creates the game in the L.A.W.S. Guildhall, pays for it and invites
 - **4-number combination locks**, if you want chests and doors for thieves to pick (see [Locks](../03-talents/guile.md#locks))
 - **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up)).  Don't use glass!
 - **Envelopes, and a box to drop them in**, for [checkout](../02-characters/check-in-and-checkout.md#checkout)
-- **A printer and some scissors**, for tags.
+- **A printer and some scissors**, for tags and [Curse cards](../08-running-a-game/the-guildhall.md#curses).
 - **White cardstock for tags**, about 65 lb: most home printers can handle it. If you have the money, get **a laminating machine** too, so your tags survive bad weather. Only laminate the tags people keep, like gear: Consumables and scrolls have to tear
 
 ## Packets

@@ -7,6 +7,12 @@ status: draft
 
 # Player Safety
 
+## Be kind
+
+You're here to have fun with other people, and so are they. Your character can be a villain; you can't. **Racist, sexist or hurtful language can get you banned from the game**, whether you say it at an event or write it in the Guildhall.
+
+If someone says something that hurts you, tell a Referee. In the Guildhall, press **Report** on the message. See [Your inbox](your-phone.md#your-inbox).
+
 ## No touching
 
 **L.A.W.S. is a no-touching game.** You never put your hands on another player — not to search them, not to restrain them, not to deliver an effect. Weapons and packets do the touching; everything else is done with words.

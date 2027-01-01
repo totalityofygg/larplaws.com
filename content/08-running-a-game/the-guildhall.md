@@ -29,6 +29,10 @@ The Guildhall is free for players. They join a game with the Host's [invite link
 - **Gather and craft**, and give your [Mule](../06-vocations/mules.md) its orders. See [Vocations](../06-vocations/index.md).
 - **Work on Research, Patrons and Commissions**, if your vocation has them.
 
+**Talk**
+
+- **Write to other players** they've met, and to you. See [Your inbox](../00-playing-the-game/your-phone.md#your-inbox).
+
 **Trade**
 
 - **Buy and sell** in [Storefronts](../07-economy/storefronts.md) and through [Exchanges](../07-economy/merchants-and-trade.md#exchange).
@@ -75,6 +79,14 @@ The Guildhall records who identified each one, and who scanned it last. Here are
 | **Long Sword of Dagon** | Expert | Mark: Martial | A Magic weapon |
 | **Lute of Stillness** | Expert | Entertainer | Once per event: "Voice, to allies: Vocation Remedy Paralyze" |
 
+### Messages
+
+- **Write to players:** one, a few, or everyone. Sign it as the Referees, or as any **NPC** in your game: a letter from the Mayor, say. They can write back.
+- **Read what players write to each other,** at any time, including in Exchanges and on the Black Market. They're told that you can. You can't join in.
+- **Reported messages** come to the top. Remove one, and neither of them can see it any more.
+
+**Only the Host can ban someone.** They can't see the game or join it again, their character is retired, and their goods go back to the Treasury. If they have a Will, it's torn up. The Host can let them back in, and then their character can come back too.
+
 ### Curses
 
 **Make your own Curses** to hand out, on top of the [common Curses](../02-characters/curses.md#common-curses). Like any Curse, they never wear off and are lifted only by the matching Remedy. A Curse can suppress a Mark, apply a Trait, or just be a little silly. Here's an example:
@@ -82,6 +94,18 @@ The Guildhall records who identified each one, and who scanned it last. Here are
 | Curse of… | What it does |
 |---|---|
 | **Ravenous** | You eat **two** Meals [between games](../02-characters/check-in-and-checkout.md#going-hungry) instead of one. Have only one in your Ledger and you still go Hungry |
+
+**On the Curses tab:**
+
+- **Write your own.** Say what it does, and which Mark it suppresses, if any. Players can't see your Curses, or that there are any, until they're under one.
+- **See who's cursed**, and with what.
+
+**To curse someone,** open their character and add the Curse: how strong it is, which one, and what did it. If the [Wheel of Fate](../05-fate/the-wheel.md) says *Cursed*, the Guildhall can pick a random one that affects them. A suppressed Mark is crossed out on their sheet, and the Guildhall takes it into account: someone under the Curse of Feeblemind can't read a notice.
+
+**When it's lifted,** cross it off. Players can add and lift Curses on their own characters too, because most Curses happen while no Referee is watching. To keep things honest, they have to say who lifted it and when, and put a **Curse card** that says the same in their [checkout envelope](#checkout-envelopes).
+
+- **Print the cards** from the event's page: one for each Curse that players are bringing with them, to hand out at check-in, and blank ones to leave by the checkout box.
+- **See what's missing.** The Curses tab lists every Curse a player says was lifted, until you've seen the card. If there isn't one, you can put the Curse back.
 
 ### Culture
 
@@ -159,7 +183,8 @@ Players drop their tags and coin in a box at [checkout](../02-characters/check-i
 
 1. **Open each envelope** and add its tags to that character's Ledger. Type in the [shortcode](../00-playing-the-game/tags.md#whats-on-a-tag) under each QR code, or scan it, whichever's quicker.
 2. **Count the coins** and add them, then put them back in the vault.
-3. **Open the Guildhall** for the new Session once every envelope is done.
+3. **Check for [Curse cards](#curses).** The Guildhall shows you which Curses that character had. Tick off the ones with a card, and cross off any the player forgot to.
+4. **Open the Guildhall** for the new Session once every envelope is done.
 
 ### Ledgers
 

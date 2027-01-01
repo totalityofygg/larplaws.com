@@ -27,6 +27,19 @@ While you're under a Curse you have the **Trait: Cursed**, and so does a cursed 
 
 A Remedy lifts only its own kind: Remedy Curse won't touch a Greater Curse, and Remedy Greater Curse won't touch a plain Curse.
 
+## Keeping track
+
+**If you're cursed in game, write it down** on your character's page in the Guildhall before the next event, and cross it off when it's lifted. The Referees can do it for you. At check-in, they'll see every Curse you're still under.
+
+**When your Curse is lifted, fill in a Curse card** and put it in your [checkout envelope](check-in-and-checkout.md#checkout). It says:
+
+- **Which Curse** it was, and how strong
+- **Who was cursed**
+- **Who lifted it**
+- **When**
+
+There are blank cards by the checkout box. When you cross the Curse off in the Guildhall, it asks you the same things, and the Referees match it to your card. **No card? They can put the Curse back.**
+
 ## Common Curses
 
 **Here are some common Curses.** Referees are encouraged to create their own — see [Curses](../08-running-a-game/the-guildhall.md#curses) on the GM Screen.

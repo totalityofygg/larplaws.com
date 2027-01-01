@@ -40,7 +40,7 @@ See also [Sessions and Actions](../06-vocations/sessions-and-actions.md) and [Fa
 At the end of the game, put what you want to keep safe in an envelope:
 
 1. **Take an envelope** and write your character's name on it.
-2. **Put your tags and coin inside**, and seal it.
+2. **Put your tags, coin and any [Curse cards](curses.md#keeping-track) inside**, and seal it.
 3. **Drop it in the box.**
 
 After the event, the Referees open the envelopes and add everything to your Ledger. The Guildhall opens for the new Session once they're done.
@@ -49,6 +49,7 @@ What to put in:
 
 - **Any Meal tags you're carrying**, so there's a Meal in your Ledger for your character to eat between games -- see [Going hungry](#going-hungry).
 - **Any tags and coin you want to keep safe.** Anything you hold on to stays at risk at the next event.
+- **A [Curse card](curses.md#keeping-track) for every Curse of yours that was lifted**, so the Referees know who lifted it, and when.
 - **Not magic items.** They [don't go in your Ledger](../08-running-a-game/the-guildhall.md#items). If you have one, it's yours to look after until the next event.
 
 **Never turn in used, expired or useless items.** Throw them away. A torn scroll, a crushed vial or a dead tag is junk, not something for the Referees to sort.

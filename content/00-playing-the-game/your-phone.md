@@ -55,6 +55,7 @@ For everything you can do there, see [The Guildhall](../08-running-a-game/the-gu
 
 Your address book decides who you can deal with in the Guildhall:
 
+- **Write to someone** -- but only if you're in **each other's** address books. See [Your inbox](#your-inbox).
 - Buy an [Exchange](../07-economy/merchants-and-trade.md#exchange) — you need both the Merchant and the other trader in yours.
 - Send a [Care Package](../07-economy/coin-and-the-bank.md#care-packages) of coin.
 - Name someone in a [Will](../06-vocations/scholar.md#create-will).
@@ -62,6 +63,16 @@ Your address book decides who you can deal with in the Guildhall:
 - Win Patrons, as an [Entertainer](../06-vocations/entertainer.md#find-patron): every real player in your book helps.
 
 Anyone can buy from a [Storefront](../07-economy/storefronts.md) or trade on the [Black Market](../07-economy/black-market.md) — those don't need an address book at all.
+
+## Your inbox
+
+The Guildhall gives you an **inbox**, with two kinds of thing in it:
+
+- **Conversations.** You can write to any player's character, as long as **you've each scanned the other's code**. You can always write to the Referees, and they can write to you, sometimes as an NPC.
+- **What's happened.** A bid on your Drop, a sale, a message in an Exchange, a fine, a new Curse: anything you'd want to know about.
+
+> [!warning] The Referees can read everything
+> **Referees can see what players write to each other in the Guildhall, at any time.** That includes messages in Exchanges and on the Black Market. **Racist, sexist or hurtful language can get you banned from the game.** If someone writes something like that to you, press **Report** and the Referees will see it.
 
 ## Tags
 
