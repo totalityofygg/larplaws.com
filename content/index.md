@@ -11,10 +11,10 @@ The Live Action World System (L.A.W.S.) are a set of generic rules you can use t
 L.A.W.S. comes in three parts:
 
 - **The L.A.W.S. Rules**, which you're reading right now. 
-- **The L.A.W.S. Companion**, the app on [your phone](your-phone.md), for use at the event.
+- **The L.A.W.S. Companion**, the app on [your phone](00-playing-the-game/your-phone.md), for use at the event.
 - **The L.A.W.S. Guildhall**, the website where your character crafts, trades and schemes between games.
 
-**New to the game? Start with the [Quick Start](quick-start.md).**  Or dive into ...
+**New to the game? Start with the [Quick Start](00-playing-the-game/quick-start.md).**  Or dive into ...
 
 ## The Rules
 
