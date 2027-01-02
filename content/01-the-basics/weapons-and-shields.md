@@ -103,7 +103,7 @@ You can make a safe weapon, or **boffer**, from things you'll find at a hardware
 
 ## Free Melee Weapons
 
-Common weapons -- **clubs, knives, and staves** -- are free.  It's assumed everyone has one, or can pick one up off the ground. This way a player short on real-world money or in-game coin still has a weapon. A club can be as simple as a padded PVC tube wrapped in brown duct tape. See [Making a weapon](#making-a-weapon).
+Common weapons - **clubs, knives, and staves** - are free.  It's assumed everyone has one, or can pick one up off the ground. This way a player short on real-world money or in-game coin still has a weapon. A club can be as simple as a padded PVC tube wrapped in brown duct tape. See [Making a weapon](#making-a-weapon).
 
 **Every other weapon** (swords, axes, bows, etc) needs both a physical representation (a _phys rep_) and an **Arms** tag, attached to it. The only exceptions are **clubs, knives, staves** and **Unarmed weapons**. See [Smith](../06-vocations/smith.md).
 
