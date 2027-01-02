@@ -4,18 +4,17 @@ section: Playing the Game
 order: 0.5
 status: draft
 ---
-
 # Quick Start
 
 Two pages, and you're ready to play. Everything here has a longer version elsewhere in the rules, but you can learn that as you go.
 
 ## The one rule that matters most
 
-**Never touch another player.** Weapons and thrown packets do the touching, and words do the rest. Never aim for the head, neck, groin, hands or feet, and never wrestle, charge or shield bash. See [Player Safety](player-safety.md).
+**Never touch another player.** Weapons and thrown packets do the touching, and words do the rest. Never aim for the head, neck, groin, hands or feet, and never wrestle, charge or shield bash. See [Player Safety](player-safety.md). Be cool and be kind.
 
 ## Before you arrive
 
-- **Open the invite link** from your game's Host, the person who set it up. It takes you to the L.A.W.S. Guildhall website to make your character. Then put the L.A.W.S. Companion app on your phone. Both are free for players. See [Your Phone](your-phone.md#joining-a-game).
+- **Open the invite link** from your game's Host, the person who set it up. It takes you to the L.A.W.S. Guildhall website to make your character. Then put the L.A.W.S. Companion app on your phone.  See [Your Phone](your-phone.md#joining-a-game).
 - **Say you're coming, and sign up for a shift.** Everyone spends a few hours playing the monsters and townsfolk. See [Scripting](../08-running-a-game/scripting.md).
 - **Bring a costume**, a [safe weapon](../01-the-basics/weapons-and-shields.md#making-a-weapon), and a handful of [packets](index.md#packets) to throw.
 
@@ -42,14 +41,14 @@ Not sure? Start with one of these. If you're Mortal, you have 1 more Lot for ano
 
 When you hit someone, say **where the power comes from**, then **what it does**:
 
-> "**Might 2**" -- "**Magic Root**" -- "**Purity 2**"
+> "**Might 2**" • "**Magic Root**" • "**Purity 2**"
 
-- **An ordinary weapon hit is silent.** It does 1 point.
+- **An ordinary weapon hit is silent.** It does 1 point of damage.
 - **Swing lightly, then touch your weapon to your shoulder** before you swing again. See [Swinging a weapon](player-safety.md#swinging-a-weapon).
 - **Weapons:** hit first, then call. **Spells and gods' gifts:** call, then throw. Shields don't block them.
 - **"Purity 2" heals you.** Everyone you can play has a soul, and Purity heals souls. So does "Vocation Heal 2". Most other numbers hurt.
 - **"Voice, to all..."** hits everyone who can hear it.
-- **"Resist!"** means it didn't work on them.
+- **"Resist!"** or **"No Effect!** means it didn't work on them.
 
 ## When you're hit
 
