@@ -6,15 +6,7 @@ status: draft
 ---
 # Playing the Game
 
-The Live Action World System (L.A.W.S.) are a set of generic rules you can use to run a fantasy LARP, including a robust economy that operates in-between games. 
-
-L.A.W.S. comes in three parts:
-
-- **The L.A.W.S. Rules**, which you're reading right now. 
-- **The L.A.W.S. Companion**, the app on [your phone](your-phone.md), for use at the event.
-- **The L.A.W.S. Guildhall**, the website where your character crafts, trades and schemes between games.
-
-**New to the game? Start with the [Quick Start](quick-start.md).**
+I've tried to keep the stuff you need to get started as simple as possible.
 
 ## Stuff You'll Need
 ### Players
@@ -52,11 +44,3 @@ Make sure you bring plenty of packets.  If you don't have packets, you can't cas
 - **[Your Phone](your-phone.md)**.  The app, the Guildhall, your address book, tags, clues, and phones in a fight.
 - **[Player Safety](player-safety.md)**.   The no-touching rule, real weapons, how to swing a boffer, where you can hit, going out of game, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)**.  Every tag the game needs, and who makes it.
-
----
-
-The L.A.W.S. rules, companion app, and website are all free to use - but if you find them helpful, please consider [leaving a tip](https://ko-fi.com/totalityofygg).  All tips will go towards hosting fees.
-
-The L.A.W.S. rules and vocations are things created with friends over the past 30+ years of gaming - but the website, app, and Guildhall were all created with the help of AI (Claude, specifically) and hosted in AWS.
-
-I also create tabletop games and try to keep my fingers in as much game development as I can.  Check out [the Totality of Ygg](https://totalityofygg.com) TTRPG, published under [Black River Games](https://blackrivergames.com) if you're interested!
