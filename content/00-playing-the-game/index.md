@@ -15,7 +15,7 @@ L.A.W.S. comes in three parts:
 - **The L.A.W.S. Companion**, the app on your phone, for use at the event.
 - **The L.A.W.S. Guildhall**, the website where your character crafts, trades and schemes between games.
 
-The Host pays for the Companion and the Guildhall. Both are free for players. See [Your Phone](your-phone.md).
+The Companion and the Guildhall are free, for everyone. See [Your Phone](your-phone.md).
 
 **New to the game? Start with the [Quick Start](quick-start.md).**
 
@@ -25,16 +25,16 @@ The Host pays for the Companion and the Guildhall. Both are free for players. Se
 - **Your phone, with the L.A.W.S. Companion app installed** (free). See [Your Phone](your-phone.md).
 - **A costume.**
 - **[Packets](#packets)** -- a handful to throw as spells, arrows and other calls.
-- **Props for the character you want to play:** a boffer weapon, a set of "lockpicks", a journal to use as a [spellbook](../04-magic/spellcasting.md#spellbooks), a holy symbol. Tags attach to props, so the prop should look the part.
+- **Props for the character you want to play:** a [boffer weapon](../01-the-basics/weapons-and-shields.md#making-a-weapon), a set of "lockpicks", a journal to use as a [spellbook](../04-magic/spellcasting.md#spellbooks), a holy symbol. Tags attach to props, so the prop should look the part.
 
 ### Host and Referees
 
-The **Host** creates the game in the L.A.W.S. Guildhall, pays for it and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
+The **Host** creates the game in the L.A.W.S. Guildhall and invites the players. **Referees** make the calls at the event. In a small game, that can be the same person. To run a game, you'll need:
 
 - A place with electricity (and internet access, ideally)
 - **Packets and Props** for your NPCs and monsters (masks, boffers, etc.)
 - **Fake Money** for your players. Every player starts with 5 "coins".  As of right now, Etsy sells some nice coins for not a lot of money, but you could also use "monopoly money" or what-have-you
-- **Duct Tape** in **white, blue, green and red**, to show what a weapon is (see [Weapon colors](../01-the-basics/weapons-and-shields.md#weapon-colors)), and **brown** for wrapping homemade clubs
+- **Duct Tape**: **white** and **blue** to show that a weapon is Magic or Silver, and **brown, grey, black** and **red** for [making weapons](../01-the-basics/weapons-and-shields.md#making-a-weapon)
 - **4-number combination locks**, if you want chests and doors for thieves to pick (see [Locks](../03-talents/guile.md#locks))
 - **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up)).  Don't use glass!
 - **Envelopes, and a box to drop them in**, for [checkout](../02-characters/check-in-and-checkout.md#checkout)
@@ -55,3 +55,6 @@ Bring plenty: **no packets, no spells** -- and no arrows either.
 - **[Your Phone](your-phone.md)** — the app, the Guildhall, your address book, tags, clues, and phones in a fight.
 - **[Player Safety](player-safety.md)** — the no-touching rule, real weapons, how to swing a boffer, where you can hit, going out of game, what "touch" means in the rules, and when you can use a Touch ability.
 - **[Tags](tags.md)** — every tag the game needs, and who makes it.
+
+
+L.A.W.S. is free. If you enjoy it or find it useful , you can [leave a tip](https://ko-fi.com/totalityofygg).

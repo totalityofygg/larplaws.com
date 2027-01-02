@@ -10,7 +10,7 @@ This section is for the people running a L.A.W.S. campaign: the Host and the Ref
 
 ## Host and Referees
 
-- **The Host** creates the game in the L.A.W.S. Guildhall, pays for it, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
+- **The Host** creates the game in the L.A.W.S. Guildhall, chooses its settings and sends out the invite link. What an event costs, and how players pay for it, is up to the Host.
 - **Referees** run the event: they make rules calls, play out deaths, hand out treasure and look after the Bank. The Host chooses them. They work behind the scenes for the whole event, so they don't take a [scripting shift](scripting.md) or get paid for scripting.
 
 In a small game, one person can be both. The Host can do anything a Referee can.

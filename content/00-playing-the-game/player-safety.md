@@ -25,7 +25,7 @@ If someone says something that hurts you, tell a Referee. In the Guildhall, pres
 
 ## No real weapons
 
-**Never carry a real weapon while you play**, even in its sheath. Pocketknives and eating utensils are fine, as long as they stay out of the game.
+**Never carry a real weapon while you play**, even in its sheath. Everyone fights with padded ones, and a Referee checks yours before you use it: see [Making a weapon](../01-the-basics/weapons-and-shields.md#making-a-weapon). Pocketknives and eating utensils are fine, as long as they stay out of the game.
 
 ## Lights
 

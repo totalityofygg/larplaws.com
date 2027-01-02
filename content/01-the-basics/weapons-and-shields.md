@@ -11,20 +11,27 @@ Every weapon hit does **Might 1** by default, and you don't say anything -- see 
 
 ## Weapon colors
 
-So nobody has to call out every swing, a **strip of colored tape around the middle of the weapon** shows its Source, its Mark or what kind of weapon it is:
+**The color of the weapon itself shows what it's made of:**
+
+| Color              | What it is                                                        |
+| ------------------ | ----------------------------------------------------------------- |
+| **Brown**          | Wood: a club, a staff, the handle of an axe                       |
+| **Grey** or **black** | Metal: a sword blade, an axe head. Grey is ordinary steel, not Silver |
+| **Red**            | [Unarmed](#unarmed-weapons): fists, claws, teeth or horns           |
+
+So nobody has to call out every swing, a **strip of colored tape around the middle of the weapon** shows its Source or its Mark:
 
 | Tape      | Weapon                                                                                                     |
 | --------- | ---------------------------------------------------------------------------------------------------------- |
 | *(none)*  | Ordinary weapon -- Might                                                                                   |
 | **White** | Magic weapon: hits by Magic, has Mark: Enchanted, and hurts creatures that only silver or magic can hurt |
-| **Green** | Fists (Unarmed)                                                                                            |
-| **Red**   | Claws                                                                                                      |
 | **Blue**  | Silver weapon: has Mark: Silver, and hurts creatures that only silver can hurt |
 
 **No tape, no Mark.** If a weapon doesn't have the right tape on it, it doesn't have the Mark. The tape is what everyone else sees, so the tape is what counts.
 
 - Tape works on any weapon, including the latex weapons players buy themselves.
 - When you use a **Magicwash** or **Silverwash**, crush the vial and put the tape on the weapon as you apply it; take the tape off when the effect ends.
+- **Poison and oils have no color.** You don't have to show that your weapon is coated: people find out when you hit them.
 - **One coating per weapon** at a time -- an oil, a poison or a wash. A new one replaces the old.
 
 ## Who can use what
@@ -36,17 +43,56 @@ So nobody has to call out every swing, a **strip of colored tape around the midd
 | *(anyone)*                              | Common weapons: club, knife, staff                                                                                               |
 | **Mark: Martial** <br>(free for Heroes) | Any weapon                                                                                                                       |
 | **Mark: Soldier**                       | The [Combat](../03-talents/combat.md) Talents -- including **Shield** and Combat's [Armor Talents](grit-and-protection.md#armor) |
-| **Unarmed[1-3]** <br>(Guile Talents)    | Two very short boffers; each rank allows longer ones                                                                             |
+| **Unarmed[1-3]** <br>(Guile Talents)    | [Unarmed weapons](#unarmed-weapons): two short red boffers. Each rank allows longer ones                                                    |
 
 - **Unarmed weapons can't be Disarmed**, but they can be Maimed.
 - **Fighting with a weapon in each hand** needs no special Mark or Talent. You still only get one swing at a time.
 - **After every swing, touch that weapon to your shoulder** before you attack again with either hand. See [Swinging a weapon](../00-playing-the-game/player-safety.md#swinging-a-weapon).
 
+## Weapon lengths
+
+Measure the whole weapon, from one end to the other.
+
+| Weapon                                                 | Shortest  | Longest   | Needs an Arms tag?                     |
+| ------------------------------------------------------ | --------- | --------- | -------------------------------------- |
+| **Unarmed** (fists, claws)                             | 14 inches | 30 inches | No                                     |
+| **One-handed** (sword, axe, mace, club, knife)         | 14 inches | 46 inches | **Yes**, unless it's a club or a knife |
+| **Two-handed** (greatsword, spear, polearm, staff)     | 46 inches | 72 inches | **Yes**, unless it's a staff or a club |
+
+- **A knife is 30 inches at most.** Any longer, and it's a sword.
+- **Swing a two-handed weapon with both hands.** You can block with it in one.
+- **A bow can be any size that's safe to carry.** Never hit anyone with it.
+
+### Unarmed weapons
+
+**Unarmed weapons are red from end to end, apart from the grip.** They stand for your fists, or for claws, teeth or horns: it makes no difference which. How long they can be depends on your [Unarmed](../03-talents/guile.md) Talent:
+
+| Talent         | Longest   |
+| -------------- | --------- |
+| **Unarmed[1]** | 18 inches |
+| **Unarmed[2]** | 24 inches |
+| **Unarmed[3]** | 30 inches |
+
+Monsters with claws can use any length up to 30 inches.
+
+## Making a weapon
+
+You can make a safe weapon, or **boffer**, from things you'll find at a hardware store. You can also buy a latex or foam one made for LARPing, as long as it fits the lengths above.
+
+1. **Start with a light, stiff core,** such as PVC pipe or a fiberglass rod. **Never use metal or wood**, and cap or tape over both ends.
+2. **Pad everything but the grip** with foam pipe insulation, at least half an inch thick. On a staff, leave the grip in the middle and pad both ends.
+3. **Pad the ends too.** Add about 2 inches of soft foam past the end of the core, so nobody can feel it in a thrust. Put some on the bottom of the grip as well.
+4. **Wrap it in duct tape,** in the [right color](#weapon-colors). Run the strips along the weapon instead of winding them around it, and don't pull them tight, or the foam goes hard.
+
+**Leave enough grip to hold on to:** about 4 inches for an Unarmed weapon, 6 for a one-handed one, and 12 or more for a two-handed one.
+
+**A Referee has to check every weapon before you use it,** homemade or not. Hit yourself with it first: if it hurts, it isn't ready. If you can feel the core through the foam, or the foam's torn or has come loose, stop using it until it's fixed.
+
 ## Free Melee Weapons
 
-Common weapons -- **clubs, knives, and staves** -- are free.  It's assumed everyone has one, or can pick one up off the ground. This way a player short on real-world money or in-game coin still has a weapon. A club can be as simple as a PVC tube wrapped in brown duct tape.
+Common weapons -- **clubs, knives, and staves** -- are free.  It's assumed everyone has one, or can pick one up off the ground. This way a player short on real-world money or in-game coin still has a weapon. A club can be as simple as a padded PVC tube wrapped in brown duct tape. See [Making a weapon](#making-a-weapon).
 
-Other weapons (swords, axes, bows, etc) need both a physical representation (a _phys rep_) as well as an **Arms** tag.  See [Smith](../06-vocations/smith.md).
+**Every other weapon** (swords, axes, bows, etc) needs both a physical representation (a _phys rep_) and an **Arms** tag, attached to it. The only exceptions are **clubs, knives, staves** and **Unarmed weapons**. See [Smith](../06-vocations/smith.md).
 
 ## Bolts
 

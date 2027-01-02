@@ -16,7 +16,7 @@ At the event itself, you use the **L.A.W.S. Companion** app instead. See [Your P
 
 ## What players can do
 
-The Guildhall is free for players. They join a game with the Host's [invite link](../00-playing-the-game/your-phone.md#joining-a-game).
+The Guildhall is free. Players join a game with the Host's [invite link](../00-playing-the-game/your-phone.md#joining-a-game).
 
 **Look after your character**
 
@@ -42,6 +42,7 @@ The Guildhall is free for players. They join a game with the Host's [invite link
 **Get ready for the next event**
 
 - **Say [you're coming](../02-characters/check-in-and-checkout.md#are-you-coming)**, and pick your [scripting shift](scripting.md).
+- **Choose your [pay](scripting.md#script-the-whole-event)** for scripting a whole event.
 - **Ask for goods** from your Ledger, so their tags are waiting at [check-in](../02-characters/check-in-and-checkout.md#check-in).
 
 ## The GM Screen
@@ -231,7 +232,18 @@ It's a way to check something **quietly**. If you need to know whether someone i
 
 ### Reporting a death
 
-When a player's character dies, the player **reports to a Referee**. The Referee scans their character's QR code and marks them **dead**. The app does the rest:
+When a player's character dies, the player **reports to a Referee**. The Referee scans their character's QR code, and presses **They died** under **Life and death**. The app does the rest:
 
 - **They still have [Favor](../05-fate/favor.md):** the app spends 1 Favor automatically. The Referee tells the player they've survived.
-- **They have no Favor left:** the **[Wheel](../05-fate/the-wheel.md)** comes up, with a warning that spinning it could mean the character's final death. **The player presses the button to spin**, not the Referee. A character who survives the spin gains Mark: Scarred, and must wear a visible scar from then on.
+- **They have no Favor left:** the **[Wheel](../05-fate/the-wheel.md)** comes up, with a warning that spinning it could mean the character's final death. **The player presses the button to spin**, not the Referee: on their own phone, or on yours if you hand it over. A character who survives the spin gains Mark: Scarred, and must wear a visible scar from then on.
+
+**You can also:**
+
+- **Let a god tilt the Wheel,** by up to 20, when you report the death. Say which god, and why: the player sees it.
+- **Let them respin,** if they show you a Cheat Fate.
+- **Call it off,** if it was a mistake.
+- **Give back a Favor** for something monumentally heroic, or take away Mark: Scarred, Mark: Broken or a coma.
+
+**Someone who starved** has to spin as soon as you check them in, whatever Favor they have.
+
+**If a character is gone for good,** they're retired when the event is finished. If they left a [Will](#wills), carry it out. **If they were Reincarnated,** have a look at the player's new character and approve it before you check them in: it should be someone entirely new.

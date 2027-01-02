@@ -7,7 +7,7 @@ status: draft
 
 # The Wheel
 
-When you die with **no Favor left**, Fate decides what comes next. To keep scenes moving, you report to a Referee, who scans your QR code and marks you dead. The Wheel comes up in the app, with a warning that this could be the end -- and **you press the button to spin it**. See [Reporting a death](../08-running-a-game/the-guildhall.md#reporting-a-death). **Starving to death** between games sends you to the Wheel too, with no Favor to spend -- see [Going hungry](../02-characters/check-in-and-checkout.md#going-hungry).
+When you die with **no Favor left**, Fate decides what comes next. To keep scenes moving, you report to a Referee, who scans your QR code and marks you dead. The Wheel comes up on your phone or theirs, with a warning that this could be the end -- and **you press the button to spin it**. See [Reporting a death](../08-running-a-game/the-guildhall.md#reporting-a-death). **Starving to death** between games sends you to the Wheel too, with no Favor to spend -- see [Going hungry](../02-characters/check-in-and-checkout.md#going-hungry).
 
 ## Scarred
 
@@ -26,6 +26,10 @@ When you die with **no Favor left**, Fate decides what comes next. To keep scene
 
 Every slice but Reincarnated and Dead leaves you **Scarred**.
 
+**If you're Comatose,** the event you're at doesn't count as one of the 4. Your vocation keeps working in the meantime.
+
+**If you're Dead or Reincarnated,** your character is gone. The Referees carry out their [Will](../06-vocations/scholar.md#create-will), if they left one; otherwise, everything in their Ledger goes back to the Treasury. You can make your new character once the event is finished, and script until then.
+
 ## Tilting the Wheel
 
 Slices grow and shrink with your Marks and Curses.
@@ -33,9 +37,9 @@ Slices grow and shrink with your Marks and Curses.
 - **Mark: Fortunate** (every Hero): Lucky Break **+10**, Cursed **−5**, Broken **−5**.
 - **Already Broken?** You can't be Broken twice. The Broken slice goes **10 to Cursed and 5 to Comatose** -- or, if you're Fortunate, 5 to each.
 - **Commoners** spin a plain Wheel.
-- **The gods:** do a god a service and they may grow Lucky Break. Offend one, and Cursed or Broken grow.
 - **Curses** tilt it against you. *Unlucky* suppresses Mark: Fortunate, so you lose its help. **Doomed** turns Comatose and Reincarnated into Dead -- see below.
-- **Cheat Fate:** a rare item that lets you respin.
+- **The gods:** do a god a service and they may grow Lucky Break, which comes out of Cursed first, then Broken, then Comatose. Offend one, and Cursed or Broken may grow, which comes out of Lucky Break. A Referee decides, **up to 20**.
+- **Cheat Fate:** a rare item that lets you respin. Show it to a Referee after you've spun, and before you accept what you got.
 - Dead never drops below **5%**.
 
 | Your Wheel                | Lucky Break | Cursed | Broken | Comatose | Reincarnated | Dead   |

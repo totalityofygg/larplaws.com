@@ -26,7 +26,7 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | Parry           | —                | Yes       | Resist Might, against one Melee attack                                        |
 | Resist Artifice | —                | Yes       | Resist one Artifice attack: a trap, or the Small God of Artifice's lightning  |
 | Sense Cursed    | —                | —         | Touch: learn whether a person or item has the Trait Cursed                    |
-| Unarmed[1]      | —                | —         | Fight unarmed with very short boffers; can't be Disarmed                      |
+| Unarmed[1]      | —                | —         | Fight with two red [Unarmed weapons](../01-the-basics/weapons-and-shields.md#unarmed-weapons), up to 18 inches long; can't be Disarmed                      |
 
 ## Adept
 
@@ -40,7 +40,7 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | Pressure Point | Unarmed[1]  | Yes       | Strike (unarmed): "Might Short Count Paralyze"                                                      |
 | Second Wind    | —           | —         | Remedy Daze                                                                                                                  |
 | Turning Palm   | —           | —         | When a Might Bolt lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather |
-| Unarmed[2]     | Unarmed[1]  | —         | Longer unarmed weapons                                                                                                       |
+| Unarmed[2]     | Unarmed[1]  | —         | Unarmed weapons up to 24 inches long                                                                                                       |
 
 ## Expert
 
@@ -50,7 +50,7 @@ Talents that grant Strikes or Resists can be used once per Breather for every ti
 | Locks[4]    | Locks[3]    | —         | Scanning a lock shows you the whole combination: open any lock in the game                                                 |
 | Marksman[5] | Marksman[3] | Yes       | Strike (Bolt): Might 5                                                                                                  |
 | Riposte     | —           | —         | When a melee Might hit lands on you, you take no damage, and call the same damage back at your attacker. Once per Breather |
-| Unarmed[3]  | Unarmed[2]  | —         | Longest unarmed weapons                                                                                                    |
+| Unarmed[3]  | Unarmed[2]  | —         | Unarmed weapons up to 30 inches long                                                                                                    |
 | Waylay      | —           | Yes       | Strike from behind: "Might Knockout"                                                                                       |
 
 ## Locks
@@ -72,4 +72,4 @@ A **Skeleton Key** fits any lock, and anyone can use one: scan the lock, then sc
 
 ## Poison
 
-Poison is generic: Spies make **Poison[2/3/5]** tags, and **anyone** can coat their Arms with one -- no Talent needed. The **next 3 hits that land** then call "Blight 2", "Blight 3" or "Blight 5"; after the third, or at a Breather, it wipes off. Poison is highly illegal -- see [Spies](../07-economy/black-market.md#illegal-goods).
+Poison is generic: Spies make **Poison[2/3/5]** tags, and **anyone** can coat their Arms with one -- no Talent needed. You don't have to mark the weapon. The **next 3 hits that land** then call "Blight 2", "Blight 3" or "Blight 5"; after the third, or at a Breather, it wipes off. Poison is highly illegal -- see [Spies](../07-economy/black-market.md#illegal-goods).

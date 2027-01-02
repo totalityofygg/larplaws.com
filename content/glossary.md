@@ -49,6 +49,8 @@ status: draft
 
 **Bleeding** — at 0 Grit: down and dying. Count to 100; without aid, you die.
 
+**Boffer** — a padded weapon that's safe to hit people with. See [Making a weapon](01-the-basics/weapons-and-shields.md#making-a-weapon).
+
 **Bolt** — an ordinary hit thrown as a packet. A **Might Bolt** (an arrow) is silent Might 1; a **Magic Bolt** is called "Magic". Shields block both.
 
 **Breather** — a count of 100 without fighting. It brings back your strikes, spells, Resists and Protection, and ends the Effects on you. A Lasting Effect goes on until you take one.
@@ -171,7 +173,7 @@ status: draft
 
 **Holy Symbol** — an Artist's tag on a prop. You must be holding one to use your god's gifts.
 
-**Host** — the person who creates a game in the L.A.W.S. Guildhall, pays for it, chooses its settings and invites the players. Only the Host can ban someone. Can also be a Referee. They don't play a character.
+**Host** — the person who creates a game in the L.A.W.S. Guildhall, chooses its settings and invites the players. Only the Host can ban someone. Can also be a Referee. They don't play a character.
 
 **Hungry** — playing again without having eaten since the last event you played: Hungry[1-3] gives −1 to −3 Grit; at the fourth you starve, and spin the Wheel. Events you miss don't count, and one Meal resets it.
 
@@ -370,6 +372,8 @@ status: draft
 **Trickster** — a Mark: choose Guile Talents.
 
 **Unafraid** — a Mark: it shortens Fear by one step, usually to a count of 10.
+
+**Unarmed** — a Guile Talent: fight with two short red weapons, which stand for fists or claws. They don't need an Arms tag, and can't be Disarmed.
 
 **Uncommon** — the second rarity grade.
 
