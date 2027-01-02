@@ -81,8 +81,8 @@ Oils are applied to **Arms** only. **One coating per weapon** at a time -- an oi
 | **Oil of Sharpness** | 2, 3, 5 | Your next hit that lands calls Might 2 / 3 / 5 | One hit, then it wipes off |
 | **Oil of Strength** | 1, 2, 3 | Resist Shatter, that many times | Until it's used up, or a Breather |
 | **Oil of Stickiness** | 1, 2, 3 | Resist Disarm or Shock, that many times in all | Until it's used up, or a Breather |
-| **Silverwash** | — | Your weapon is Silver. To apply it, crush the vial and wrap the weapon in blue tape | Until a Breather |
-| **Magicwash** | — | Your weapon is Magic (Magic 1). To apply it, crush the vial and wrap the weapon in white tape | Until a Breather |
+| **Silverwash** | — | Your weapon is [Silver](../01-the-basics/weapons-and-shields.md#magic-and-silver-weapons). Crush the vial to apply it, then call "Silver" on every hit | Until a Breather |
+| **Magicwash** | — | Your weapon is [Magic](../01-the-basics/weapons-and-shields.md#magic-and-silver-weapons). Crush the vial to apply it, then call "Magic" on every hit | Until a Breather |
 
 A weapon that's Silver or Magic for good is made by a [Smith](smith.md).
 

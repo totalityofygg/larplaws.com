@@ -42,8 +42,8 @@ Creatures born of the earth and dwellers of the underworld.  Includes dwarves, h
 | **Hallowed**    | You possess a soul. Purity heals you; Corruption harms you                                                      |
 | **Adaptable**   | +1 Lot at level 1. Mortals only                                                                                 |
 | **Industrious** | Choose a Vocation                                                                                               |
-| **Eldritch**    | Magic Bolt: unlimited Magic 1, called "Magic", with a spellbook in hand or a Fetish worn                        |
-| **Strong**      | Shortens Root by one step: a count of 10, not 100. Move a Rooted character at a walk on your own, and an Incapacitated one at a run |
+| **Eldritch**    | Magic Bolt: unlimited Magic 1, called "Bolt Magic", with a spellbook in hand or a Fetish worn                        |
+| **Strong**      | Shortens Root by one step: a count of 10, not 100. Move a Rooted character at a slow walk on your own, and an Incapacitated one at a run |
 | **Mechanical**  | Gain the **Talent: Locks[1]**                                                                                   |
 
 ## Starting Equipment

@@ -6,7 +6,7 @@ status: draft
 ---
 # L.A.W.S.   •   Live Action World System
 
-The Live Action World System (L.A.W.S.) are a set of generic rules you can use to run a fantasy LARP, including a robust economy that operates in-between games. 
+The Live Action World System (L.A.W.S.) is a set of generic rules you can use to run a fantasy LARP, including a robust economy that operates in-between games. 
 
 L.A.W.S. comes in three parts:
 
@@ -35,4 +35,4 @@ The L.A.W.S. rules, companion app, and website are all free to use - but if you 
 
 These rules were created with the help of countless friends over the past 30+ years of gaming - but the website, app, and Guildhall were all created with the help of AI (Claude, specifically) and hosted in AWS.
 
-I also create tabletop games and try to keep my fingers in as much game development as I can.  Check out [the Totality of Ygg](https://totalityofygg.com) TTRPG, published under [Black River Games](https://blackrivergames.com) if you're interested!
+I also create tabletop games (AI-free) and try to keep my fingers in as much game development as I can.  Check out [the Totality of Ygg](https://totalityofygg.com) TTRPG, published under [Black River Games](https://blackrivergames.com) if you're interested!

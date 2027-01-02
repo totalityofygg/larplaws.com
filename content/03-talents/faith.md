@@ -169,6 +169,6 @@ The **Delivery** column says how each gift reaches someone. See [Delivery](../01
 | Adept  | Lightning        | Yes       | Cast     | "Artifice 3"                           |
 | Adept  | Release          | Yes       | Cast     | "Artifice Remedy Root"                 |
 | Adept  | Magnetize        | Yes       | Cast     | "Artifice Disarm"                      |
-| Expert | Dodge            | Yes       | Cast     | "Artifice Resist Might", Melee or Bolt |
+| Expert | Dodge            | Yes       | Cast     | "Artifice Resist Melee", or "Bolt"     |
 | Expert | Overload         | Yes       | Cast     | "Artifice Short Count Paralyze"        |
 | Expert | Thunderbolt      | Yes       | Cast     | "Artifice 5"                           |

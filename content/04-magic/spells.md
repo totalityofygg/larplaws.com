@@ -10,7 +10,7 @@ status: draft
 A starter list. Each game can add its own.
 
 - Spells are called by **Magic**. With Elemental Bolt or Poison Bolt, a mage can cast any of them by Nature or Blight instead -- see [Other Sources](#other-sources).
-- A spell with no Delivery in its call is **[Cast](../01-the-basics/delivery.md#cast)**: call it, then throw a packet. Shields don't block it.
+- A spell with no Delivery in its call is **[Cast](../01-the-basics/delivery.md#cast)**: call it, then throw a packet. Shields don't block it. Only a [Bolt](../01-the-basics/weapons-and-shields.md#bolts) says "Bolt".
 - **On yourself:** say "Self" in place of "Touch", or before the call: "Self: Magic Resist Fear". You don't need a packet, and you can do it in a fight. See [Self](../01-the-basics/delivery.md#self).
 - **Voice** spells reach everyone who hears them and meets the Qualifier, and never include the caster. Any Trait they give lasts a **Short Count**.
 - **Aura** spells go on yourself only, and fire on anyone who hits you with a Melee attack. They aren't one and done: they **fire on every melee hit until your next Breather**, which makes a mage with an Aura a poison pill. See [Aura](../01-the-basics/delivery.md#aura).

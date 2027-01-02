@@ -103,9 +103,9 @@ Every other spell comes from the world: bought in the Marketplace, traded, or fo
 
 ## Magic Bolt
 
-**Magic Bolt** isn't a spell -- it comes from **[Mark: Eldritch](../02-characters/marks.md)** (2 Lots, or free for Fae). It's unlimited Magic 1: throw a packet and call "**Magic**". You need a spellbook with your Wizard's Seal **in your hand** -- closed or open to any page -- **or a Fetish worn**. A Fetish is a charm an Artist makes; wear it, and both hands are free for a weapon and a shield.
+**Magic Bolt** isn't a spell -- it comes from **[Mark: Eldritch](../02-characters/marks.md)** (2 Lots, or free for Fae). It's unlimited Magic 1: throw a packet and call "**Bolt Magic**". You need a spellbook with your Wizard's Seal **in your hand** -- closed or open to any page -- **or a Fetish worn**. A Fetish is a charm an Artist makes; wear it, and both hands are free for a weapon and a shield.
 
-Magic Bolt is a **[Bolt](../01-the-basics/weapons-and-shields.md#bolts)**, like an arrow: a shield blocks it, and it's the one ordinary hit that's called out loud. And like every packet, once you've thrown it, it's gone -- **no packets, no spells, no Bolts**.
+Magic Bolt is a **[Bolt](../01-the-basics/weapons-and-shields.md#bolts)**, like an arrow: a shield blocks it. Saying "Bolt" is what tells people it isn't a spell. And like every packet, once you've thrown it, it's gone -- **no packets, no spells, no Bolts**.
 
 Because Bolt isn't a spell, the [casting rules](#casting-a-spell) don't apply to it: you can throw Bolt in Armor. An armored battle-mage hurling Bolt is a fine way to play. Choosing between Bolt and Practiced is choosing between a spell you can always use and more casts of one particular spell.
 

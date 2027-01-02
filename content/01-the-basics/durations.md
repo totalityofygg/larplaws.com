@@ -49,21 +49,21 @@ A Mark only shortens an Effect. It never shortens another Mark.
 ## Counting, not clocks
 
 > [!info] A count is not a stopwatch
-> "A count of 100" means **counting to 100 in your head, at a normal pace** -- not 100 seconds on a clock. Nobody in a fight is checking their watch, and counting is something you can do while lying on the ground.
+> "A count of 100" means **counting to 100 in your head, at a normal pace** - not 100 seconds on a clock. Nobody in a fight is checking their watch, and counting is something you can do while lying on the ground.
 >
 > At a normal pace, a count of 100 comes out to **about a minute**, and a count of 10 to a few seconds. That's fine: the count is the rule, not the clock.
 >
 > - Count **silently**, at the pace you'd naturally count.
 > - Don't race it and don't stretch it.
-> - If you lose track, start again from where you think you were -- not from the top.
+> - If you lose track, start again from where you think you were - not from the top.
 
 ## Expiration dates win
 
-If a card or tag has an expiration date, it stops working on that date -- whatever duration word granted it. Armor Kits, Costumes, Instruments, Meals, Regalia and Satchels have a [shelf life](../07-economy/goods.md#shelf-life).
+If a card or tag has an expiration date, it stops working on that date - whatever duration word granted it. Armor Kits, Costumes, Instruments, Meals, Regalia and Satchels have a [shelf life](../07-economy/goods.md#shelf-life).
 
 ## Bleeding
 
-Bleeding lasts a Long Count, but it ends badly. **When you start Bleeding, start your count over.** If nobody aids you before you reach 100, you die -- see [Favor](../05-fate/favor.md). Nothing else starts this count over.
+Bleeding lasts a Long Count, but it ends badly. **When you start Bleeding, start your count over.** If nobody aids you before you reach 100, you die - see [Favor](../05-fate/favor.md). Nothing else starts this count over.
 
 If someone gets you back up, carry on with the same count for anything else that's still on you.
 
@@ -71,7 +71,7 @@ A Doctor's touch pauses the count. The Curse of Death's Door makes it 50.
 
 ## Curses
 
-Curses have no duration: **a Curse lasts until it's lifted by its own Remedy** -- Remedy Curse, Remedy Greater Curse or Remedy True Curse. See [Curses](../02-characters/curses.md#lifting-a-curse).
+Curses have no duration: **a Curse lasts until it's lifted by its own Remedy** - Remedy Curse, Remedy Greater Curse or Remedy True Curse. See [Curses](../02-characters/curses.md#lifting-a-curse).
 
 ## Remedies
 

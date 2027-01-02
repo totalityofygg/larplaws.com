@@ -6,7 +6,7 @@ status: draft
 ---
 # Tags
 
-A **tag** is a small printed card with a QR code. You scan these tags with the Companion app on [your phone](your-phone.md#tags)). A prop without a tag is just a prop; a tag without a prop, for gear, is no item at all (see [Physical items](../07-economy/goods.md#physical-items)).  Props with tags on them are called *phys-reps*.
+A **tag** is a small printed card with a QR code. You scan these tags with the Companion app on [your phone](your-phone.md#tags). A prop without a tag is just a prop; a tag without a prop, for gear, is no item at all (see [Physical items](../07-economy/goods.md#physical-items)).  Props with tags on them are called *phys-reps*.
 
 ## What's On a Tag
 
@@ -35,9 +35,9 @@ Gear lasts until it's lost, stolen or broken (Armor Kits also wear out). Each ne
 | **Light Armor[1-3]**                  | Hides, Leather, Hardened Leather. Needs an Armor Talent - and the phys-rep must look the part.                                                          | Outfitter          |
 | **Locked Box**                        | Shut with an Arcane Lock. Nobody can tell what's inside.                                                                                                | Anyone with a Lock |
 | **Magic Shield**                      | A Shield, plus Resist Magic once per Breather. Can't be Shattered.                                                                                      | Smith              |
-| **Magic Weapon**                      | Arms with Mark: Enchanted, hitting by Magic (white tape).                                                                                               | Smith              |
+| **Magic Weapon**                      | Arms with Mark: Enchanted, hitting by Magic: call "Magic" on every hit (white tape).                                                                                               | Smith              |
 | **Shield**                            | Blocks Melee and Bolts. Needs the Shield Talent - and the phys-rep must look the part.                                                                  | Smith              |
-| **Silver Weapon**                     | Arms with Mark: Silver (blue tape)                                                                                                                      | Smith              |
+| **Silver Weapon**                     | Arms with Mark: Silver: call "Silver" on every hit (blue tape).                                                                                                                      | Smith              |
 | **Spellbook** (Novice, Adept, Expert) | A mage's book. Holds spells of its tier and below                                                                                                       | Scholar            |
 | **Steel Shield**                      | A Shield, plus Resist Magic once per Breather                                                                                                           | Smith              |
 | **Tools**                             | Needed to pick locks                                                                                                                                    | Artist             |
@@ -71,11 +71,11 @@ One coating per weapon at a time.
 
 | Tag | What it does | Made by |
 |---|---|---|
-| **Magicwash** | Your weapon is Magic until a Breather (white tape) | Alchemist |
+| **Magicwash** | Your weapon is Magic until a Breather: call "Magic" on every hit | Alchemist |
 | **Oil of Sharpness[2/3/5]** | Your next hit calls Might 2 / 3 / 5 | Alchemist |
 | **Oil of Stickiness[1-3]** | Resist Disarm or Shock, that many times in all, until used up or a Breather | Alchemist |
 | **Oil of Strength[1-3]** | Resist Shatter, that many times, until used up or a Breather | Alchemist |
-| **Silverwash** | Your weapon is Silver until a Breather (blue tape) | Alchemist |
+| **Silverwash** | Your weapon is Silver until a Breather: call "Silver" on every hit | Alchemist |
 
 ### Magic
 
@@ -85,7 +85,7 @@ One coating per weapon at a time.
 
 ## ILLEGAL
 
-Illegal goods make some assumptions about your game world (see [Setting Up the Game](../08-running-a-game/setting-up-a-game.md), some of which create a system of Legal and Illegal goods.  ILLEGAL goods carry the **Mark: Illegal**.
+Illegal goods make some assumptions about your game world (see [Setting Up the Game](../08-running-a-game/setting-up-a-game.md)), some of which create a system of Legal and Illegal goods.  ILLEGAL goods carry the **Mark: Illegal**.
 
 | Tag                                      | What it does                                                                | Made by   |
 | ---------------------------------------- | --------------------------------------------------------------------------- | --------- |

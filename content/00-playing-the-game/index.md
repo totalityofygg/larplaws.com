@@ -23,7 +23,7 @@ The **Host** creates the game in the L.A.W.S. Guildhall and invites the players.
 - A place with electricity (and internet access, ideally - but that's not a deal breaker)
 - **Packets and Props** for your NPCs and monsters (masks, boffers, etc.)
 - **Fake Money** for your players. Every player starts with 5 "coins".  As of right now, Etsy sells some nice coins for not a lot of money, but you could also use "monopoly money" or what-have-you
-- **Duct Tape**: **white** and **blue** to show that a weapon is Magic or Silver, and **brown, grey, black** and **red** for [making weapons](../01-the-basics/weapons-and-shields.md#making-a-weapon)
+- **Duct Tape**: **white** and **blue** to show that a weapon is permanently Magic or Silver, and **brown, grey, black** and **red** for [making weapons](../01-the-basics/weapons-and-shields.md#making-a-weapon)
 - **4-number combination locks**, if you want chests and doors for thieves to pick (see [Locks](../03-talents/guile.md#locks))
 - **Small plastic vials**, for potions and salves (see [Using it up](../07-economy/goods.md#using-it-up)).  Don't use glass!
 - **Envelopes, and a box to drop them in**, for [checkout](../02-characters/check-in-and-checkout.md#checkout)

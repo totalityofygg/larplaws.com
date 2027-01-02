@@ -21,7 +21,7 @@ status: draft
 
 **Arcane Lock** — made by a Scholar, with its Key: shuts goods or coin away in a Locked Box. Only used in the Ledger. See [Arcane Lock and Key](06-vocations/scholar.md#arcane-lock-and-key).
 
-**Archer** — a Combat and Guile Talent: use a bow and throw Might Bolts at will (silent Might 1). Mark: Martial alone can't shoot. Marksman[2/3/5] build on it.
+**Archer** — a Combat and Guile Talent: use a bow and throw Might Bolts at will ("Bolt Might"). Mark: Martial alone can't shoot. Marksman[2/3/5] build on it.
 
 **Armor** — worn protection; its number is how much Protection it gives. You need an Armor Talent to wear it, and a tag. See [Armor](01-the-basics/grit-and-protection.md#armor).
 
@@ -51,7 +51,7 @@ status: draft
 
 **Boffer** — a padded weapon that's safe to hit people with. See [Making a weapon](01-the-basics/weapons-and-shields.md#making-a-weapon).
 
-**Bolt** — an ordinary hit thrown as a packet. A **Might Bolt** (an arrow) is silent Might 1; a **Magic Bolt** is called "Magic". Shields block both.
+**Bolt** — an ordinary hit thrown as a packet. A **Might Bolt** (an arrow) is called "Bolt Might"; a **Magic Bolt** is called "Bolt Magic". Say "Bolt" as you throw. Shields block both.
 
 **Breather** — a count of 100 without fighting. It brings back your strikes, spells, Resists and Protection, and ends the Effects on you. A Lasting Effect goes on until you take one.
 
@@ -119,7 +119,7 @@ status: draft
 
 **Elemental Bolt** — Sorcery, Novice: cast your spells and Magic Bolt by Nature as well as Magic.
 
-**Enchanted** — a Mark: the person or item is magical. Sense Enchanted finds it. Magic weapons have it.
+**Enchanted** — a Mark: the person or item is magical. Sense Enchanted finds it. Magic weapons have it, and call "Magic" on every hit.
 
 **Eternal** — the duration of every Mark: permanent, survives death, and only a Referee can remove it.
 
@@ -310,6 +310,8 @@ status: draft
 **Shift** — the part of an event you spend scripting. Every player takes one.
 
 **Short Count** — a duration: a count of 10. The call always says it: "Magic Short Count Root".
+
+**Silver** — a Mark: some weapons have it, and call "Silver" on every hit. It's a kind of Might. Some creatures can only be hurt by Silver or Magic. See [Magic and Silver weapons](01-the-basics/weapons-and-shields.md#magic-and-silver-weapons).
 
 **Skeleton Key** — an ILLEGAL Consumable made by a Smith: shows you the combination of any lock. Works 1, 2 or 3 times, then it's worthless.
 

@@ -16,9 +16,9 @@ How much punishment you can take comes in two pools:
 
 Every character starts with **2 Grit** and gains **+1 per level**, reaching 11 at level 10. The Talents **Hardy**, **Mighty** and **Indefatigable** add +2 each: Combat has all three, Guile has Hardy and Mighty, and Sorcery has Hardy.
 
-When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit -- and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
+When you're hit with no Protection left, you lose Grit equal to the damage. Healing restores Grit - and only Grit. It comes from the gods' **Purity**, or from a potion, salve or Doctor's **Vocation Heal**, which works whatever your Marks.
 
-Various potions and spells can boost your Grit. You can only have one effect that boosts your Grit active at a time (see [Effects](effects.md#one-at-a-time).  Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
+Various potions and spells can boost your Grit. You can only have one effect that boosts your Grit active at a time (see [Effects](effects.md#one-at-a-time)).  Hardy, Mighty and Indefatigable don't count toward this: they're part of you.
 
 The amount of extra Grit you can have is never greater than +7.
 
@@ -29,8 +29,8 @@ Protection is a **separate pool** of points, lost **before** Grit. It comes from
 ### Armor
 
 - An armor tag's number is both its **type** and the **Protection** it gives: Armor[4] (Chain) gives +4 Protection. Types 1–3 are **Light Armor**, made by Outfitters; 4–6 are **Heavy Armor**, made by Smiths.
-- Protection **can't be healed -- only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md), up to 3 Protection. Going higher takes an [Armor Kit](#armor-kits).
-- To wear armor you need the appropriate Talent - **Armor[2/4/6]** under [Combat](../03-talents/combat.md), or **Armor[1-3]** under [Guile](../03-talents/guile.md), which covers light Armor only. Armor[2] lets you wear Hides or Leather; Armor[4] adds Hardened Leather and Chain.  You also need the appropriate **tag** to indicate you own the appropriate Armor.  Finally, the costume you wear in game must reflect the kind of Armor you're wearing -- identifiable at a glance from other players.
+- Protection **can't be healed - only repaired.** Anyone can repair their own armor during a [Breather](fights-and-breathers.md), up to 3 Protection. Going higher takes an [Armor Kit](#armor-kits).
+- To wear armor you need the appropriate Talent - **Armor[2/4/6]** under [Combat](../03-talents/combat.md), or **Armor[1-3]** under [Guile](../03-talents/guile.md), which covers light Armor only. Armor[2] lets you wear Hides or Leather; Armor[4] adds Hardened Leather and Chain.  You also need the appropriate **tag** to indicate you own the appropriate Armor.  Finally, the costume you wear in game must reflect the kind of Armor you're wearing - identifiable at a glance from other players.
 
 | Type | Armor            |
 | ---- | ---------------- |
@@ -58,7 +58,7 @@ On your own, a Breather repairs your armor only up to **3 Protection**. That's a
 - **A kit doesn't run out.** Use it every Breather, for as long as it lasts. It wears out after **4 events** (see [Shelf life](../07-economy/goods.md#shelf-life)).
 - **One kit works on one person at a time**, for the whole Breather.
 
-> **Example:** You're wearing Armor[6], and a fight leaves you with 1 Protection. Take a Breather and you're back to 3. Take it with an Armor Kit[3] and you're back to 6.
+> **Example:** You're wearing Armor[6], and a fight leaves you with 1 Protection. Take a Breather and you're back to 3. Take it with an Armor Kit[3] and you're back to 6. 
 
 ### Ward
 
@@ -70,8 +70,8 @@ Spells and gifts that put something *between you and the blow* add to **Protecti
 
 Extra Protection like this:
 
-- **doesn't stack with Armor or Ward.** Your Protection comes from one place. If you're wearing Armor and someone casts Stone Hide on you, **choose which counts** until your next Breather: your Armor, or the boost. Only one boost at a time, too -- see [Effects](effects.md#one-at-a-time);
-- is **gone once it's used** -- a Breather doesn't repair it;
+- **doesn't stack with Armor or Ward.** Your Protection comes from one place. If you're wearing Armor and someone casts Stone Hide on you, **choose which counts** until your next Breather: your Armor, or the boost. Only one boost at a time, too - see [Effects](effects.md#one-at-a-time);
+- is **gone once it's used** - a Breather doesn't repair it;
 - **ends when you take a Breather**, if you haven't used it up already.
 
 ## How tough can you get?
@@ -88,13 +88,13 @@ At level 10:
 
 ## Damage scale
 
-| Hit | What it means                                                    |
-| --- | ---------------------------------------------------------------- |
-| 1   | Every ordinary weapon hit                                        |
-| 2   | A skilled strike                                                 |
-| 3   | A strong strike                                                  |
-| 5   | A mighty blow or a fireball                                      |
-| 10  | A colossal, once-only blow -- legendary, not generally available |
+| Hit | What it means                                                   |
+| --- | --------------------------------------------------------------- |
+| 1   | Every ordinary weapon hit                                       |
+| 2   | A skilled strike                                                |
+| 3   | A strong strike                                                 |
+| 5   | A mighty blow or a fireball                                     |
+| 10  | A colossal, once-only blow - legendary, not generally available |
 
 
 ## Going down
@@ -137,8 +137,8 @@ Incapacitated characters don't die from more hits. To finish one off, you need a
 2. Count slowly in a loud voice to **five**: "**One… two… three… four… five…**"
 3. Say "**Might Death**".
 
-- Only a **weapon** can deliver a Death Blow -- not a packet or a spell.
+- Only a **weapon** can deliver a Death Blow - not a packet or a spell (though certain Legend abilities may allow this).
 - Anyone nearby can hear the count, so allies have five seconds to stop you.
 - **It can be Resisted.** Resists work even while you're Incapacitated: "Resist Might" or "Resist Death" stops it.
 - **Sleep:** a Death Blow wakes a sleeping target the moment the attacker says "One".
-- **Skipping the count:** an [Assassin's Poison](../06-vocations/spy.md#making-poison) lets you skip it once -- touch a coated weapon to them and say "Blight Death". A rare weapon may carry **Executioner**, which does the same every time; no character can learn it.
+- **Skipping the count:** an [Assassin's Poison](../06-vocations/spy.md#making-poison) lets you skip it once - touch a coated weapon to them and say "Blight Death". A rare weapon may carry **Executioner**, which does the same every time; no character can learn it.

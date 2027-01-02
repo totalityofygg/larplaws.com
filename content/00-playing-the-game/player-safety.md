@@ -9,7 +9,7 @@ status: draft
 
 ## Be Kind
 
-This rule numero uno.  You're here to have fun with other people - and so are they.  Your character can be a villain; you can't.  **Racist, sexist or hurtful language can get you banned from the game**, whether you say it at an event or write it in the Guildhall.
+You're here to have fun with other people - and so are they.  Your character can be a villain; you can't.  **Racist, sexist or hurtful language can get you banned from the game**, whether you say it at an event or write it in the Guildhall.
 
 If someone says something that hurts you, tell a Referee. In the Guildhall, press **Report** on the message. See [Your inbox](your-phone.md#your-inbox).
 
@@ -25,7 +25,7 @@ If someone says something that hurts you, tell a Referee. In the Guildhall, pres
 
 ## No Real Weapons
 
-**Never carry a real weapon while you play**, even if its in a sheath. Everyone fights with boffer weapons, and a Referee checks yours before you use it: see [Making a Weapon](../01-the-basics/weapons-and-shields.md#making-a-weapon). Pocketknives and eating utensils are fine, as long as they stay out of the game.
+**Never carry a real weapon while you play**, even if it's in a sheath. Everyone fights with boffer weapons, and a Referee checks yours before you use it: see [Making a Weapon](../01-the-basics/weapons-and-shields.md#making-a-weapon). Pocketknives and eating utensils are fine, as long as they stay out of the game.
 
 ## Lights
 

@@ -21,10 +21,10 @@ After a Breather:
 
 - Every Effect on you **ends**, unless it lasts a [Session](durations.md) or longer. Curses stay.
 - Your **strikes** and **spells** come back.
-- Your **Armor** is repaired, up to 3 Protection -- or higher with an [Armor Kit](grit-and-protection.md#armor-kits).
+- Your **Armor** is repaired, up to 3 Protection - or higher with an [Armor Kit](grit-and-protection.md#armor-kits).
 - Your **Ward** is restored.
 - Your **Resists** are ready again.
-- You can **pick up your thrown packets** again -- not before.
+- You can **pick up your thrown packets** again - not before.
 
 ## How often things work
 
@@ -37,7 +37,7 @@ After a Breather:
 
 ## Strikes
 
-Call a strike -- "Might 5", "Might Daze" -- **within a few seconds, after it lands** (provided you have the appropriate Talent).
+Call a strike - "Might 5", "Might Daze" - **within a few seconds, after it lands** (provided you have the appropriate Talent). With a bow, call it as you throw: "Bolt Might 3".
 - It **goes off only if it hits the body.** Blocked by a shield or a weapon, or a miss, and it isn't spent: call it again.
 - **If it's Resisted, it's spent.**
 

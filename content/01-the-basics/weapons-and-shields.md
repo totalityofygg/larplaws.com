@@ -7,7 +7,7 @@ status: draft
 
 # Weapons and Shields
 
-Every weapon hit does **Might 1** by default, and you don't say anything -- see [Calls](calls.md). A weapon of another Source does 1 of that Source instead, and shows it by its color.
+Every weapon hit does **Might 1** by default, and you don't say anything - see [Calls](calls.md). **If your weapon is Magic or Silver, you call it every time you hit.** See [Magic and Silver weapons](#magic-and-silver-weapons).
 
 ## Weapon colors
 
@@ -19,31 +19,44 @@ Every weapon hit does **Might 1** by default, and you don't say anything -- see 
 | **Grey** or **black** | Metal: a sword blade, an axe head. Grey is ordinary steel, not Silver |
 | **Red**            | [Unarmed](#unarmed-weapons): fists, claws, teeth or horns           |
 
-So nobody has to call out every swing, a **strip of colored tape around the middle of the weapon** shows its Source or its Mark:
+## Magic and Silver weapons
 
-| Tape      | Weapon                                                                                                     |
-| --------- | ---------------------------------------------------------------------------------------------------------- |
-| *(none)*  | Ordinary weapon -- Might                                                                                   |
-| **White** | Magic weapon: hits by Magic, has Mark: Enchanted, and hurts creatures that only silver or magic can hurt |
-| **Blue**  | Silver weapon: has Mark: Silver, and hurts creatures that only silver can hurt |
+**The first word of the call is what hit them, and there's only ever one.** Some creatures can only be hurt by Magic or Silver, and nobody can see what your weapon is in the dark, so **call it on every hit that lands**. (With a bow, say "Bolt" first: see [Bolts](#bolts).) If you don't say it, it's an ordinary hit.
 
-**No tape, no Mark.** If a weapon doesn't have the right tape on it, it doesn't have the Mark. The tape is what everyone else sees, so the tape is what counts.
+| Your weapon  | An ordinary hit | With a Talent or an oil         | What it does                                                                          |
+| ------------ | --------------- | ------------------------------- | ------------------------------------------------------------------------------------- |
+| **Ordinary** | *(silent)*      | "**Might 3**", "**Might Maim**"   | Hits by Might                                                                         |
+| **Silver**   | "**Silver**"    | "**Silver 3**", "**Silver Maim**" | Hits by Might, has Mark: Silver, and hurts creatures that only Silver can hurt          |
+| **Magic**    | "**Magic**"     | "**Magic 3**", "**Magic Maim**"   | Hits by Magic, has Mark: Enchanted, and hurts creatures that only Silver or Magic can hurt |
 
+- **Silver is a kind of Might.** Anything that Resists Might stops it.
+- **Poison covers up what your weapon is.** Until it wipes off, you call "Blight 2", "Blight 3" or "Blight 5", and your weapon doesn't count as Magic or Silver. Then you go back to calling "Magic" or "Silver".
+- **[Parry](../03-talents/combat.md) stops any of them.** It Resists Melee, so it doesn't matter what the weapon is.
+- **If a hit can't hurt you, say "No effect".** You only have to listen for the first word, or the one right after "Bolt".
+
+**A weapon that's permanently Magic or Silver has a strip of colored tape around the middle:**
+
+| Tape      | Weapon            |
+| --------- | ----------------- |
+| **White** | A Magic Weapon    |
+| **Blue**  | A Silver Weapon   |
+
+- **The tape helps people who pick it up or look it over.** In a fight, it's the call that counts.
 - Tape works on any weapon, including the latex weapons players buy themselves.
-- When you use a **Magicwash** or **Silverwash**, crush the vial and put the tape on the weapon as you apply it; take the tape off when the effect ends.
+- **A Magicwash or Silverwash doesn't need any tape,** because it wears off at your next Breather. Crush the vial, then call "Magic" or "Silver" until it does.
 - **Poison and oils have no color.** You don't have to show that your weapon is coated: people find out when you hit them.
-- **One coating per weapon** at a time -- an oil, a poison or a wash. A new one replaces the old.
+- **One coating per weapon** at a time - an oil, a poison or a wash. A new one replaces the old.
 
 ## Who can use what
 
 **Any character can use a staff, knife or club.** No Mark needed. **Every Hero** -- every player character -- also has **Mark: Martial**, and can use any weapon.
 
-| You have                                | Weapons                                                                                                                          |
-| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| *(anyone)*                              | Common weapons: club, knife, staff                                                                                               |
-| **Mark: Martial** <br>(free for Heroes) | Any weapon                                                                                                                       |
-| **Mark: Soldier**                       | The [Combat](../03-talents/combat.md) Talents -- including **Shield** and Combat's [Armor Talents](grit-and-protection.md#armor) |
-| **Unarmed[1-3]** <br>(Guile Talents)    | [Unarmed weapons](#unarmed-weapons): two short red boffers. Each rank allows longer ones                                                    |
+| You have                                | Weapons                                                                                                                         |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| *(anyone)*                              | Common weapons: club, knife, staff                                                                                              |
+| **Mark: Martial** <br>(free for Heroes) | Any weapon                                                                                                                      |
+| **Mark: Soldier**                       | The [Combat](../03-talents/combat.md) Talents - including **Shield** and Combat's [Armor Talents](grit-and-protection.md#armor) |
+| **Unarmed[1-3]** <br>(Guile Talents)    | [Unarmed weapons](#unarmed-weapons): two short red boffers. Each rank allows longer ones                                        |
 
 - **Unarmed weapons can't be Disarmed**, but they can be Maimed.
 - **Fighting with a weapon in each hand** needs no special Mark or Talent. You still only get one swing at a time.
@@ -96,21 +109,31 @@ Common weapons -- **clubs, knives, and staves** -- are free.  It's assumed every
 
 ## Bolts
 
-A **Bolt** is an ordinary hit **thrown as a packet** -- the ranged version of a sword swing. There are two kinds, and they work the same way:
+A **Bolt** is an ordinary hit **thrown as a packet** - the ranged version of a sword swing. **Say "Bolt" first, as you throw it**, so everyone knows a shield can block it. There are two kinds, and they work the same way:
 
-| Bolt                      | Call                                               | Who can throw it                                                                                                           |
-| ------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| **Might Bolt** (an arrow) | *Nothing* -- it's silent Might 1, like a sword hit | The **Archer** Talent ([Combat](../03-talents/combat.md) or [Guile](../03-talents/guile.md)), with a bow in the other hand |
-| **Magic Bolt**            | "**Magic**"                                        | [Mark: Eldritch](../02-characters/marks.md), with a spellbook in the other hand or a Fetish worn                           |
+| Bolt                      | Call             | Who can throw it                                                                                                           |
+| ------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Might Bolt** (an arrow) | "**Bolt Might**" | The **Archer** Talent ([Combat](../03-talents/combat.md) or [Guile](../03-talents/guile.md)), with a bow in the other hand |
+| **Magic Bolt**            | "**Bolt Magic**" | [Mark: Eldritch](../02-characters/marks.md), with a spellbook in the other hand or a Fetish worn                           |
 
+* **Packets fly from every direction, so listen for "Bolt".** If you hear it, your shield stops it. If you don't, it was [Cast](delivery.md#cast), and it counts even if it hits your shield.
+* **Anything else goes after "Bolt":** "**Bolt Might 3**" for Marksman[3], "**Bolt Silver**" from a Silver bow, "**Bolt Magic**" from a Magic one, and "**Bolt Blight 2**" for a poisoned arrow.
+* **One call, one packet.** Say the whole call for every Bolt you throw. If you throw a handful, only one of them counts.
+* **A miss doesn't waste a Strike.** If you call "Bolt Might 3" and it misses or gets blocked, you haven't used it up. Call it again on your next shot.
 * **A Bolt isn't a spell**, so you can throw one in Armor.
-* **Bolts can be blocked by shields**, no matter if its Source is Might or Magic. A spell or a god's gift is *not* a Bolt, even though it's a thrown packet: it's [Cast](delivery.md#cast).
-* **A mage with Elemental or Poison Bolt calls "Nature" or "Blight" instead.**
-* **A Bow is an Arms tag**, like any other weapon -- but **only the Archer Talent lets you shoot one**. Mark: Martial alone isn't enough.
-* **No packets, no Bolts.** You can only throw the packets you're carrying, and mages need theirs for spells too. **You can't pick up a thrown packet until you take a [Breather](fights-and-breathers.md)** -- archers and spellcasters alike. 
+* **Bolts can be blocked by shields**, whatever their Source. A spell or a god's gift is *not* a Bolt, even though it's a thrown packet: it's [Cast](delivery.md#cast).
+* **A mage with Elemental or Poison Bolt** can call "**Bolt Nature**" or "**Bolt Blight**" instead.
+* **A Bow is an Arms tag**, like any other weapon - but **only the Archer Talent lets you shoot one**. Mark: Martial alone isn't enough.
+* **No packets, no Bolts.** You can only throw the packets you're carrying, and mages need theirs for spells too. **You can't pick up a thrown packet until you take a [Breather](fights-and-breathers.md)** - archers and spellcasters alike. 
 
 ## Shields
 
-To use a shield you need the **Shield** Talent ([Combat](../03-talents/combat.md)). A shield blocks **Melee** and **Bolts** -- Might or Magic. It's only for blocking: [never push or hit anyone with it](../00-playing-the-game/player-safety.md#no-touching). It doesn't block anything [Cast](delivery.md#cast): spells and gifts go straight past.
+**A shield is a real, physical prop.** You hold it on your arm and use it to block weapons and Bolts: if the swing or the packet hits your shield instead of you, it doesn't hurt you. It also needs a [tag](../00-playing-the-game/tags.md), attached to it. No prop, no shield; no tag, no shield.
+
+**You can make your own.** This guide shows you how to build a simple one: [DIY Small LARP Shield in Under an Hour](https://www.instructables.com/DIY-Small-LARP-Shield-in-Under-an-Hour/). Pad the edges, and have a Referee check it before you use it, just like a weapon.
+
+To use a shield you need the **Shield** Talent ([Combat](../03-talents/combat.md)). A shield blocks **Melee** and **Bolts**, whatever their Source. It's only for blocking: [never push or hit anyone with it](../00-playing-the-game/player-safety.md#no-touching).
+
+**A shield doesn't block anything [Cast](delivery.md#cast).** If a spell or a god's gift hits your shield, it has hit you. That's why there's no limit on how big a shield can be: the bigger it is, the easier you are to hit with a spell.
 
 Smiths make three kinds: a plain **Shield**; a **Steel Shield**, which also gives you **Resist Magic** once per Breather; and a **Magic Shield**, which also gives you **Resist Magic** once per Breather and, being Magic, **can't be Shattered**. See [Smith](../06-vocations/smith.md).
